@@ -4,15 +4,15 @@ title: "Interface: ListBlockedUsersResponse"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / ListBlockedUsersResponse
+[@somosobra/whatsapp.js](../globals.md) / ListBlockedUsersResponse
 
 # Interface: ListBlockedUsersResponse
 
-Defined in: [src/types/blockUsers.ts:44](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/blockUsers.ts#L44)
+Defined in: [src/types/blockUsers.ts:47](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/blockUsers.ts#L47)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/blockUsers.ts:44](https://github.com/TheJulianJara/whatsa
 
 > **data**: [`BlockUserEntry`](BlockUserEntry.md)[]
 
-Defined in: [src/types/blockUsers.ts:45](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/blockUsers.ts#L45)
+Defined in: [src/types/blockUsers.ts:48](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/blockUsers.ts#L48)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [src/types/blockUsers.ts:45](https://github.com/TheJulianJara/whatsa
 
 > `optional` **paging?**: [`BlockedUsersPaging`](BlockedUsersPaging.md)
 
-Defined in: [src/types/blockUsers.ts:46](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/blockUsers.ts#L46)
+Defined in: [src/types/blockUsers.ts:49](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/blockUsers.ts#L49)

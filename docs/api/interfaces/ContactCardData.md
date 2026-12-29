@@ -4,15 +4,15 @@ title: "Interface: ContactCardData"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / ContactCardData
+[@somosobra/whatsapp.js](../globals.md) / ContactCardData
 
 # Interface: ContactCardData
 
-Defined in: [src/types/structures/Contact.ts:1](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L1)
+Defined in: [src/types/structures/Contact.ts:1](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L1)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/structures/Contact.ts:1](https://github.com/TheJulianJara
 
 > `optional` **addresses?**: [`Adress`](Adress.md)[]
 
-Defined in: [src/types/structures/Contact.ts:2](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L2)
+Defined in: [src/types/structures/Contact.ts:2](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L2)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/structures/Contact.ts:2](https://github.com/TheJulianJara
 
 > `optional` **birthday?**: `Date`
 
-Defined in: [src/types/structures/Contact.ts:3](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L3)
+Defined in: [src/types/structures/Contact.ts:3](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L3)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/types/structures/Contact.ts:3](https://github.com/TheJulianJara
 
 > `optional` **company?**: [`Company`](Company.md)
 
-Defined in: [src/types/structures/Contact.ts:5](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L5)
+Defined in: [src/types/structures/Contact.ts:5](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L5)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/types/structures/Contact.ts:5](https://github.com/TheJulianJara
 
 > `optional` **country?**: [`Country`](Country.md)
 
-Defined in: [src/types/structures/Contact.ts:4](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L4)
+Defined in: [src/types/structures/Contact.ts:4](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L4)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/types/structures/Contact.ts:4](https://github.com/TheJulianJara
 
 > `optional` **emails?**: [`Email`](Email.md)[]
 
-Defined in: [src/types/structures/Contact.ts:6](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L6)
+Defined in: [src/types/structures/Contact.ts:6](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L6)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/types/structures/Contact.ts:6](https://github.com/TheJulianJara
 
 > **firstName**: `string`
 
-Defined in: [src/types/structures/Contact.ts:7](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L7)
+Defined in: [src/types/structures/Contact.ts:7](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L7)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [src/types/structures/Contact.ts:7](https://github.com/TheJulianJara
 
 > `optional` **formattedName?**: `string`
 
-Defined in: [src/types/structures/Contact.ts:10](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L10)
+Defined in: [src/types/structures/Contact.ts:10](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L10)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [src/types/structures/Contact.ts:10](https://github.com/TheJulianJar
 
 > `optional` **job?**: [`Job`](Job.md)
 
-Defined in: [src/types/structures/Contact.ts:11](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L11)
+Defined in: [src/types/structures/Contact.ts:11](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L11)
 
 ***
 
@@ -84,7 +84,7 @@ Defined in: [src/types/structures/Contact.ts:11](https://github.com/TheJulianJar
 
 > `optional` **lastName?**: `string`
 
-Defined in: [src/types/structures/Contact.ts:9](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L9)
+Defined in: [src/types/structures/Contact.ts:9](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L9)
 
 ***
 
@@ -92,7 +92,7 @@ Defined in: [src/types/structures/Contact.ts:9](https://github.com/TheJulianJara
 
 > `optional` **middleName?**: `string`
 
-Defined in: [src/types/structures/Contact.ts:8](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L8)
+Defined in: [src/types/structures/Contact.ts:8](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L8)
 
 ***
 
@@ -100,7 +100,7 @@ Defined in: [src/types/structures/Contact.ts:8](https://github.com/TheJulianJara
 
 > `optional` **namePrefix?**: `string`
 
-Defined in: [src/types/structures/Contact.ts:13](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L13)
+Defined in: [src/types/structures/Contact.ts:13](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L13)
 
 ***
 
@@ -108,7 +108,7 @@ Defined in: [src/types/structures/Contact.ts:13](https://github.com/TheJulianJar
 
 > **phones**: [`Phone`](Phone.md)[]
 
-Defined in: [src/types/structures/Contact.ts:12](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L12)
+Defined in: [src/types/structures/Contact.ts:12](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L12)
 
 ***
 
@@ -116,7 +116,7 @@ Defined in: [src/types/structures/Contact.ts:12](https://github.com/TheJulianJar
 
 > `optional` **urls?**: [`WebSite`](WebSite.md)[]
 
-Defined in: [src/types/structures/Contact.ts:15](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L15)
+Defined in: [src/types/structures/Contact.ts:15](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L15)
 
 ***
 
@@ -124,4 +124,4 @@ Defined in: [src/types/structures/Contact.ts:15](https://github.com/TheJulianJar
 
 > `optional` **userId?**: `string`
 
-Defined in: [src/types/structures/Contact.ts:14](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L14)
+Defined in: [src/types/structures/Contact.ts:14](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L14)

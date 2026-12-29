@@ -5,6 +5,7 @@ import type {
   UnblockUsersResponse,
 } from "../../types"
 import { WhatsAppApiException } from "../../errors/Messages"
+import { toUserReference } from "../../utils/recipient"
 import type { Client } from "../Client"
 
 /**
@@ -35,7 +36,7 @@ export class BlockedUsersManager {
 
     return this.client.makeApiRequest<BlockUsersResponse>("block_users", "POST", {
       messaging_product: "whatsapp",
-      block_users: waIds.map((user) => ({ user })),
+      block_users: waIds.map(toUserReference),
     })
   }
 
@@ -49,7 +50,7 @@ export class BlockedUsersManager {
 
     return this.client.makeApiRequest<UnblockUsersResponse>("block_users", "DELETE", {
       messaging_product: "whatsapp",
-      block_users: waIds.map((user) => ({ user })),
+      block_users: waIds.map(toUserReference),
     })
   }
 

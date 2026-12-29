@@ -4,15 +4,15 @@ title: "Interface: QrCodeRecord"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / QrCodeRecord
+[@somosobra/whatsapp.js](../globals.md) / QrCodeRecord
 
 # Interface: QrCodeRecord
 
-Defined in: [src/types/qrCodes.ts:6](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/qrCodes.ts#L6)
+Defined in: [src/types/qrCodes.ts:6](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/qrCodes.ts#L6)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/qrCodes.ts:6](https://github.com/TheJulianJara/whatsapp.j
 
 > **code**: `string`
 
-Defined in: [src/types/qrCodes.ts:7](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/qrCodes.ts#L7)
+Defined in: [src/types/qrCodes.ts:7](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/qrCodes.ts#L7)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/qrCodes.ts:7](https://github.com/TheJulianJara/whatsapp.j
 
 > **deep\_link\_url**: `string`
 
-Defined in: [src/types/qrCodes.ts:9](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/qrCodes.ts#L9)
+Defined in: [src/types/qrCodes.ts:9](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/qrCodes.ts#L9)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/types/qrCodes.ts:9](https://github.com/TheJulianJara/whatsapp.j
 
 > **prefilled\_message**: `string`
 
-Defined in: [src/types/qrCodes.ts:8](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/qrCodes.ts#L8)
+Defined in: [src/types/qrCodes.ts:8](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/qrCodes.ts#L8)
 
 ***
 
@@ -44,4 +44,4 @@ Defined in: [src/types/qrCodes.ts:8](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **qr\_image\_url?**: `string`
 
-Defined in: [src/types/qrCodes.ts:10](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/qrCodes.ts#L10)
+Defined in: [src/types/qrCodes.ts:10](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/qrCodes.ts#L10)

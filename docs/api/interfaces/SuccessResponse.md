@@ -4,15 +4,15 @@ title: "Interface: SuccessResponse"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / SuccessResponse
+[@somosobra/whatsapp.js](../globals.md) / SuccessResponse
 
 # Interface: SuccessResponse
 
-Defined in: [src/types/phoneNumbers.ts:72](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/phoneNumbers.ts#L72)
+Defined in: [src/types/phoneNumbers.ts:72](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/phoneNumbers.ts#L72)
 
 ## Properties
 
@@ -20,4 +20,4 @@ Defined in: [src/types/phoneNumbers.ts:72](https://github.com/TheJulianJara/what
 
 > **success**: `boolean`
 
-Defined in: [src/types/phoneNumbers.ts:73](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/phoneNumbers.ts#L73)
+Defined in: [src/types/phoneNumbers.ts:73](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/phoneNumbers.ts#L73)

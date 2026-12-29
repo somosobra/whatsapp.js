@@ -6,6 +6,11 @@ export interface ClientOptions {
      * phone number on the account, and managing message templates and Flows.
      */
     wabaId?: string;
+    /**
+     * Graph API version to call (e.g. "v28.0"). Defaults to the version this release was built and tested
+     * against, exported as `GRAPH_API_VERSION`. Override it only to try a newer version ahead of a release.
+     */
+    apiVersion?: string;
     webhook?: {
         verifyToken: string;
         port?: number;

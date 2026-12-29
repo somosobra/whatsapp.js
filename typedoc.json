@@ -2,7 +2,7 @@
   "$schema": "https://typedoc.org/schema.json",
   "entryPoints": ["./src/index.ts"],
   "out": "./docs-html",
-  "name": "@thejulianjara/whatsapp.js",
+  "name": "@somosobra/whatsapp.js",
   "readme": "./README.md",
   "tsconfig": "./tsconfig.json",
   "excludePrivate": true,
@@ -10,7 +10,7 @@
   "includeVersion": true,
   "categorizeByGroup": true,
   "navigationLinks": {
-    "GitHub": "https://github.com/TheJulianJara/whatsapp.js",
-    "npm": "https://www.npmjs.com/package/@thejulianjara/whatsapp.js"
+    "GitHub": "https://github.com/somosobra/whatsapp.js",
+    "npm": "https://www.npmjs.com/package/@somosobra/whatsapp.js"
   }
 }

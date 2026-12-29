@@ -4,15 +4,15 @@ title: "Interface: FlowDetails"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / FlowDetails
+[@somosobra/whatsapp.js](../globals.md) / FlowDetails
 
 # Interface: FlowDetails
 
-Defined in: [src/types/flows.ts:52](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L52)
+Defined in: [src/types/flows.ts:52](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L52)
 
 ## Extends
 
@@ -24,7 +24,7 @@ Defined in: [src/types/flows.ts:52](https://github.com/TheJulianJara/whatsapp.js
 
 > `optional` **application?**: `object`
 
-Defined in: [src/types/flows.ts:62](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L62)
+Defined in: [src/types/flows.ts:62](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L62)
 
 #### id
 
@@ -40,7 +40,7 @@ Defined in: [src/types/flows.ts:62](https://github.com/TheJulianJara/whatsapp.js
 
 > **categories**: [`FlowCategory`](../type-aliases/FlowCategory.md)[]
 
-Defined in: [src/types/flows.ts:49](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L49)
+Defined in: [src/types/flows.ts:49](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L49)
 
 #### Inherited from
 
@@ -52,7 +52,7 @@ Defined in: [src/types/flows.ts:49](https://github.com/TheJulianJara/whatsapp.js
 
 > `optional` **data\_api\_version?**: `string`
 
-Defined in: [src/types/flows.ts:55](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L55)
+Defined in: [src/types/flows.ts:55](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L55)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/types/flows.ts:55](https://github.com/TheJulianJara/whatsapp.js
 
 > `optional` **endpoint\_uri?**: `string`
 
-Defined in: [src/types/flows.ts:56](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L56)
+Defined in: [src/types/flows.ts:56](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L56)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [src/types/flows.ts:56](https://github.com/TheJulianJara/whatsapp.js
 
 > **id**: `string`
 
-Defined in: [src/types/flows.ts:46](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L46)
+Defined in: [src/types/flows.ts:46](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L46)
 
 #### Inherited from
 
@@ -80,7 +80,7 @@ Defined in: [src/types/flows.ts:46](https://github.com/TheJulianJara/whatsapp.js
 
 > `optional` **json\_version?**: `string`
 
-Defined in: [src/types/flows.ts:54](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L54)
+Defined in: [src/types/flows.ts:54](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L54)
 
 ***
 
@@ -88,7 +88,7 @@ Defined in: [src/types/flows.ts:54](https://github.com/TheJulianJara/whatsapp.js
 
 > **name**: `string`
 
-Defined in: [src/types/flows.ts:47](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L47)
+Defined in: [src/types/flows.ts:47](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L47)
 
 #### Inherited from
 
@@ -100,7 +100,7 @@ Defined in: [src/types/flows.ts:47](https://github.com/TheJulianJara/whatsapp.js
 
 > `optional` **preview?**: `object`
 
-Defined in: [src/types/flows.ts:57](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L57)
+Defined in: [src/types/flows.ts:57](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L57)
 
 #### expires\_at
 
@@ -116,7 +116,7 @@ Defined in: [src/types/flows.ts:57](https://github.com/TheJulianJara/whatsapp.js
 
 > **status**: [`FlowStatus`](../type-aliases/FlowStatus.md)
 
-Defined in: [src/types/flows.ts:48](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L48)
+Defined in: [src/types/flows.ts:48](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L48)
 
 #### Inherited from
 
@@ -128,7 +128,7 @@ Defined in: [src/types/flows.ts:48](https://github.com/TheJulianJara/whatsapp.js
 
 > `optional` **validation\_errors?**: [`FlowValidationError`](FlowValidationError.md)[]
 
-Defined in: [src/types/flows.ts:53](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L53)
+Defined in: [src/types/flows.ts:53](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L53)
 
 ***
 
@@ -136,7 +136,7 @@ Defined in: [src/types/flows.ts:53](https://github.com/TheJulianJara/whatsapp.js
 
 > `optional` **whatsapp\_business\_account?**: `object`
 
-Defined in: [src/types/flows.ts:61](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L61)
+Defined in: [src/types/flows.ts:61](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L61)
 
 #### id
 

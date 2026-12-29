@@ -4,15 +4,15 @@ title: "Interface: WebhookEvent"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / WebhookEvent
+[@somosobra/whatsapp.js](../globals.md) / WebhookEvent
 
 # Interface: WebhookEvent
 
-Defined in: [src/client/webhook/handlers/WebhookHandler.ts:35](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/webhook/handlers/WebhookHandler.ts#L35)
+Defined in: [src/client/webhook/handlers/WebhookHandler.ts:35](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/webhook/handlers/WebhookHandler.ts#L35)
 
 Interface for webhook event data
 
@@ -22,7 +22,7 @@ Interface for webhook event data
 
 > **data**: `any`
 
-Defined in: [src/client/webhook/handlers/WebhookHandler.ts:37](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/webhook/handlers/WebhookHandler.ts#L37)
+Defined in: [src/client/webhook/handlers/WebhookHandler.ts:37](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/webhook/handlers/WebhookHandler.ts#L37)
 
 ***
 
@@ -30,4 +30,4 @@ Defined in: [src/client/webhook/handlers/WebhookHandler.ts:37](https://github.co
 
 > **type**: [`EventType`](../enumerations/EventType.md)
 
-Defined in: [src/client/webhook/handlers/WebhookHandler.ts:36](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/webhook/handlers/WebhookHandler.ts#L36)
+Defined in: [src/client/webhook/handlers/WebhookHandler.ts:36](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/webhook/handlers/WebhookHandler.ts#L36)

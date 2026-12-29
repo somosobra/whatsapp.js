@@ -23,6 +23,8 @@ export declare class MessageCollector extends EventEmitter {
     private eventTypes;
     private time;
     private client;
+    /** Kept as a reference so stop() can remove the same listener the constructor added */
+    private readonly onEvent;
     /**
      * Creates a new message collector
      * @param client The client instance to collect messages from

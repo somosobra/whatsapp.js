@@ -7,6 +7,7 @@ import type {
   InitiateCallResponse,
 } from "../../types"
 import { WhatsAppApiException } from "../../errors/Messages"
+import { isBusinessScopedUserId } from "../../utils/recipient"
 import type { Client } from "../Client"
 
 /**
@@ -26,7 +27,7 @@ export class CallingManager {
 
   /**
    * Initiates a business-to-user call.
-   * @param to Recipient's WhatsApp ID (phone number, international format, no leading "+")
+   * @param to Recipient's WhatsApp ID (phone number, international format, no leading "+") or business-scoped user ID (BSUID)
    * @param session Optional SDP offer to send with the call request
    * @returns The initiated call's ID
    */
@@ -37,7 +38,7 @@ export class CallingManager {
 
     return this.client.makeApiRequest<InitiateCallResponse>("calls", "POST", {
       messaging_product: "whatsapp",
-      to,
+      ...(isBusinessScopedUserId(to) ? { recipient: to } : { to }),
       action: "connect",
       ...(session ? { session } : {}),
     })

@@ -4,15 +4,15 @@ title: "Class: LocationBuilder"
 parent: Classes
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / LocationBuilder
+[@somosobra/whatsapp.js](../globals.md) / LocationBuilder
 
 # Class: LocationBuilder
 
-Defined in: [src/models/Location.ts:16](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Location.ts#L16)
+Defined in: [src/models/Location.ts:16](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Location.ts#L16)
 
 Builder class for creating location messages.
 
@@ -37,7 +37,7 @@ const location = new LocationBuilder({
 
 > **new LocationBuilder**(`data`): `LocationBuilder`
 
-Defined in: [src/models/Location.ts:27](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Location.ts#L27)
+Defined in: [src/models/Location.ts:27](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Location.ts#L27)
 
 Creates a new LocationBuilder instance.
 
@@ -59,7 +59,7 @@ The initial location data.
 
 > `optional` **address?**: `string`
 
-Defined in: [src/models/Location.ts:18](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Location.ts#L18)
+Defined in: [src/models/Location.ts:18](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Location.ts#L18)
 
 #### Implementation of
 
@@ -71,7 +71,7 @@ Defined in: [src/models/Location.ts:18](https://github.com/TheJulianJara/whatsap
 
 > **latitude**: `number`
 
-Defined in: [src/models/Location.ts:19](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Location.ts#L19)
+Defined in: [src/models/Location.ts:19](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Location.ts#L19)
 
 #### Implementation of
 
@@ -83,7 +83,7 @@ Defined in: [src/models/Location.ts:19](https://github.com/TheJulianJara/whatsap
 
 > **longitude**: `number`
 
-Defined in: [src/models/Location.ts:20](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Location.ts#L20)
+Defined in: [src/models/Location.ts:20](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Location.ts#L20)
 
 #### Implementation of
 
@@ -95,7 +95,7 @@ Defined in: [src/models/Location.ts:20](https://github.com/TheJulianJara/whatsap
 
 > **name**: `string`
 
-Defined in: [src/models/Location.ts:17](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Location.ts#L17)
+Defined in: [src/models/Location.ts:17](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Location.ts#L17)
 
 #### Implementation of
 
@@ -107,7 +107,7 @@ Defined in: [src/models/Location.ts:17](https://github.com/TheJulianJara/whatsap
 
 > **phone\_number**: `number`
 
-Defined in: [src/models/Location.ts:21](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Location.ts#L21)
+Defined in: [src/models/Location.ts:21](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Location.ts#L21)
 
 #### Implementation of
 
@@ -119,7 +119,7 @@ Defined in: [src/models/Location.ts:21](https://github.com/TheJulianJara/whatsap
 
 > **getFullAddress**(): `string`
 
-Defined in: [src/models/Location.ts:35](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Location.ts#L35)
+Defined in: [src/models/Location.ts:35](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Location.ts#L35)
 
 Returns a formatted string with all location parts joined by commas.
 
@@ -135,7 +135,7 @@ The full address string.
 
 > **setAddress**(`address`): `void`
 
-Defined in: [src/models/Location.ts:58](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Location.ts#L58)
+Defined in: [src/models/Location.ts:58](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Location.ts#L58)
 
 Sets the street address.
 
@@ -157,7 +157,7 @@ The address string.
 
 > **setLatitude**(`latitude`): `void`
 
-Defined in: [src/models/Location.ts:66](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Location.ts#L66)
+Defined in: [src/models/Location.ts:66](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Location.ts#L66)
 
 Sets the latitude coordinate.
 
@@ -179,7 +179,7 @@ The latitude value.
 
 > **setLongitude**(`longitude`): `void`
 
-Defined in: [src/models/Location.ts:74](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Location.ts#L74)
+Defined in: [src/models/Location.ts:74](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Location.ts#L74)
 
 Sets the longitude coordinate.
 
@@ -201,7 +201,7 @@ The longitude value.
 
 > **setName**(`name`): `void`
 
-Defined in: [src/models/Location.ts:50](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Location.ts#L50)
+Defined in: [src/models/Location.ts:50](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Location.ts#L50)
 
 Sets the location name.
 
@@ -223,7 +223,7 @@ The name of the location.
 
 > **setPhoneNumber**(`number`): `void`
 
-Defined in: [src/models/Location.ts:82](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Location.ts#L82)
+Defined in: [src/models/Location.ts:82](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Location.ts#L82)
 
 Sets the phone number associated with the location.
 

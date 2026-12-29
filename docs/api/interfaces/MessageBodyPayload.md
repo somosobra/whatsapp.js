@@ -4,43 +4,23 @@ title: "Interface: MessageBodyPayload"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / MessageBodyPayload
+[@somosobra/whatsapp.js](../globals.md) / MessageBodyPayload
 
 # Interface: MessageBodyPayload
 
-Defined in: [src/types/message.ts:267](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L267)
+Defined in: [src/types/message.ts:335](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L335)
 
 ## Properties
-
-### address\_message?
-
-> `optional` **address\_message?**: `object`
-
-Defined in: [src/types/message.ts:312](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L312)
-
-#### country
-
-> **country**: `string`
-
-#### saved\_addresses?
-
-> `optional` **saved\_addresses?**: `object`[]
-
-#### values?
-
-> `optional` **values?**: `Record`\<`string`, `string`\>
-
-***
 
 ### audio?
 
 > `optional` **audio?**: `object`
 
-Defined in: [src/types/message.ts:295](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L295)
+Defined in: [src/types/message.ts:364](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L364)
 
 #### id?
 
@@ -50,13 +30,17 @@ Defined in: [src/types/message.ts:295](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **link?**: `string`
 
+#### voice?
+
+> `optional` **voice?**: `boolean`
+
 ***
 
 ### biz\_opaque\_callback\_data?
 
 > `optional` **biz\_opaque\_callback\_data?**: `string`
 
-Defined in: [src/types/message.ts:320](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L320)
+Defined in: [src/types/message.ts:382](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L382)
 
 ***
 
@@ -64,7 +48,7 @@ Defined in: [src/types/message.ts:320](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **contacts?**: [`ContactPayloadData`](ContactPayloadData.md)[]
 
-Defined in: [src/types/message.ts:309](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L309)
+Defined in: [src/types/message.ts:379](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L379)
 
 ***
 
@@ -72,7 +56,7 @@ Defined in: [src/types/message.ts:309](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **context?**: [`Context`](Context.md)
 
-Defined in: [src/types/message.ts:272](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L272)
+Defined in: [src/types/message.ts:341](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L341)
 
 ***
 
@@ -80,7 +64,7 @@ Defined in: [src/types/message.ts:272](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **document?**: `object`
 
-Defined in: [src/types/message.ts:289](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L289)
+Defined in: [src/types/message.ts:358](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L358)
 
 #### caption?
 
@@ -104,7 +88,7 @@ Defined in: [src/types/message.ts:289](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **image?**: `object`
 
-Defined in: [src/types/message.ts:284](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L284)
+Defined in: [src/types/message.ts:353](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L353)
 
 #### caption?
 
@@ -124,7 +108,7 @@ Defined in: [src/types/message.ts:284](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **interactive?**: [`InteractiveData`](InteractiveData.md)
 
-Defined in: [src/types/message.ts:310](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L310)
+Defined in: [src/types/message.ts:380](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L380)
 
 ***
 
@@ -132,7 +116,7 @@ Defined in: [src/types/message.ts:310](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **location?**: [`LocationData`](LocationData.md)
 
-Defined in: [src/types/message.ts:308](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L308)
+Defined in: [src/types/message.ts:378](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L378)
 
 ***
 
@@ -140,7 +124,7 @@ Defined in: [src/types/message.ts:308](https://github.com/TheJulianJara/whatsapp
 
 > **messaging\_product**: `string`
 
-Defined in: [src/types/message.ts:268](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L268)
+Defined in: [src/types/message.ts:336](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L336)
 
 ***
 
@@ -148,7 +132,15 @@ Defined in: [src/types/message.ts:268](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **reaction?**: [`ReactionData`](ReactionData.md)
 
-Defined in: [src/types/message.ts:311](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L311)
+Defined in: [src/types/message.ts:381](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L381)
+
+***
+
+### recipient?
+
+> `optional` **recipient?**: `string`
+
+Defined in: [src/types/message.ts:339](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L339)
 
 ***
 
@@ -156,7 +148,7 @@ Defined in: [src/types/message.ts:311](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **recipient\_type?**: `string`
 
-Defined in: [src/types/message.ts:269](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L269)
+Defined in: [src/types/message.ts:337](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L337)
 
 ***
 
@@ -164,7 +156,7 @@ Defined in: [src/types/message.ts:269](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **sticker?**: `object`
 
-Defined in: [src/types/message.ts:304](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L304)
+Defined in: [src/types/message.ts:374](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L374)
 
 #### id?
 
@@ -180,7 +172,7 @@ Defined in: [src/types/message.ts:304](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **template?**: `object`
 
-Defined in: [src/types/message.ts:277](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L277)
+Defined in: [src/types/message.ts:346](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L346)
 
 #### components?
 
@@ -204,7 +196,7 @@ Defined in: [src/types/message.ts:277](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **text?**: `object`
 
-Defined in: [src/types/message.ts:273](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L273)
+Defined in: [src/types/message.ts:342](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L342)
 
 #### body
 
@@ -216,11 +208,11 @@ Defined in: [src/types/message.ts:273](https://github.com/TheJulianJara/whatsapp
 
 ***
 
-### to
+### to?
 
-> **to**: `string`
+> `optional` **to?**: `string`
 
-Defined in: [src/types/message.ts:270](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L270)
+Defined in: [src/types/message.ts:338](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L338)
 
 ***
 
@@ -228,7 +220,7 @@ Defined in: [src/types/message.ts:270](https://github.com/TheJulianJara/whatsapp
 
 > **type**: [`MessageType`](../type-aliases/MessageType.md)
 
-Defined in: [src/types/message.ts:271](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L271)
+Defined in: [src/types/message.ts:340](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L340)
 
 ***
 
@@ -236,7 +228,7 @@ Defined in: [src/types/message.ts:271](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **video?**: `object`
 
-Defined in: [src/types/message.ts:299](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L299)
+Defined in: [src/types/message.ts:369](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L369)
 
 #### caption?
 

@@ -4,15 +4,15 @@ title: "Class: GroupManager"
 parent: Classes
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / GroupManager
+[@somosobra/whatsapp.js](../globals.md) / GroupManager
 
 # Class: GroupManager
 
-Defined in: [src/client/actions/Groups.ts:28](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Groups.ts#L28)
+Defined in: [src/client/actions/Groups.ts:29](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Groups.ts#L29)
 
 Manages WhatsApp groups: creation, settings, invite links, join requests, and participant
 removal. Requires the business phone number to be an Official Business Account (OBA)
@@ -25,7 +25,7 @@ people join via an invite link or by having their join request approved.
 
 > **new GroupManager**(`client`): `GroupManager`
 
-Defined in: [src/client/actions/Groups.ts:31](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Groups.ts#L31)
+Defined in: [src/client/actions/Groups.ts:32](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Groups.ts#L32)
 
 #### Parameters
 
@@ -43,7 +43,7 @@ Defined in: [src/client/actions/Groups.ts:31](https://github.com/TheJulianJara/w
 
 > **approveJoinRequests**(`groupId`, `joinRequestIds`): `Promise`\<[`ApproveGroupJoinRequestsResponse`](../interfaces/ApproveGroupJoinRequestsResponse.md)\>
 
-Defined in: [src/client/actions/Groups.ts:233](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Groups.ts#L233)
+Defined in: [src/client/actions/Groups.ts:234](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Groups.ts#L234)
 
 Approves pending join requests.
 
@@ -73,7 +73,7 @@ Which requests were approved, and which failed
 
 > **create**(`payload`): `Promise`\<[`CreateGroupResponse`](../interfaces/CreateGroupResponse.md)\>
 
-Defined in: [src/client/actions/Groups.ts:56](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Groups.ts#L56)
+Defined in: [src/client/actions/Groups.ts:57](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Groups.ts#L57)
 
 Creates a new group. The invite link isn't ready synchronously — it arrives via the
 `group_lifecycle_update` webhook once the group finishes being created.
@@ -98,7 +98,7 @@ The new group's ID
 
 > **delete**(`groupId`): `Promise`\<[`GroupSuccessResponse`](../interfaces/GroupSuccessResponse.md)\>
 
-Defined in: [src/client/actions/Groups.ts:153](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Groups.ts#L153)
+Defined in: [src/client/actions/Groups.ts:154](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Groups.ts#L154)
 
 Deletes a group.
 
@@ -122,7 +122,7 @@ API response
 
 > **get**(`groupId`, `fields?`): `Promise`\<[`GroupDetails`](../interfaces/GroupDetails.md)\>
 
-Defined in: [src/client/actions/Groups.ts:94](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Groups.ts#L94)
+Defined in: [src/client/actions/Groups.ts:95](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Groups.ts#L95)
 
 Gets details for a single group.
 
@@ -152,7 +152,7 @@ The group details
 
 > **getInviteLink**(`groupId`): `Promise`\<[`GroupInviteLinkResponse`](../interfaces/GroupInviteLinkResponse.md)\>
 
-Defined in: [src/client/actions/Groups.ts:166](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Groups.ts#L166)
+Defined in: [src/client/actions/Groups.ts:167](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Groups.ts#L167)
 
 Gets a group's current invite link.
 
@@ -176,7 +176,7 @@ The invite link
 
 > **getJoinRequests**(`groupId`): `Promise`\<[`ListGroupJoinRequestsResponse`](../interfaces/ListGroupJoinRequestsResponse.md)\>
 
-Defined in: [src/client/actions/Groups.ts:219](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Groups.ts#L219)
+Defined in: [src/client/actions/Groups.ts:220](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Groups.ts#L220)
 
 Lists pending join requests for a group with `join_approval_mode: "approval_required"`.
 
@@ -200,7 +200,7 @@ The list of pending join requests
 
 > **list**(`params?`): `Promise`\<[`ListGroupsResponse`](../interfaces/ListGroupsResponse.md)\>
 
-Defined in: [src/client/actions/Groups.ts:73](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Groups.ts#L73)
+Defined in: [src/client/actions/Groups.ts:74](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Groups.ts#L74)
 
 Lists groups the business phone number is part of.
 
@@ -224,7 +224,7 @@ The list of groups
 
 > **rejectJoinRequests**(`groupId`, `joinRequestIds`): `Promise`\<[`RejectGroupJoinRequestsResponse`](../interfaces/RejectGroupJoinRequestsResponse.md)\>
 
-Defined in: [src/client/actions/Groups.ts:253](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Groups.ts#L253)
+Defined in: [src/client/actions/Groups.ts:254](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Groups.ts#L254)
 
 Rejects pending join requests.
 
@@ -254,7 +254,7 @@ Which requests were rejected, and which failed
 
 > **removeParticipants**(`groupId`, `waIds`): `Promise`\<[`RemoveGroupParticipantsResponse`](../interfaces/RemoveGroupParticipantsResponse.md)\>
 
-Defined in: [src/client/actions/Groups.ts:195](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Groups.ts#L195)
+Defined in: [src/client/actions/Groups.ts:196](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Groups.ts#L196)
 
 Removes participants from a group (up to 8 per call).
 
@@ -270,7 +270,7 @@ Group ID
 
 `string`[]
 
-WhatsApp IDs of the participants to remove
+WhatsApp IDs or business-scoped user IDs (BSUIDs) of the participants to remove
 
 #### Returns
 
@@ -284,7 +284,7 @@ API response
 
 > **resetInviteLink**(`groupId`): `Promise`\<[`GroupInviteLinkResponse`](../interfaces/GroupInviteLinkResponse.md)\>
 
-Defined in: [src/client/actions/Groups.ts:179](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Groups.ts#L179)
+Defined in: [src/client/actions/Groups.ts:180](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Groups.ts#L180)
 
 Invalidates the current invite link and issues a new one.
 
@@ -308,7 +308,7 @@ The new invite link
 
 > **update**(`groupId`, `updates`): `Promise`\<[`GroupSuccessResponse`](../interfaces/GroupSuccessResponse.md)\>
 
-Defined in: [src/client/actions/Groups.ts:121](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Groups.ts#L121)
+Defined in: [src/client/actions/Groups.ts:122](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Groups.ts#L122)
 
 Updates a group's subject, description and/or profile picture.
 

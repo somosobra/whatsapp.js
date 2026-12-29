@@ -23,6 +23,8 @@ export type TemplateButtonType =
   | "CATALOG"
   | "MPM"
   | "FLOW"
+  | "VOICE_CALL"
+  | "REQUEST_CONTACT_INFO"
 
 export interface TemplateCreationButton {
   type: TemplateButtonType

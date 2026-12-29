@@ -4,15 +4,15 @@ title: "Interface: GroupJoinRequestActionError"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / GroupJoinRequestActionError
+[@somosobra/whatsapp.js](../globals.md) / GroupJoinRequestActionError
 
 # Interface: GroupJoinRequestActionError
 
-Defined in: [src/types/groups.ts:82](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L82)
+Defined in: [src/types/groups.ts:90](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L90)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/groups.ts:82](https://github.com/TheJulianJara/whatsapp.j
 
 > **errors**: `object`[]
 
-Defined in: [src/types/groups.ts:84](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L84)
+Defined in: [src/types/groups.ts:92](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L92)
 
 #### code
 
@@ -36,4 +36,4 @@ Defined in: [src/types/groups.ts:84](https://github.com/TheJulianJara/whatsapp.j
 
 > **join\_request\_id**: `string`
 
-Defined in: [src/types/groups.ts:83](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L83)
+Defined in: [src/types/groups.ts:91](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L91)

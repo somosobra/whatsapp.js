@@ -4,15 +4,15 @@ title: "Interface: GroupParticipant"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / GroupParticipant
+[@somosobra/whatsapp.js](../globals.md) / GroupParticipant
 
 # Interface: GroupParticipant
 
-Defined in: [src/types/groups.ts:23](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L23)
+Defined in: [src/types/groups.ts:23](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L23)
 
 ## Indexable
 
@@ -20,8 +20,34 @@ Defined in: [src/types/groups.ts:23](https://github.com/TheJulianJara/whatsapp.j
 
 ## Properties
 
-### wa\_id
+### parent\_user\_id?
 
-> **wa\_id**: `string`
+> `optional` **parent\_user\_id?**: `string`
 
-Defined in: [src/types/groups.ts:24](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L24)
+Defined in: [src/types/groups.ts:27](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L27)
+
+***
+
+### user\_id?
+
+> `optional` **user\_id?**: `string`
+
+Defined in: [src/types/groups.ts:26](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L26)
+
+***
+
+### username?
+
+> `optional` **username?**: `string`
+
+Defined in: [src/types/groups.ts:28](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L28)
+
+***
+
+### wa\_id?
+
+> `optional` **wa\_id?**: `string`
+
+Defined in: [src/types/groups.ts:25](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L25)
+
+Omitted when the user's phone number isn't available

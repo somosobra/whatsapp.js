@@ -2,6 +2,7 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.BlockedUsersManager = void 0;
 const Messages_1 = require("../../errors/Messages");
+const recipient_1 = require("../../utils/recipient");
 /**
  * Manages the phone number's block list: blocking/unblocking users and listing who's
  * currently blocked, via the `block_users` endpoint. Blocked users can't send messages
@@ -25,7 +26,7 @@ class BlockedUsersManager {
         this.validateWaIds(waIds);
         return this.client.makeApiRequest("block_users", "POST", {
             messaging_product: "whatsapp",
-            block_users: waIds.map((user) => ({ user })),
+            block_users: waIds.map(recipient_1.toUserReference),
         });
     }
     /**
@@ -37,7 +38,7 @@ class BlockedUsersManager {
         this.validateWaIds(waIds);
         return this.client.makeApiRequest("block_users", "DELETE", {
             messaging_product: "whatsapp",
-            block_users: waIds.map((user) => ({ user })),
+            block_users: waIds.map(recipient_1.toUserReference),
         });
     }
     /**

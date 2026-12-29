@@ -14,6 +14,7 @@ const BlockedUsers_1 = require("./actions/BlockedUsers");
 const IncomingMessage_1 = require("../models/IncomingMessage");
 const wa_api_cloud_service_1 = require("../services/wa-api-cloud.service");
 const WebhookHandler_1 = require("./webhook/handlers/WebhookHandler");
+const version_1 = require("../version");
 /**
  * This is the starting point for any WhatsApp Client and the main hub for interacting with the WhatsApp API Cloud
  */
@@ -27,7 +28,7 @@ class Client extends events_1.EventEmitter {
         this.quality = null;
         this.id = null;
         this.displayPhoneNumber = null;
-        const { phoneId, accessToken, webhook, wabaId } = options;
+        const { phoneId, accessToken, webhook, wabaId, apiVersion = version_1.GRAPH_API_VERSION } = options;
         if (!phoneId || !accessToken) {
             throw new Error("Phone ID and Access Token are required");
         }
@@ -46,7 +47,10 @@ class Client extends events_1.EventEmitter {
             }
             this.wabaId = wabaId;
         }
-        this.apiService = new wa_api_cloud_service_1.WhatsAppApiService(accessToken, "v25.0", phoneId);
+        if (!/^v\d+\.\d+$/.test(apiVersion)) {
+            throw new Error("API version must look like \"v27.0\"");
+        }
+        this.apiService = new wa_api_cloud_service_1.WhatsAppApiService(accessToken, apiVersion, phoneId);
         this.message = new Message_1.Message(this);
         this.phoneNumbers = new PhoneNumbers_1.PhoneNumberManager(this);
         this.flows = new Flows_1.FlowManager(this);

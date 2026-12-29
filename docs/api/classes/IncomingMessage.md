@@ -4,15 +4,15 @@ title: "Class: IncomingMessage"
 parent: Classes
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / IncomingMessage
+[@somosobra/whatsapp.js](../globals.md) / IncomingMessage
 
 # Class: IncomingMessage
 
-Defined in: [src/models/IncomingMessage.ts:8](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L8)
+Defined in: [src/models/IncomingMessage.ts:8](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L8)
 
 Represents a message received from WhatsApp
 
@@ -22,7 +22,7 @@ Represents a message received from WhatsApp
 
 > **new IncomingMessage**(`data`, `client`): `IncomingMessage`
 
-Defined in: [src/models/IncomingMessage.ts:31](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L31)
+Defined in: [src/models/IncomingMessage.ts:56](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L56)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [src/models/IncomingMessage.ts:31](https://github.com/TheJulianJara/
 
 > `optional` **audio?**: `any`
 
-Defined in: [src/models/IncomingMessage.ts:16](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L16)
+Defined in: [src/models/IncomingMessage.ts:28](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L28)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/models/IncomingMessage.ts:16](https://github.com/TheJulianJara/
 
 > `optional` **button?**: `any`
 
-Defined in: [src/models/IncomingMessage.ts:22](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L22)
+Defined in: [src/models/IncomingMessage.ts:34](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L34)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/models/IncomingMessage.ts:22](https://github.com/TheJulianJara/
 
 > `optional` **contacts?**: `any`[]
 
-Defined in: [src/models/IncomingMessage.ts:20](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L20)
+Defined in: [src/models/IncomingMessage.ts:32](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L32)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [src/models/IncomingMessage.ts:20](https://github.com/TheJulianJara/
 
 > `optional` **context?**: `any`
 
-Defined in: [src/models/IncomingMessage.ts:26](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L26)
+Defined in: [src/models/IncomingMessage.ts:38](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L38)
 
 ***
 
@@ -76,15 +76,76 @@ Defined in: [src/models/IncomingMessage.ts:26](https://github.com/TheJulianJara/
 
 > `optional` **document?**: `any`
 
-Defined in: [src/models/IncomingMessage.ts:18](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L18)
+Defined in: [src/models/IncomingMessage.ts:30](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L30)
 
 ***
 
-### from
+### errors?
 
-> **from**: `string`
+> `optional` **errors?**: `object`[]
 
-Defined in: [src/models/IncomingMessage.ts:11](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L11)
+Defined in: [src/models/IncomingMessage.ts:51](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L51)
+
+#### code
+
+> **code**: `number`
+
+#### error\_data?
+
+> `optional` **error\_data?**: `object`
+
+##### error\_data.details?
+
+> `optional` **details?**: `string`
+
+#### message?
+
+> `optional` **message?**: `string`
+
+#### title?
+
+> `optional` **title?**: `string`
+
+***
+
+### from?
+
+> `optional` **from?**: `string`
+
+Defined in: [src/models/IncomingMessage.ts:15](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L15)
+
+Sender's phone number. Undefined when the user adopted a username and their phone number isn't
+available: identify them by `from_user_id` instead.
+
+***
+
+### from\_parent\_user\_id?
+
+> `optional` **from\_parent\_user\_id?**: `string`
+
+Defined in: [src/models/IncomingMessage.ts:19](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L19)
+
+Sender's parent BSUID, only when parent BSUIDs are enabled for your business portfolio
+
+***
+
+### from\_user\_id?
+
+> `optional` **from\_user\_id?**: `string`
+
+Defined in: [src/models/IncomingMessage.ts:17](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L17)
+
+Sender's business-scoped user ID (BSUID)
+
+***
+
+### group\_id?
+
+> `optional` **group\_id?**: `string`
+
+Defined in: [src/models/IncomingMessage.ts:21](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L21)
+
+Group the message was sent to, only for group messages
 
 ***
 
@@ -92,7 +153,7 @@ Defined in: [src/models/IncomingMessage.ts:11](https://github.com/TheJulianJara/
 
 > **id**: `string`
 
-Defined in: [src/models/IncomingMessage.ts:10](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L10)
+Defined in: [src/models/IncomingMessage.ts:10](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L10)
 
 ***
 
@@ -100,7 +161,7 @@ Defined in: [src/models/IncomingMessage.ts:10](https://github.com/TheJulianJara/
 
 > `optional` **image?**: `any`
 
-Defined in: [src/models/IncomingMessage.ts:15](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L15)
+Defined in: [src/models/IncomingMessage.ts:27](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L27)
 
 ***
 
@@ -108,7 +169,7 @@ Defined in: [src/models/IncomingMessage.ts:15](https://github.com/TheJulianJara/
 
 > `optional` **interactive?**: `any`
 
-Defined in: [src/models/IncomingMessage.ts:21](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L21)
+Defined in: [src/models/IncomingMessage.ts:33](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L33)
 
 ***
 
@@ -116,7 +177,7 @@ Defined in: [src/models/IncomingMessage.ts:21](https://github.com/TheJulianJara/
 
 > `optional` **location?**: `any`
 
-Defined in: [src/models/IncomingMessage.ts:19](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L19)
+Defined in: [src/models/IncomingMessage.ts:31](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L31)
 
 ***
 
@@ -124,7 +185,25 @@ Defined in: [src/models/IncomingMessage.ts:19](https://github.com/TheJulianJara/
 
 > `optional` **order?**: `any`
 
-Defined in: [src/models/IncomingMessage.ts:25](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L25)
+Defined in: [src/models/IncomingMessage.ts:37](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L37)
+
+***
+
+### profile?
+
+> `optional` **profile?**: `object`
+
+Defined in: [src/models/IncomingMessage.ts:23](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L23)
+
+Sender's profile name and, if they adopted one, username
+
+#### name?
+
+> `optional` **name?**: `string`
+
+#### username?
+
+> `optional` **username?**: `string`
 
 ***
 
@@ -132,7 +211,7 @@ Defined in: [src/models/IncomingMessage.ts:25](https://github.com/TheJulianJara/
 
 > `optional` **reaction?**: `any`
 
-Defined in: [src/models/IncomingMessage.ts:23](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L23)
+Defined in: [src/models/IncomingMessage.ts:35](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L35)
 
 ***
 
@@ -140,7 +219,45 @@ Defined in: [src/models/IncomingMessage.ts:23](https://github.com/TheJulianJara/
 
 > `optional` **sticker?**: `any`
 
-Defined in: [src/models/IncomingMessage.ts:24](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L24)
+Defined in: [src/models/IncomingMessage.ts:36](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L36)
+
+***
+
+### system?
+
+> `optional` **system?**: `object`
+
+Defined in: [src/models/IncomingMessage.ts:40](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L40)
+
+System message content, e.g. when a user's phone number or BSUID changes
+
+#### body?
+
+> `optional` **body?**: `string`
+
+#### parent\_user\_id?
+
+> `optional` **parent\_user\_id?**: `string`
+
+#### previous\_parent\_user\_id?
+
+> `optional` **previous\_parent\_user\_id?**: `string`
+
+#### previous\_user\_id?
+
+> `optional` **previous\_user\_id?**: `string`
+
+#### type
+
+> **type**: `string`
+
+#### user\_id?
+
+> `optional` **user\_id?**: `string`
+
+#### wa\_id?
+
+> `optional` **wa\_id?**: `string`
 
 ***
 
@@ -148,7 +265,7 @@ Defined in: [src/models/IncomingMessage.ts:24](https://github.com/TheJulianJara/
 
 > `optional` **text?**: `string`
 
-Defined in: [src/models/IncomingMessage.ts:14](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L14)
+Defined in: [src/models/IncomingMessage.ts:26](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L26)
 
 ***
 
@@ -156,7 +273,7 @@ Defined in: [src/models/IncomingMessage.ts:14](https://github.com/TheJulianJara/
 
 > **timestamp**: `string`
 
-Defined in: [src/models/IncomingMessage.ts:12](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L12)
+Defined in: [src/models/IncomingMessage.ts:24](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L24)
 
 ***
 
@@ -164,7 +281,17 @@ Defined in: [src/models/IncomingMessage.ts:12](https://github.com/TheJulianJara/
 
 > **type**: `string`
 
-Defined in: [src/models/IncomingMessage.ts:13](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L13)
+Defined in: [src/models/IncomingMessage.ts:25](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L25)
+
+***
+
+### unsupported?
+
+> `optional` **unsupported?**: `Record`\<`string`, `unknown`\>
+
+Defined in: [src/models/IncomingMessage.ts:50](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L50)
+
+Details about a message type the Cloud API doesn't support
 
 ***
 
@@ -172,7 +299,7 @@ Defined in: [src/models/IncomingMessage.ts:13](https://github.com/TheJulianJara/
 
 > `optional` **video?**: `any`
 
-Defined in: [src/models/IncomingMessage.ts:17](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L17)
+Defined in: [src/models/IncomingMessage.ts:29](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L29)
 
 ## Methods
 
@@ -180,7 +307,7 @@ Defined in: [src/models/IncomingMessage.ts:17](https://github.com/TheJulianJara/
 
 > **forward**(`to`): `Promise`\<[`MessageApiResponse`](../interfaces/MessageApiResponse.md) \| `null`\>
 
-Defined in: [src/models/IncomingMessage.ts:101](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L101)
+Defined in: [src/models/IncomingMessage.ts:141](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L141)
 
 Forwards the message to another recipient
 
@@ -204,7 +331,7 @@ API response
 
 > **markAsRead**(): `Promise`\<`any`\>
 
-Defined in: [src/models/IncomingMessage.ts:76](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L76)
+Defined in: [src/models/IncomingMessage.ts:116](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L116)
 
 Marks the message as read
 
@@ -220,7 +347,7 @@ API response
 
 > **react**(`emoji`): `Promise`\<[`MessageApiResponse`](../interfaces/MessageApiResponse.md)\>
 
-Defined in: [src/models/IncomingMessage.ts:54](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L54)
+Defined in: [src/models/IncomingMessage.ts:94](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L94)
 
 Reacts to the message with an emoji
 
@@ -244,15 +371,18 @@ API response
 
 > **reply**(`payload`): `Promise`\<[`MessageApiResponse`](../interfaces/MessageApiResponse.md)\>
 
-Defined in: [src/models/IncomingMessage.ts:43](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L43)
+Defined in: [src/models/IncomingMessage.ts:79](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L79)
 
-Replies to the message with text
+Replies to the message, quoting it. Any recipient in the payload is ignored: the reply goes to the
+sender, or to the group when the message was sent to one.
 
 #### Parameters
 
 ##### payload
 
 [`MessagePayload`](../interfaces/MessagePayload.md)
+
+Content to send
 
 #### Returns
 
@@ -266,7 +396,7 @@ API response
 
 > **sendTypingIndicator**(): `Promise`\<`any`\>
 
-Defined in: [src/models/IncomingMessage.ts:88](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/IncomingMessage.ts#L88)
+Defined in: [src/models/IncomingMessage.ts:128](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/IncomingMessage.ts#L128)
 
 Shows a typing indicator to the sender
 

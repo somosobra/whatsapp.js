@@ -4,15 +4,15 @@ title: "Interface: InteractiveData"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / InteractiveData
+[@somosobra/whatsapp.js](../globals.md) / InteractiveData
 
 # Interface: InteractiveData
 
-Defined in: [src/types/message.ts:110](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L110)
+Defined in: [src/types/message.ts:142](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L142)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/message.ts:110](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **action?**: `object`
 
-Defined in: [src/types/message.ts:134](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L134)
+Defined in: [src/types/message.ts:181](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L181)
 
 #### button?
 
@@ -29,6 +29,12 @@ Defined in: [src/types/message.ts:134](https://github.com/TheJulianJara/whatsapp
 #### buttons?
 
 > `optional` **buttons?**: `object`[]
+
+#### cards?
+
+> `optional` **cards?**: [`CarouselCard`](../type-aliases/CarouselCard.md)[]
+
+Cards of a "carousel" message (2 to 10)
 
 #### catalog\_id?
 
@@ -74,13 +80,39 @@ Defined in: [src/types/message.ts:134](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **parameters?**: `object`
 
-##### parameters.display\_text
+##### Index Signature
 
-> **display\_text**: `string`
+\[`key`: `string`\]: `unknown`
 
-##### parameters.url
+##### parameters.display\_text?
 
-> **url**: `string`
+> `optional` **display\_text?**: `string`
+
+Button label ("cta_url", "voice_call")
+
+##### parameters.payload?
+
+> `optional` **payload?**: `string`
+
+Value returned in the call webhook's `cta_payload` ("voice_call")
+
+##### parameters.thumbnail\_product\_retailer\_id?
+
+> `optional` **thumbnail\_product\_retailer\_id?**: `string`
+
+Product whose image is used as thumbnail ("catalog_message")
+
+##### parameters.ttl\_minutes?
+
+> `optional` **ttl\_minutes?**: `number`
+
+Minutes the call button stays active, 1 to 43200 ("voice_call")
+
+##### parameters.url?
+
+> `optional` **url?**: `string`
+
+Button URL ("cta_url")
 
 #### product\_retailer\_id?
 
@@ -96,11 +128,13 @@ Defined in: [src/types/message.ts:134](https://github.com/TheJulianJara/whatsapp
 
 ***
 
-### body
+### body?
 
-> **body**: `object`
+> `optional` **body?**: `object`
 
-Defined in: [src/types/message.ts:128](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L128)
+Defined in: [src/types/message.ts:175](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L175)
+
+Optional for "product" and "call_permission_request"; required for every other type
 
 #### text
 
@@ -112,7 +146,7 @@ Defined in: [src/types/message.ts:128](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **footer?**: `object`
 
-Defined in: [src/types/message.ts:131](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L131)
+Defined in: [src/types/message.ts:178](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L178)
 
 #### text
 
@@ -124,7 +158,7 @@ Defined in: [src/types/message.ts:131](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **header?**: `object`
 
-Defined in: [src/types/message.ts:112](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L112)
+Defined in: [src/types/message.ts:158](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L158)
 
 #### document?
 
@@ -174,6 +208,6 @@ Defined in: [src/types/message.ts:112](https://github.com/TheJulianJara/whatsapp
 
 ### type
 
-> **type**: `"text"` \| `"address_message"` \| `"button"` \| `"flow"` \| `"list"` \| `"product"` \| `"product_list"` \| `"cta_url"` \| `"location_request_message"`
+> **type**: `"text"` \| `"button"` \| `"flow"` \| `"cta_url"` \| `"product"` \| `"list"` \| `"product_list"` \| `"location_request_message"` \| `"address_message"` \| `"carousel"` \| `"catalog_message"` \| `"voice_call"` \| `"call_permission_request"` \| `"request_contact_info"`
 
-Defined in: [src/types/message.ts:111](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L111)
+Defined in: [src/types/message.ts:143](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L143)

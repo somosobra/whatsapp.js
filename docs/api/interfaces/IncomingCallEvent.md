@@ -4,15 +4,15 @@ title: "Interface: IncomingCallEvent"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / IncomingCallEvent
+[@somosobra/whatsapp.js](../globals.md) / IncomingCallEvent
 
 # Interface: IncomingCallEvent
 
-Defined in: [src/types/calling.ts:43](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/calling.ts#L43)
+Defined in: [src/types/calling.ts:43](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/calling.ts#L43)
 
 Normalized shape of a single entry from the `calls` webhook field
 
@@ -26,7 +26,7 @@ Normalized shape of a single entry from the `calls` webhook field
 
 > `optional` **direction?**: `string`
 
-Defined in: [src/types/calling.ts:49](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/calling.ts#L49)
+Defined in: [src/types/calling.ts:55](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/calling.ts#L55)
 
 ***
 
@@ -34,15 +34,33 @@ Defined in: [src/types/calling.ts:49](https://github.com/TheJulianJara/whatsapp.
 
 > **event**: `string`
 
-Defined in: [src/types/calling.ts:47](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/calling.ts#L47)
+Defined in: [src/types/calling.ts:53](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/calling.ts#L53)
 
 ***
 
-### from
+### from?
 
-> **from**: `string`
+> `optional` **from?**: `string`
 
-Defined in: [src/types/calling.ts:45](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/calling.ts#L45)
+Defined in: [src/types/calling.ts:46](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/calling.ts#L46)
+
+Omitted when the user's phone number isn't available
+
+***
+
+### from\_parent\_user\_id?
+
+> `optional` **from\_parent\_user\_id?**: `string`
+
+Defined in: [src/types/calling.ts:48](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/calling.ts#L48)
+
+***
+
+### from\_user\_id?
+
+> `optional` **from\_user\_id?**: `string`
+
+Defined in: [src/types/calling.ts:47](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/calling.ts#L47)
 
 ***
 
@@ -50,7 +68,7 @@ Defined in: [src/types/calling.ts:45](https://github.com/TheJulianJara/whatsapp.
 
 > **id**: `string`
 
-Defined in: [src/types/calling.ts:44](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/calling.ts#L44)
+Defined in: [src/types/calling.ts:44](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/calling.ts#L44)
 
 ***
 
@@ -58,7 +76,7 @@ Defined in: [src/types/calling.ts:44](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **session?**: [`CallSdpSession`](CallSdpSession.md)
 
-Defined in: [src/types/calling.ts:50](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/calling.ts#L50)
+Defined in: [src/types/calling.ts:56](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/calling.ts#L56)
 
 ***
 
@@ -66,12 +84,30 @@ Defined in: [src/types/calling.ts:50](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **timestamp?**: `string`
 
-Defined in: [src/types/calling.ts:48](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/calling.ts#L48)
+Defined in: [src/types/calling.ts:54](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/calling.ts#L54)
 
 ***
 
-### to
+### to?
 
-> **to**: `string`
+> `optional` **to?**: `string`
 
-Defined in: [src/types/calling.ts:46](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/calling.ts#L46)
+Defined in: [src/types/calling.ts:50](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/calling.ts#L50)
+
+Omitted when the user's phone number isn't available
+
+***
+
+### to\_parent\_user\_id?
+
+> `optional` **to\_parent\_user\_id?**: `string`
+
+Defined in: [src/types/calling.ts:52](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/calling.ts#L52)
+
+***
+
+### to\_user\_id?
+
+> `optional` **to\_user\_id?**: `string`
+
+Defined in: [src/types/calling.ts:51](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/calling.ts#L51)

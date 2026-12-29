@@ -4,15 +4,15 @@ title: "Interface: FlowPreviewResponse"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / FlowPreviewResponse
+[@somosobra/whatsapp.js](../globals.md) / FlowPreviewResponse
 
 # Interface: FlowPreviewResponse
 
-Defined in: [src/types/flows.ts:113](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L113)
+Defined in: [src/types/flows.ts:113](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L113)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/flows.ts:113](https://github.com/TheJulianJara/whatsapp.j
 
 > **id**: `string`
 
-Defined in: [src/types/flows.ts:114](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L114)
+Defined in: [src/types/flows.ts:114](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L114)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/flows.ts:114](https://github.com/TheJulianJara/whatsapp.j
 
 > **preview**: `object`
 
-Defined in: [src/types/flows.ts:115](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L115)
+Defined in: [src/types/flows.ts:115](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L115)
 
 #### expires\_at
 

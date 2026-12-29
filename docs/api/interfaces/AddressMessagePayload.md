@@ -4,75 +4,47 @@ title: "Interface: AddressMessagePayload"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / AddressMessagePayload
+[@somosobra/whatsapp.js](../globals.md) / AddressMessagePayload
 
 # Interface: AddressMessagePayload
 
-Defined in: [src/types/message.ts:376](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L376)
+Defined in: [src/types/message.ts:443](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L443)
 
 ## Properties
 
-### address\_message
+### interactive
 
-> **address\_message**: `object`
+> **interactive**: `object`
 
-Defined in: [src/types/message.ts:381](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L381)
+Defined in: [src/types/message.ts:448](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L448)
 
-#### country
+#### action
 
-> **country**: `string`
+> **action**: `object`
 
-#### saved\_addresses?
+##### action.name
 
-> `optional` **saved\_addresses?**: `object`[]
+> **name**: `"address_message"`
 
-#### values?
+##### action.parameters
 
-> `optional` **values?**: `object`
+> **parameters**: `Omit`\<[`AddressMessageData`](AddressMessageData.md), `"body"`\>
 
-##### values.address?
+#### body
 
-> `optional` **address?**: `string`
+> **body**: `object`
 
-##### values.building\_name?
+##### body.text
 
-> `optional` **building\_name?**: `string`
+> **text**: `string`
 
-##### values.city?
+#### type
 
-> `optional` **city?**: `string`
-
-##### values.floor\_number?
-
-> `optional` **floor\_number?**: `string`
-
-##### values.in\_pin\_code?
-
-> `optional` **in\_pin\_code?**: `string`
-
-##### values.landmark\_area?
-
-> `optional` **landmark\_area?**: `string`
-
-##### values.name?
-
-> `optional` **name?**: `string`
-
-##### values.phone\_number?
-
-> `optional` **phone\_number?**: `string`
-
-##### values.state?
-
-> `optional` **state?**: `string`
-
-##### values.tower\_number?
-
-> `optional` **tower\_number?**: `string`
+> **type**: `"address_message"`
 
 ***
 
@@ -80,7 +52,7 @@ Defined in: [src/types/message.ts:381](https://github.com/TheJulianJara/whatsapp
 
 > **messaging\_product**: `string`
 
-Defined in: [src/types/message.ts:377](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L377)
+Defined in: [src/types/message.ts:444](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L444)
 
 ***
 
@@ -88,7 +60,7 @@ Defined in: [src/types/message.ts:377](https://github.com/TheJulianJara/whatsapp
 
 > **recipient\_type**: `string`
 
-Defined in: [src/types/message.ts:378](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L378)
+Defined in: [src/types/message.ts:445](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L445)
 
 ***
 
@@ -96,12 +68,12 @@ Defined in: [src/types/message.ts:378](https://github.com/TheJulianJara/whatsapp
 
 > **to**: `string`
 
-Defined in: [src/types/message.ts:379](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L379)
+Defined in: [src/types/message.ts:446](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L446)
 
 ***
 
 ### type
 
-> **type**: `"address_message"`
+> **type**: `"interactive"`
 
-Defined in: [src/types/message.ts:380](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L380)
+Defined in: [src/types/message.ts:447](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L447)

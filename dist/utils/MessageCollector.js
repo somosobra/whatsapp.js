@@ -15,6 +15,10 @@ class MessageCollector extends events_1.EventEmitter {
      */
     constructor(client, options = {}, eventTypes = [WebhookHandler_1.EventType.MESSAGE_RECEIVED, WebhookHandler_1.EventType.INTERACTION_CREATE]) {
         super();
+        /** Kept as a reference so stop() can remove the same listener the constructor added */
+        this.onEvent = (message) => {
+            this.handleCollect(message);
+        };
         if (!client.getWebhookHandler()) {
             throw new Error("Webhook handler is not initialized. Please provide webhook options when creating the client.");
         }
@@ -30,7 +34,7 @@ class MessageCollector extends events_1.EventEmitter {
         this.handler.registerCollector(this);
         // Set up event listeners
         this.eventTypes.forEach((eventType) => {
-            this.handler.on(eventType, this.handleCollect.bind(this));
+            this.handler.on(eventType, this.onEvent);
         });
         // Set up timeout if provided
         this.timeout = this.time ? setTimeout(() => this.stop(), this.time) : null;
@@ -72,7 +76,7 @@ class MessageCollector extends events_1.EventEmitter {
         this.handler.unregisterCollector(this);
         // Remove event listeners
         this.eventTypes.forEach((eventType) => {
-            this.handler.removeListener(eventType, this.handleCollect.bind(this));
+            this.handler.removeListener(eventType, this.onEvent);
         });
         // Emit end event
         this.emit("end", this.collected);

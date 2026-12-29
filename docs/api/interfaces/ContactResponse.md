@@ -4,15 +4,15 @@ title: "Interface: ContactResponse"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / ContactResponse
+[@somosobra/whatsapp.js](../globals.md) / ContactResponse
 
 # Interface: ContactResponse
 
-Defined in: [src/types/message.ts:331](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L331)
+Defined in: [src/types/message.ts:393](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L393)
 
 ## Properties
 
@@ -20,12 +20,34 @@ Defined in: [src/types/message.ts:331](https://github.com/TheJulianJara/whatsapp
 
 > **input**: `string`
 
-Defined in: [src/types/message.ts:332](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L332)
+Defined in: [src/types/message.ts:395](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L395)
+
+The recipient exactly as it was sent: phone number, BSUID or group ID
 
 ***
 
-### wa\_id
+### parent\_user\_id?
 
-> **wa\_id**: `string`
+> `optional` **parent\_user\_id?**: `string`
 
-Defined in: [src/types/message.ts:333](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L333)
+Defined in: [src/types/message.ts:400](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L400)
+
+***
+
+### user\_id?
+
+> `optional` **user\_id?**: `string`
+
+Defined in: [src/types/message.ts:399](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L399)
+
+Only present when the message was sent to a BSUID
+
+***
+
+### wa\_id?
+
+> `optional` **wa\_id?**: `string`
+
+Defined in: [src/types/message.ts:397](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L397)
+
+Only present when the message was sent to a phone number

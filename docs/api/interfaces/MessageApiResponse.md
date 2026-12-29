@@ -4,15 +4,15 @@ title: "Interface: MessageApiResponse"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / MessageApiResponse
+[@somosobra/whatsapp.js](../globals.md) / MessageApiResponse
 
 # Interface: MessageApiResponse
 
-Defined in: [src/types/message.ts:324](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L324)
+Defined in: [src/types/message.ts:386](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L386)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/message.ts:324](https://github.com/TheJulianJara/whatsapp
 
 > **contacts**: [`ContactResponse`](ContactResponse.md)[]
 
-Defined in: [src/types/message.ts:326](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L326)
+Defined in: [src/types/message.ts:388](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L388)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/message.ts:326](https://github.com/TheJulianJara/whatsapp
 
 > **messages**: `Message`[]
 
-Defined in: [src/types/message.ts:327](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L327)
+Defined in: [src/types/message.ts:389](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L389)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [src/types/message.ts:327](https://github.com/TheJulianJara/whatsapp
 
 > **messaging\_product**: `string`
 
-Defined in: [src/types/message.ts:325](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L325)
+Defined in: [src/types/message.ts:387](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L387)

@@ -14,7 +14,7 @@ var __exportStar = (this && this.__exportStar) || function(m, exports) {
     for (var p in m) if (p !== "default" && !Object.prototype.hasOwnProperty.call(exports, p)) __createBinding(exports, m, p);
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.isErrorCode = exports.getErrorMessage = exports.WhatsAppApiException = exports.WhatsAppErrorCode = exports.BlockedUsersManager = exports.QrCodeManager = exports.ConversationalAutomationManager = exports.CallingManager = exports.TemplateManager = exports.GroupManager = exports.FlowManager = exports.PhoneNumberManager = exports.Message = exports.Client = void 0;
+exports.isBusinessScopedUserId = exports.isErrorCode = exports.getErrorMessage = exports.WhatsAppApiException = exports.WhatsAppErrorCode = exports.GRAPH_API_VERSION = exports.BlockedUsersManager = exports.QrCodeManager = exports.ConversationalAutomationManager = exports.CallingManager = exports.TemplateManager = exports.GroupManager = exports.FlowManager = exports.PhoneNumberManager = exports.Message = exports.Client = void 0;
 // Export the main classes
 var Client_1 = require("./client/Client");
 Object.defineProperty(exports, "Client", { enumerable: true, get: function () { return Client_1.Client; } });
@@ -36,6 +36,9 @@ var QrCodes_1 = require("./client/actions/QrCodes");
 Object.defineProperty(exports, "QrCodeManager", { enumerable: true, get: function () { return QrCodes_1.QrCodeManager; } });
 var BlockedUsers_1 = require("./client/actions/BlockedUsers");
 Object.defineProperty(exports, "BlockedUsersManager", { enumerable: true, get: function () { return BlockedUsers_1.BlockedUsersManager; } });
+// Export the Graph API version this release targets
+var version_1 = require("./version");
+Object.defineProperty(exports, "GRAPH_API_VERSION", { enumerable: true, get: function () { return version_1.GRAPH_API_VERSION; } });
 // Export types
 __exportStar(require("./types"), exports);
 // Export WS utilites
@@ -49,6 +52,8 @@ Object.defineProperty(exports, "getErrorMessage", { enumerable: true, get: funct
 var wa_api_cloud_service_1 = require("./services/wa-api-cloud.service");
 Object.defineProperty(exports, "isErrorCode", { enumerable: true, get: function () { return wa_api_cloud_service_1.isErrorCode; } });
 __exportStar(require("./utils/MessageCollector"), exports);
+var recipient_1 = require("./utils/recipient");
+Object.defineProperty(exports, "isBusinessScopedUserId", { enumerable: true, get: function () { return recipient_1.isBusinessScopedUserId; } });
 // Export builders
 __exportStar(require("./models/Location"), exports);
 __exportStar(require("./models/Contact"), exports);

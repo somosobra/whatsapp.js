@@ -32,6 +32,15 @@ describe('BlockedUsersManager', () => {
       });
     });
 
+    it('blocks users by BSUID', async () => {
+      await manager.block(['5491100000000', 'US.13491208655302741918']);
+
+      expect(client.makeApiRequest).toHaveBeenCalledWith('block_users', 'POST', {
+        messaging_product: 'whatsapp',
+        block_users: [{ user: '5491100000000' }, { user_id: 'US.13491208655302741918' }],
+      });
+    });
+
     it('throws when the list is empty', async () => {
       await expect(manager.block([])).rejects.toThrow(/At least one WhatsApp ID/);
       expect(client.makeApiRequest).not.toHaveBeenCalled();

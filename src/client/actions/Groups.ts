@@ -13,6 +13,7 @@ import type {
   UpdateGroupPayload,
 } from "../../types"
 import { WhatsAppApiException } from "../../errors/Messages"
+import { toUserReference } from "../../utils/recipient"
 import type { Client } from "../Client"
 
 const MAX_SUBJECT_LENGTH = 128
@@ -189,7 +190,7 @@ export class GroupManager {
   /**
    * Removes participants from a group (up to 8 per call).
    * @param groupId Group ID
-   * @param waIds WhatsApp IDs of the participants to remove
+   * @param waIds WhatsApp IDs or business-scoped user IDs (BSUIDs) of the participants to remove
    * @returns API response
    */
   async removeParticipants(groupId: string, waIds: string[]): Promise<RemoveGroupParticipantsResponse> {
@@ -207,7 +208,7 @@ export class GroupManager {
 
     return this.client.makeGraphRequest<RemoveGroupParticipantsResponse>(`${groupId}/participants`, "DELETE", {
       messaging_product: "whatsapp",
-      participants: waIds.map((user) => ({ user })),
+      participants: waIds.map(toUserReference),
     })
   }
 

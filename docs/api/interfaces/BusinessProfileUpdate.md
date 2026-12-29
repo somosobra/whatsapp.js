@@ -4,15 +4,15 @@ title: "Interface: BusinessProfileUpdate"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / BusinessProfileUpdate
+[@somosobra/whatsapp.js](../globals.md) / BusinessProfileUpdate
 
 # Interface: BusinessProfileUpdate
 
-Defined in: [src/types/client.ts:56](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L56)
+Defined in: [src/types/client.ts:61](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L61)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/client.ts:56](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **about?**: `string`
 
-Defined in: [src/types/client.ts:57](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L57)
+Defined in: [src/types/client.ts:62](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L62)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/client.ts:57](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **address?**: `string`
 
-Defined in: [src/types/client.ts:58](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L58)
+Defined in: [src/types/client.ts:63](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L63)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/types/client.ts:58](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **description?**: `string`
 
-Defined in: [src/types/client.ts:59](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L59)
+Defined in: [src/types/client.ts:64](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L64)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/types/client.ts:59](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **email?**: `string`
 
-Defined in: [src/types/client.ts:60](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L60)
+Defined in: [src/types/client.ts:65](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L65)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/types/client.ts:60](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **profile\_picture\_url?**: `string`
 
-Defined in: [src/types/client.ts:61](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L61)
+Defined in: [src/types/client.ts:66](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L66)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/types/client.ts:61](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **vertical?**: `string`
 
-Defined in: [src/types/client.ts:63](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L63)
+Defined in: [src/types/client.ts:68](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L68)
 
 ***
 
@@ -68,4 +68,4 @@ Defined in: [src/types/client.ts:63](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **websites?**: `string`[]
 
-Defined in: [src/types/client.ts:62](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L62)
+Defined in: [src/types/client.ts:67](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L67)

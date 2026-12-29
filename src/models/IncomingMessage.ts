@@ -1,5 +1,5 @@
 import type { Client } from "../client/Client"
-import type { MessageApiResponse, FileAttachment, MessagePayload } from "../types"
+import type { MessageApiResponse, MessagePayload } from "../types"
 import { WhatsAppApiException } from "../errors/Messages"
 
 /**
@@ -8,7 +8,19 @@ import { WhatsAppApiException } from "../errors/Messages"
 export class IncomingMessage {
   // Message properties
   public id!: string
-  public from!: string
+  /**
+   * Sender's phone number. Undefined when the user adopted a username and their phone number isn't
+   * available: identify them by `from_user_id` instead.
+   */
+  public from?: string
+  /** Sender's business-scoped user ID (BSUID) */
+  public from_user_id?: string
+  /** Sender's parent BSUID, only when parent BSUIDs are enabled for your business portfolio */
+  public from_parent_user_id?: string
+  /** Group the message was sent to, only for group messages */
+  public group_id?: string
+  /** Sender's profile name and, if they adopted one, username */
+  public profile?: { name?: string; username?: string }
   public timestamp!: string
   public type!: string
   public text?: string
@@ -24,6 +36,19 @@ export class IncomingMessage {
   public sticker?: any
   public order?: any
   public context?: any
+  /** System message content, e.g. when a user's phone number or BSUID changes */
+  public system?: {
+    type: string
+    body?: string
+    wa_id?: string
+    user_id?: string
+    parent_user_id?: string
+    previous_user_id?: string
+    previous_parent_user_id?: string
+  }
+  /** Details about a message type the Cloud API doesn't support */
+  public unsupported?: Record<string, unknown>
+  public errors?: Array<{ code: number; title?: string; message?: string; error_data?: { details?: string } }>
 
   // Reference to the client
   private client: Client
@@ -36,14 +61,29 @@ export class IncomingMessage {
   }
 
   /**
-   * Replies to the message with text
-   * @param content Text content to send
+   * Where a response to this message goes: the group it was sent to, the sender's phone number or,
+   * when the phone number isn't available, the sender's BSUID.
+   */
+  private replyTarget(): Pick<MessagePayload, "to" | "recipient" | "recipient_type"> {
+    if (this.group_id) return { to: this.group_id, recipient_type: "group" }
+    if (this.from) return { to: this.from }
+    return { recipient: this.from_user_id }
+  }
+
+  /**
+   * Replies to the message, quoting it. Any recipient in the payload is ignored: the reply goes to the
+   * sender, or to the group when the message was sent to one.
+   * @param payload Content to send
    * @returns API response
    */
   async reply(payload: MessagePayload): Promise<MessageApiResponse> {
-    payload.to = this.from;
-    payload.context = { message_id: this.id };
-    return this.client.message.send(payload)
+    return this.client.message.send({
+      ...payload,
+      to: undefined,
+      recipient: undefined,
+      ...this.replyTarget(),
+      context: { message_id: this.id },
+    })
   }
 
   /**
@@ -61,7 +101,7 @@ export class IncomingMessage {
     }
 
     return this.client.message.send({
-      to: this.from,
+      ...this.replyTarget(),
       reaction: {
         message_id: this.id,
         emoji,

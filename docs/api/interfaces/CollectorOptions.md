@@ -4,15 +4,15 @@ title: "Interface: CollectorOptions"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / CollectorOptions
+[@somosobra/whatsapp.js](../globals.md) / CollectorOptions
 
 # Interface: CollectorOptions
 
-Defined in: [src/utils/MessageCollector.ts:6](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/utils/MessageCollector.ts#L6)
+Defined in: [src/utils/MessageCollector.ts:6](https://github.com/somosobra/whatsapp.js/blob/prod/src/utils/MessageCollector.ts#L6)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/utils/MessageCollector.ts:6](https://github.com/TheJulianJara/w
 
 > `optional` **filter?**: (`message`) => `boolean`
 
-Defined in: [src/utils/MessageCollector.ts:9](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/utils/MessageCollector.ts#L9)
+Defined in: [src/utils/MessageCollector.ts:9](https://github.com/somosobra/whatsapp.js/blob/prod/src/utils/MessageCollector.ts#L9)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/utils/MessageCollector.ts:9](https://github.com/TheJulianJara/w
 
 > `optional` **max?**: `number`
 
-Defined in: [src/utils/MessageCollector.ts:8](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/utils/MessageCollector.ts#L8)
+Defined in: [src/utils/MessageCollector.ts:8](https://github.com/somosobra/whatsapp.js/blob/prod/src/utils/MessageCollector.ts#L8)
 
 ***
 
@@ -46,4 +46,4 @@ Defined in: [src/utils/MessageCollector.ts:8](https://github.com/TheJulianJara/w
 
 > `optional` **time?**: `number`
 
-Defined in: [src/utils/MessageCollector.ts:7](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/utils/MessageCollector.ts#L7)
+Defined in: [src/utils/MessageCollector.ts:7](https://github.com/somosobra/whatsapp.js/blob/prod/src/utils/MessageCollector.ts#L7)

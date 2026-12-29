@@ -2,6 +2,7 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.GroupManager = void 0;
 const Messages_1 = require("../../errors/Messages");
+const recipient_1 = require("../../utils/recipient");
 const MAX_SUBJECT_LENGTH = 128;
 const MAX_DESCRIPTION_LENGTH = 2048;
 const MAX_PARTICIPANTS_PER_REMOVE_CALL = 8;
@@ -152,7 +153,7 @@ class GroupManager {
     /**
      * Removes participants from a group (up to 8 per call).
      * @param groupId Group ID
-     * @param waIds WhatsApp IDs of the participants to remove
+     * @param waIds WhatsApp IDs or business-scoped user IDs (BSUIDs) of the participants to remove
      * @returns API response
      */
     async removeParticipants(groupId, waIds) {
@@ -167,7 +168,7 @@ class GroupManager {
         }
         return this.client.makeGraphRequest(`${groupId}/participants`, "DELETE", {
             messaging_product: "whatsapp",
-            participants: waIds.map((user) => ({ user })),
+            participants: waIds.map(recipient_1.toUserReference),
         });
     }
     /**

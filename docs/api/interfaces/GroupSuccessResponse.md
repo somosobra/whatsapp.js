@@ -4,15 +4,15 @@ title: "Interface: GroupSuccessResponse"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / GroupSuccessResponse
+[@somosobra/whatsapp.js](../globals.md) / GroupSuccessResponse
 
 # Interface: GroupSuccessResponse
 
-Defined in: [src/types/groups.ts:47](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L47)
+Defined in: [src/types/groups.ts:51](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L51)
 
 ## Properties
 
@@ -20,4 +20,4 @@ Defined in: [src/types/groups.ts:47](https://github.com/TheJulianJara/whatsapp.j
 
 > **success**: `boolean`
 
-Defined in: [src/types/groups.ts:48](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L48)
+Defined in: [src/types/groups.ts:52](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L52)

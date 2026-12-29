@@ -4,15 +4,15 @@ title: "Enumeration: WhatsAppErrorCode"
 parent: Enumerations
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / WhatsAppErrorCode
+[@somosobra/whatsapp.js](../globals.md) / WhatsAppErrorCode
 
 # Enumeration: WhatsAppErrorCode
 
-Defined in: [src/errors/ErrorCodes.ts:5](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L5)
+Defined in: [src/errors/ErrorCodes.ts:5](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L5)
 
 Enumeration of WhatsApp API error codes.
 Reference: https://developers.facebook.com/docs/whatsapp/cloud-api/support/error-codes
@@ -23,7 +23,7 @@ Reference: https://developers.facebook.com/docs/whatsapp/cloud-api/support/error
 
 > **ACCESS\_TOKEN\_INVALID**: `190`
 
-Defined in: [src/errors/ErrorCodes.ts:10](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L10)
+Defined in: [src/errors/ErrorCodes.ts:10](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L10)
 
 ***
 
@@ -31,7 +31,7 @@ Defined in: [src/errors/ErrorCodes.ts:10](https://github.com/TheJulianJara/whats
 
 > **API\_PERMISSION\_ISSUE**: `200`
 
-Defined in: [src/errors/ErrorCodes.ts:12](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L12)
+Defined in: [src/errors/ErrorCodes.ts:12](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L12)
 
 ***
 
@@ -39,7 +39,7 @@ Defined in: [src/errors/ErrorCodes.ts:12](https://github.com/TheJulianJara/whats
 
 > **AUTHENTICATION\_FAILED**: `0`
 
-Defined in: [src/errors/ErrorCodes.ts:7](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L7)
+Defined in: [src/errors/ErrorCodes.ts:7](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L7)
 
 ***
 
@@ -47,7 +47,15 @@ Defined in: [src/errors/ErrorCodes.ts:7](https://github.com/TheJulianJara/whatsa
 
 > **BLOCKED\_PROCESS**: `132068`
 
-Defined in: [src/errors/ErrorCodes.ts:50](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L50)
+Defined in: [src/errors/ErrorCodes.ts:67](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L67)
+
+***
+
+### BSUID\_RECIPIENT\_NOT\_SUPPORTED
+
+> **BSUID\_RECIPIENT\_NOT\_SUPPORTED**: `131062`
+
+Defined in: [src/errors/ErrorCodes.ts:47](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L47)
 
 ***
 
@@ -55,7 +63,7 @@ Defined in: [src/errors/ErrorCodes.ts:50](https://github.com/TheJulianJara/whats
 
 > **CAN\_NOT\_SEND\_MESSAGE\_TO\_THIS\_COUNTRY**: `130497`
 
-Defined in: [src/errors/ErrorCodes.ts:16](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L16)
+Defined in: [src/errors/ErrorCodes.ts:16](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L16)
 
 ***
 
@@ -63,7 +71,7 @@ Defined in: [src/errors/ErrorCodes.ts:16](https://github.com/TheJulianJara/whats
 
 > **COMMERCIAL\_ACCOUNT\_UNDER\_MAINTENANCE**: `131057`
 
-Defined in: [src/errors/ErrorCodes.ts:40](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L40)
+Defined in: [src/errors/ErrorCodes.ts:45](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L45)
 
 ***
 
@@ -71,7 +79,7 @@ Defined in: [src/errors/ErrorCodes.ts:40](https://github.com/TheJulianJara/whats
 
 > **CONTENT\_OF\_TEMPLATE\_VIOLATION\_TERMS**: `132007`
 
-Defined in: [src/errors/ErrorCodes.ts:46](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L46)
+Defined in: [src/errors/ErrorCodes.ts:60](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L60)
 
 ***
 
@@ -79,7 +87,7 @@ Defined in: [src/errors/ErrorCodes.ts:46](https://github.com/TheJulianJara/whats
 
 > **COULD\_NOT\_SEND\_MESSAGE\_DUE\_TO\_UNKNOWN\_ERROR**: `131000`
 
-Defined in: [src/errors/ErrorCodes.ts:25](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L25)
+Defined in: [src/errors/ErrorCodes.ts:26](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L26)
 
 ***
 
@@ -87,7 +95,7 @@ Defined in: [src/errors/ErrorCodes.ts:25](https://github.com/TheJulianJara/whats
 
 > **DELETED\_PHONE\_NUMBER**: `33`
 
-Defined in: [src/errors/ErrorCodes.ts:22](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L22)
+Defined in: [src/errors/ErrorCodes.ts:23](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L23)
 
 ***
 
@@ -95,7 +103,7 @@ Defined in: [src/errors/ErrorCodes.ts:22](https://github.com/TheJulianJara/whats
 
 > **DOWNLOADING\_MULTIMEDIA\_ERROR**: `131052`
 
-Defined in: [src/errors/ErrorCodes.ts:38](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L38)
+Defined in: [src/errors/ErrorCodes.ts:42](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L42)
 
 ***
 
@@ -103,7 +111,7 @@ Defined in: [src/errors/ErrorCodes.ts:38](https://github.com/TheJulianJara/whats
 
 > **FAILURE\_ATTEMPT\_TO\_CANCEL\_REGISTRATION**: `133000`
 
-Defined in: [src/errors/ErrorCodes.ts:54](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L54)
+Defined in: [src/errors/ErrorCodes.ts:71](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L71)
 
 ***
 
@@ -111,7 +119,7 @@ Defined in: [src/errors/ErrorCodes.ts:54](https://github.com/TheJulianJara/whats
 
 > **FREQUENCY\_LIMIT\_REACHED**: `80007`
 
-Defined in: [src/errors/ErrorCodes.ts:70](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L70)
+Defined in: [src/errors/ErrorCodes.ts:87](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L87)
 
 ***
 
@@ -119,7 +127,15 @@ Defined in: [src/errors/ErrorCodes.ts:70](https://github.com/TheJulianJara/whats
 
 > **FUNCTION\_OR\_PERMISSION\_PROBLEM**: `3`
 
-Defined in: [src/errors/ErrorCodes.ts:8](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L8)
+Defined in: [src/errors/ErrorCodes.ts:8](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L8)
+
+***
+
+### INVALID\_PAGINATION\_CURSOR
+
+> **INVALID\_PAGINATION\_CURSOR**: `131059`
+
+Defined in: [src/errors/ErrorCodes.ts:46](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L46)
 
 ***
 
@@ -127,7 +143,7 @@ Defined in: [src/errors/ErrorCodes.ts:8](https://github.com/TheJulianJara/whatsa
 
 > **INVALID\_PARAMETER**: `100`
 
-Defined in: [src/errors/ErrorCodes.ts:11](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L11)
+Defined in: [src/errors/ErrorCodes.ts:11](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L11)
 
 ***
 
@@ -135,7 +151,7 @@ Defined in: [src/errors/ErrorCodes.ts:11](https://github.com/TheJulianJara/whats
 
 > **INVALID\_PARAMETER\_VALUES**: `131009`
 
-Defined in: [src/errors/ErrorCodes.ts:28](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L28)
+Defined in: [src/errors/ErrorCodes.ts:29](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L29)
 
 ***
 
@@ -143,7 +159,15 @@ Defined in: [src/errors/ErrorCodes.ts:28](https://github.com/TheJulianJara/whats
 
 > **INVALID\_PARAMETERS**: `100`
 
-Defined in: [src/errors/ErrorCodes.ts:23](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L23)
+Defined in: [src/errors/ErrorCodes.ts:24](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L24)
+
+***
+
+### INVALID\_TEST\_PHONE\_NUMBER
+
+> **INVALID\_TEST\_PHONE\_NUMBER**: `131032`
+
+Defined in: [src/errors/ErrorCodes.ts:34](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L34)
 
 ***
 
@@ -151,7 +175,7 @@ Defined in: [src/errors/ErrorCodes.ts:23](https://github.com/TheJulianJara/whats
 
 > **ISSUER\_AND\_RECIPIENTS\_ARE\_SAME**: `131021`
 
-Defined in: [src/errors/ErrorCodes.ts:30](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L30)
+Defined in: [src/errors/ErrorCodes.ts:31](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L31)
 
 ***
 
@@ -159,7 +183,7 @@ Defined in: [src/errors/ErrorCodes.ts:30](https://github.com/TheJulianJara/whats
 
 > **LIMIT\_ON\_ACCOUNT\_REGISTRATION**: `133016`
 
-Defined in: [src/errors/ErrorCodes.ts:74](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L74)
+Defined in: [src/errors/ErrorCodes.ts:91](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L91)
 
 ***
 
@@ -167,7 +191,7 @@ Defined in: [src/errors/ErrorCodes.ts:74](https://github.com/TheJulianJara/whats
 
 > **LIMIT\_SENDING\_TO\_SAME\_NUMBER**: `131056`
 
-Defined in: [src/errors/ErrorCodes.ts:73](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L73)
+Defined in: [src/errors/ErrorCodes.ts:90](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L90)
 
 ***
 
@@ -175,7 +199,31 @@ Defined in: [src/errors/ErrorCodes.ts:73](https://github.com/TheJulianJara/whats
 
 > **LIMITED\_PROCESS**: `132069`
 
-Defined in: [src/errors/ErrorCodes.ts:51](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L51)
+Defined in: [src/errors/ErrorCodes.ts:68](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L68)
+
+***
+
+### MARKETING\_MESSAGE\_NOT\_DELIVERED
+
+> **MARKETING\_MESSAGE\_NOT\_DELIVERED**: `131066`
+
+Defined in: [src/errors/ErrorCodes.ts:51](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L51)
+
+***
+
+### MARKETING\_TEMPLATES\_DISABLED
+
+> **MARKETING\_TEMPLATES\_DISABLED**: `131063`
+
+Defined in: [src/errors/ErrorCodes.ts:48](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L48)
+
+***
+
+### MAX\_PRICE\_NOT\_AVAILABLE\_IN\_COUNTRY
+
+> **MAX\_PRICE\_NOT\_AVAILABLE\_IN\_COUNTRY**: `131065`
+
+Defined in: [src/errors/ErrorCodes.ts:50](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L50)
 
 ***
 
@@ -183,7 +231,7 @@ Defined in: [src/errors/ErrorCodes.ts:51](https://github.com/TheJulianJara/whats
 
 > **MESSAGE\_SENT\_AS\_NO\_EXPERIMENT**: `130472`
 
-Defined in: [src/errors/ErrorCodes.ts:24](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L24)
+Defined in: [src/errors/ErrorCodes.ts:25](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L25)
 
 ***
 
@@ -191,7 +239,15 @@ Defined in: [src/errors/ErrorCodes.ts:24](https://github.com/TheJulianJara/whats
 
 > **META\_DENIED\_MESSAGE\_DELIVERY**: `131049`
 
-Defined in: [src/errors/ErrorCodes.ts:36](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L36)
+Defined in: [src/errors/ErrorCodes.ts:39](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L39)
+
+***
+
+### METHOD\_NOT\_ALLOWED
+
+> **METHOD\_NOT\_ALLOWED**: `131055`
+
+Defined in: [src/errors/ErrorCodes.ts:44](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L44)
 
 ***
 
@@ -199,7 +255,7 @@ Defined in: [src/errors/ErrorCodes.ts:36](https://github.com/TheJulianJara/whats
 
 > **MISSING\_REQUIRED\_PARAMETER**: `131008`
 
-Defined in: [src/errors/ErrorCodes.ts:27](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L27)
+Defined in: [src/errors/ErrorCodes.ts:28](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L28)
 
 ***
 
@@ -207,7 +263,7 @@ Defined in: [src/errors/ErrorCodes.ts:27](https://github.com/TheJulianJara/whats
 
 > **MISSING\_TEMPLATE\_PARAMETERS**: `132000`
 
-Defined in: [src/errors/ErrorCodes.ts:43](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L43)
+Defined in: [src/errors/ErrorCodes.ts:57](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L57)
 
 ***
 
@@ -215,7 +271,7 @@ Defined in: [src/errors/ErrorCodes.ts:43](https://github.com/TheJulianJara/whats
 
 > **NON\_EXISTENT\_OR\_NOT\_APPROVED\_TEMPLATE**: `132001`
 
-Defined in: [src/errors/ErrorCodes.ts:44](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L44)
+Defined in: [src/errors/ErrorCodes.ts:58](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L58)
 
 ***
 
@@ -223,7 +279,23 @@ Defined in: [src/errors/ErrorCodes.ts:44](https://github.com/TheJulianJara/whats
 
 > **NOT\_COMPATIBLE\_MESSAGE**: `131051`
 
-Defined in: [src/errors/ErrorCodes.ts:37](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L37)
+Defined in: [src/errors/ErrorCodes.ts:41](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L41)
+
+***
+
+### NOT\_CONVERSATION\_OWNER
+
+> **NOT\_CONVERSATION\_OWNER**: `131070`
+
+Defined in: [src/errors/ErrorCodes.ts:52](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L52)
+
+***
+
+### ONLY\_MARKETING\_MESSAGES\_SUPPORTED
+
+> **ONLY\_MARKETING\_MESSAGES\_SUPPORTED**: `134100`
+
+Defined in: [src/errors/ErrorCodes.ts:54](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L54)
 
 ***
 
@@ -231,7 +303,15 @@ Defined in: [src/errors/ErrorCodes.ts:37](https://github.com/TheJulianJara/whats
 
 > **PAYMENT\_ERROR**: `131042`
 
-Defined in: [src/errors/ErrorCodes.ts:33](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L33)
+Defined in: [src/errors/ErrorCodes.ts:36](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L36)
+
+***
+
+### PAYMENTS\_TERMS\_NOT\_ACCEPTED
+
+> **PAYMENTS\_TERMS\_NOT\_ACCEPTED**: `134011`
+
+Defined in: [src/errors/ErrorCodes.ts:53](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L53)
 
 ***
 
@@ -239,7 +319,7 @@ Defined in: [src/errors/ErrorCodes.ts:33](https://github.com/TheJulianJara/whats
 
 > **PERFORMANCE\_LIMIT\_REACHED**: `130429`
 
-Defined in: [src/errors/ErrorCodes.ts:71](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L71)
+Defined in: [src/errors/ErrorCodes.ts:88](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L88)
 
 ***
 
@@ -247,7 +327,7 @@ Defined in: [src/errors/ErrorCodes.ts:71](https://github.com/TheJulianJara/whats
 
 > **PERMISSION\_DENIED**: `10`
 
-Defined in: [src/errors/ErrorCodes.ts:9](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L9)
+Defined in: [src/errors/ErrorCodes.ts:9](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L9)
 
 ***
 
@@ -255,7 +335,7 @@ Defined in: [src/errors/ErrorCodes.ts:9](https://github.com/TheJulianJara/whatsa
 
 > **PERMISSION\_NOT\_GRANTED\_OR\_REMOVED**: `131005`
 
-Defined in: [src/errors/ErrorCodes.ts:26](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L26)
+Defined in: [src/errors/ErrorCodes.ts:27](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L27)
 
 ***
 
@@ -263,7 +343,7 @@ Defined in: [src/errors/ErrorCodes.ts:26](https://github.com/TheJulianJara/whats
 
 > **PHONE\_NUMBER\_HAS\_NO\_APPROVED\_NAME**: `131037`
 
-Defined in: [src/errors/ErrorCodes.ts:32](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L32)
+Defined in: [src/errors/ErrorCodes.ts:35](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L35)
 
 ***
 
@@ -271,7 +351,7 @@ Defined in: [src/errors/ErrorCodes.ts:32](https://github.com/TheJulianJara/whats
 
 > **PHONE\_NUMBER\_REGISTRATION\_ERROR**: `131045`
 
-Defined in: [src/errors/ErrorCodes.ts:34](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L34)
+Defined in: [src/errors/ErrorCodes.ts:37](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L37)
 
 ***
 
@@ -279,7 +359,7 @@ Defined in: [src/errors/ErrorCodes.ts:34](https://github.com/TheJulianJara/whats
 
 > **PIN\_ENTERED\_VERY\_FAST**: `133009`
 
-Defined in: [src/errors/ErrorCodes.ts:59](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L59)
+Defined in: [src/errors/ErrorCodes.ts:76](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L76)
 
 ***
 
@@ -287,7 +367,7 @@ Defined in: [src/errors/ErrorCodes.ts:59](https://github.com/TheJulianJara/whats
 
 > **RATELIMIT**: `4`
 
-Defined in: [src/errors/ErrorCodes.ts:69](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L69)
+Defined in: [src/errors/ErrorCodes.ts:86](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L86)
 
 ***
 
@@ -295,7 +375,7 @@ Defined in: [src/errors/ErrorCodes.ts:69](https://github.com/TheJulianJara/whats
 
 > **RATELIMIT\_ON\_SYNCHRONIZATION**: `2593107`
 
-Defined in: [src/errors/ErrorCodes.ts:65](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L65)
+Defined in: [src/errors/ErrorCodes.ts:82](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L82)
 
 ***
 
@@ -303,7 +383,31 @@ Defined in: [src/errors/ErrorCodes.ts:65](https://github.com/TheJulianJara/whats
 
 > **RECENTLY\_REMOVED\_NUMBER**: `133015`
 
-Defined in: [src/errors/ErrorCodes.ts:61](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L61)
+Defined in: [src/errors/ErrorCodes.ts:78](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L78)
+
+***
+
+### RECIPIENT\_BLOCKED\_BY\_BUSINESS
+
+> **RECIPIENT\_BLOCKED\_BY\_BUSINESS**: `130403`
+
+Defined in: [src/errors/ErrorCodes.ts:18](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L18)
+
+***
+
+### RECIPIENT\_NOT\_IN\_ALLOWED\_LIST
+
+> **RECIPIENT\_NOT\_IN\_ALLOWED\_LIST**: `131030`
+
+Defined in: [src/errors/ErrorCodes.ts:33](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L33)
+
+***
+
+### RECIPIENT\_OPTED\_OUT\_OF\_MARKETING
+
+> **RECIPIENT\_OPTED\_OUT\_OF\_MARKETING**: `131050`
+
+Defined in: [src/errors/ErrorCodes.ts:40](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L40)
 
 ***
 
@@ -311,7 +415,7 @@ Defined in: [src/errors/ErrorCodes.ts:61](https://github.com/TheJulianJara/whats
 
 > **REQUIRED\_TO\_VERIFY\_NUMBER\_AGAIN**: `133006`
 
-Defined in: [src/errors/ErrorCodes.ts:57](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L57)
+Defined in: [src/errors/ErrorCodes.ts:74](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L74)
 
 ***
 
@@ -319,7 +423,7 @@ Defined in: [src/errors/ErrorCodes.ts:57](https://github.com/TheJulianJara/whats
 
 > **RESTRICTED\_OR\_DISABLED\_ACCOUNT**: `131031`
 
-Defined in: [src/errors/ErrorCodes.ts:17](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L17)
+Defined in: [src/errors/ErrorCodes.ts:17](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L17)
 
 ***
 
@@ -327,7 +431,7 @@ Defined in: [src/errors/ErrorCodes.ts:17](https://github.com/TheJulianJara/whats
 
 > **SERVER\_DOWN\_OR\_OVERLOADED**: `2`
 
-Defined in: [src/errors/ErrorCodes.ts:21](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L21)
+Defined in: [src/errors/ErrorCodes.ts:22](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L22)
 
 ***
 
@@ -335,7 +439,7 @@ Defined in: [src/errors/ErrorCodes.ts:21](https://github.com/TheJulianJara/whats
 
 > **SERVER\_TEMPORARILY\_UNAVAILABLE**: `133004`
 
-Defined in: [src/errors/ErrorCodes.ts:55](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L55)
+Defined in: [src/errors/ErrorCodes.ts:72](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L72)
 
 ***
 
@@ -343,7 +447,7 @@ Defined in: [src/errors/ErrorCodes.ts:55](https://github.com/TheJulianJara/whats
 
 > **SERVICE\_UNAVAILABLE**: `131016`
 
-Defined in: [src/errors/ErrorCodes.ts:29](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L29)
+Defined in: [src/errors/ErrorCodes.ts:30](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L30)
 
 ***
 
@@ -351,7 +455,7 @@ Defined in: [src/errors/ErrorCodes.ts:29](https://github.com/TheJulianJara/whats
 
 > **SPAM\_FREQUENCY\_LIMIT\_REACHED**: `131048`
 
-Defined in: [src/errors/ErrorCodes.ts:72](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L72)
+Defined in: [src/errors/ErrorCodes.ts:89](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L89)
 
 ***
 
@@ -359,7 +463,15 @@ Defined in: [src/errors/ErrorCodes.ts:72](https://github.com/TheJulianJara/whats
 
 > **SYNCHRONIZATION\_NOT\_AVAILABLE\_AFTER\_24\_HOURS**: `2593108`
 
-Defined in: [src/errors/ErrorCodes.ts:66](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L66)
+Defined in: [src/errors/ErrorCodes.ts:83](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L83)
+
+***
+
+### TEMPLATE\_CLASSIFICATION\_LIMIT\_REACHED
+
+> **TEMPLATE\_CLASSIFICATION\_LIMIT\_REACHED**: `131064`
+
+Defined in: [src/errors/ErrorCodes.ts:49](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L49)
 
 ***
 
@@ -367,7 +479,7 @@ Defined in: [src/errors/ErrorCodes.ts:66](https://github.com/TheJulianJara/whats
 
 > **TEMPLATE\_IN\_PAUSE\_DUE\_TO\_LOW\_QUALITY**: `132015`
 
-Defined in: [src/errors/ErrorCodes.ts:48](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L48)
+Defined in: [src/errors/ErrorCodes.ts:62](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L62)
 
 ***
 
@@ -375,7 +487,31 @@ Defined in: [src/errors/ErrorCodes.ts:48](https://github.com/TheJulianJara/whats
 
 > **TEMPLATE\_PERMANENTLY\_DISABLED**: `132016`
 
-Defined in: [src/errors/ErrorCodes.ts:49](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L49)
+Defined in: [src/errors/ErrorCodes.ts:63](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L63)
+
+***
+
+### TEMPLATE\_STILL\_SYNCING
+
+> **TEMPLATE\_STILL\_SYNCING**: `134101`
+
+Defined in: [src/errors/ErrorCodes.ts:65](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L65)
+
+***
+
+### TEMPLATE\_UNAVAILABLE
+
+> **TEMPLATE\_UNAVAILABLE**: `134102`
+
+Defined in: [src/errors/ErrorCodes.ts:66](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L66)
+
+***
+
+### TEMPLATE\_VALIDATION\_ERROR
+
+> **TEMPLATE\_VALIDATION\_ERROR**: `132018`
+
+Defined in: [src/errors/ErrorCodes.ts:64](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L64)
 
 ***
 
@@ -383,7 +519,7 @@ Defined in: [src/errors/ErrorCodes.ts:49](https://github.com/TheJulianJara/whats
 
 > **TEMPORARILY\_RESTRICTED\_OR\_DISABLED\_ACCOUNT**: `368`
 
-Defined in: [src/errors/ErrorCodes.ts:15](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L15)
+Defined in: [src/errors/ErrorCodes.ts:15](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L15)
 
 ***
 
@@ -391,7 +527,7 @@ Defined in: [src/errors/ErrorCodes.ts:15](https://github.com/TheJulianJara/whats
 
 > **TOO\_MANY\_WRONG\_ATTEMPTS**: `133008`
 
-Defined in: [src/errors/ErrorCodes.ts:58](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L58)
+Defined in: [src/errors/ErrorCodes.ts:75](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L75)
 
 ***
 
@@ -399,7 +535,7 @@ Defined in: [src/errors/ErrorCodes.ts:58](https://github.com/TheJulianJara/whats
 
 > **UNABLE\_TO\_DELIVER\_MESSAGE**: `131026`
 
-Defined in: [src/errors/ErrorCodes.ts:31](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L31)
+Defined in: [src/errors/ErrorCodes.ts:32](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L32)
 
 ***
 
@@ -407,7 +543,7 @@ Defined in: [src/errors/ErrorCodes.ts:31](https://github.com/TheJulianJara/whats
 
 > **UNABLE\_TO\_SEND\_MESSAGE\_DUE\_TO\_PARAMETERS**: `135000`
 
-Defined in: [src/errors/ErrorCodes.ts:62](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L62)
+Defined in: [src/errors/ErrorCodes.ts:79](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L79)
 
 ***
 
@@ -415,7 +551,7 @@ Defined in: [src/errors/ErrorCodes.ts:62](https://github.com/TheJulianJara/whats
 
 > **UNKNOWN\_REQUEST**: `1`
 
-Defined in: [src/errors/ErrorCodes.ts:20](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L20)
+Defined in: [src/errors/ErrorCodes.ts:21](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L21)
 
 ***
 
@@ -423,7 +559,7 @@ Defined in: [src/errors/ErrorCodes.ts:20](https://github.com/TheJulianJara/whats
 
 > **UNREGISTERED\_NUMBER\_ON\_WHATSAPP\_BUSINESS**: `133010`
 
-Defined in: [src/errors/ErrorCodes.ts:60](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L60)
+Defined in: [src/errors/ErrorCodes.ts:77](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L77)
 
 ***
 
@@ -431,7 +567,7 @@ Defined in: [src/errors/ErrorCodes.ts:60](https://github.com/TheJulianJara/whats
 
 > **UPLOADING\_MULTIMEDIA\_ERROR**: `131053`
 
-Defined in: [src/errors/ErrorCodes.ts:39](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L39)
+Defined in: [src/errors/ErrorCodes.ts:43](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L43)
 
 ***
 
@@ -439,7 +575,7 @@ Defined in: [src/errors/ErrorCodes.ts:39](https://github.com/TheJulianJara/whats
 
 > **VERY\_LONG\_TRANSLATED\_TEXT**: `132005`
 
-Defined in: [src/errors/ErrorCodes.ts:45](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L45)
+Defined in: [src/errors/ErrorCodes.ts:59](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L59)
 
 ***
 
@@ -447,7 +583,7 @@ Defined in: [src/errors/ErrorCodes.ts:45](https://github.com/TheJulianJara/whats
 
 > **WAITING\_TIME\_FOR\_INTERACTION**: `131047`
 
-Defined in: [src/errors/ErrorCodes.ts:35](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L35)
+Defined in: [src/errors/ErrorCodes.ts:38](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L38)
 
 ***
 
@@ -455,7 +591,7 @@ Defined in: [src/errors/ErrorCodes.ts:35](https://github.com/TheJulianJara/whats
 
 > **WRONG\_PARAMETER\_FORMAT**: `132012`
 
-Defined in: [src/errors/ErrorCodes.ts:47](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L47)
+Defined in: [src/errors/ErrorCodes.ts:61](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L61)
 
 ***
 
@@ -463,4 +599,4 @@ Defined in: [src/errors/ErrorCodes.ts:47](https://github.com/TheJulianJara/whats
 
 > **WRONG\_TWO\_FACTOR\_AUTHENTICATION**: `133005`
 
-Defined in: [src/errors/ErrorCodes.ts:56](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L56)
+Defined in: [src/errors/ErrorCodes.ts:73](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L73)

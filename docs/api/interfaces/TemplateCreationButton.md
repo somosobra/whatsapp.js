@@ -4,15 +4,15 @@ title: "Interface: TemplateCreationButton"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / TemplateCreationButton
+[@somosobra/whatsapp.js](../globals.md) / TemplateCreationButton
 
 # Interface: TemplateCreationButton
 
-Defined in: [src/types/templates.ts:27](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L27)
+Defined in: [src/types/templates.ts:29](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L29)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/templates.ts:27](https://github.com/TheJulianJara/whatsap
 
 > `optional` **example?**: `string`[]
 
-Defined in: [src/types/templates.ts:32](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L32)
+Defined in: [src/types/templates.ts:34](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L34)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/templates.ts:32](https://github.com/TheJulianJara/whatsap
 
 > `optional` **flow\_action?**: `"navigate"` \| `"data_exchange"`
 
-Defined in: [src/types/templates.ts:34](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L34)
+Defined in: [src/types/templates.ts:36](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L36)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/types/templates.ts:34](https://github.com/TheJulianJara/whatsap
 
 > `optional` **flow\_id?**: `string`
 
-Defined in: [src/types/templates.ts:33](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L33)
+Defined in: [src/types/templates.ts:35](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L35)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/types/templates.ts:33](https://github.com/TheJulianJara/whatsap
 
 > `optional` **otp\_type?**: `"COPY_CODE"` \| `"ONE_TAP"` \| `"ZERO_TAP"`
 
-Defined in: [src/types/templates.ts:35](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L35)
+Defined in: [src/types/templates.ts:37](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L37)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/types/templates.ts:35](https://github.com/TheJulianJara/whatsap
 
 > `optional` **phone\_number?**: `string`
 
-Defined in: [src/types/templates.ts:31](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L31)
+Defined in: [src/types/templates.ts:33](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L33)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/types/templates.ts:31](https://github.com/TheJulianJara/whatsap
 
 > `optional` **text?**: `string`
 
-Defined in: [src/types/templates.ts:29](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L29)
+Defined in: [src/types/templates.ts:31](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L31)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [src/types/templates.ts:29](https://github.com/TheJulianJara/whatsap
 
 > **type**: [`TemplateButtonType`](../type-aliases/TemplateButtonType.md)
 
-Defined in: [src/types/templates.ts:28](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L28)
+Defined in: [src/types/templates.ts:30](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L30)
 
 ***
 
@@ -76,4 +76,4 @@ Defined in: [src/types/templates.ts:28](https://github.com/TheJulianJara/whatsap
 
 > `optional` **url?**: `string`
 
-Defined in: [src/types/templates.ts:30](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L30)
+Defined in: [src/types/templates.ts:32](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L32)

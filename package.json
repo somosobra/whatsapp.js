@@ -1,7 +1,7 @@
 {
-    "name": "@thejulianjara/whatsapp.js",
-    "version": "2.1.0",
-    "description": "A typed WhatsApp Cloud API client for Node.js",
+    "name": "@somosobra/whatsapp.js",
+    "version": "3.0.0",
+    "description": "Typed WhatsApp Cloud API client for Node.js, with webhooks included and zero dependencies",
     "main": "dist/index.js",
     "types": "dist/index.d.ts",
     "exports": {
@@ -35,33 +35,36 @@
         "client",
         "typescript"
     ],
-    "author": "TheJulianJara",
+    "author": {
+        "name": "OBRA",
+        "url": "https://somosobra.net"
+    },
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/TheJulianJara/whatsapp.js.git"
+        "url": "git+https://github.com/somosobra/whatsapp.js.git"
     },
-    "homepage": "https://github.com/TheJulianJara/whatsapp.js#readme",
+    "homepage": "https://somosobra.net",
     "bugs": {
-        "url": "https://github.com/TheJulianJara/whatsapp.js/issues"
+        "url": "https://github.com/somosobra/whatsapp.js/issues"
     },
     "packageManager": "pnpm@10.6.2",
     "devDependencies": {
-        "@eslint/js": "^9.23.0",
-        "@jest/globals": "^29.7.0",
-        "@types/jest": "^29.5.14",
-        "@types/node": "^22.13.14",
-        "@typescript-eslint/eslint-plugin": "^8.28.0",
-        "@typescript-eslint/parser": "^8.28.0",
-        "eslint": "^9.23.0",
-        "globals": "^16.0.0",
-        "jest": "^29.7.0",
-        "ts-jest": "^29.3.0",
+        "@eslint/js": "^10.0.1",
+        "@jest/globals": "^30.5.2",
+        "@types/jest": "^30.0.0",
+        "@types/node": "^22.20.8",
+        "@typescript-eslint/eslint-plugin": "^8.79.0",
+        "@typescript-eslint/parser": "^8.79.0",
+        "eslint": "^10.17.0",
+        "globals": "^17.15.1",
+        "jest": "^30.5.2",
+        "ts-jest": "^29.4.16",
         "ts-node": "^10.9.2",
-        "typedoc": "^0.28.19",
-        "typedoc-plugin-markdown": "^4.11.0",
-        "typescript": "^5.8.2",
-        "typescript-eslint": "^8.28.0"
+        "typedoc": "^0.28.20",
+        "typedoc-plugin-markdown": "^4.14.2",
+        "typescript": "~6.0.3",
+        "typescript-eslint": "^8.79.0"
     },
     "files": [
         "dist"

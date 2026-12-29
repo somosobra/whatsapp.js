@@ -36,6 +36,21 @@ const GROUP_EVENT_TYPES = {
     group_settings_update: EventType.GROUP_SETTINGS_UPDATE,
     group_status_update: EventType.GROUP_STATUS_UPDATE,
 };
+/** Copies the given keys from an object, skipping the ones Meta didn't send */
+function pickDefined(source, keys) {
+    return Object.fromEntries(Object.entries(source ?? {}).filter(([key, value]) => keys.includes(key) && value !== undefined));
+}
+/** Identifiers Meta adds to a message besides `from`, which is omitted when the user's phone number isn't available */
+const SENDER_KEYS = ["from_user_id", "from_parent_user_id", "group_id"];
+/** Identifiers Meta adds to a status besides `recipient_id`, which is omitted when the phone number isn't available */
+const RECIPIENT_KEYS = [
+    "recipient_user_id",
+    "recipient_parent_user_id",
+    "recipient_type",
+    "recipient_participant_id",
+    "recipient_participant_user_id",
+    "recipient_participant_parent_user_id",
+];
 /**
  * Handler for WhatsApp webhook events
  */
@@ -202,11 +217,16 @@ class WebhookHandler extends events_1.EventEmitter {
                         // Prepare event data
                         let eventData;
                         let eventType;
+                        const sender = {
+                            ...pickDefined(message, SENDER_KEYS),
+                            ...pickDefined(this.findContact(message, value.contacts), ["profile"]),
+                        };
                         // Check if this is an interactive message
                         if (message.type === "interactive") {
                             eventData = {
                                 id: message.id,
                                 from: message.from,
+                                ...sender,
                                 timestamp: message.timestamp,
                                 type: message.interactive.type,
                                 interactive: message.interactive,
@@ -219,12 +239,22 @@ class WebhookHandler extends events_1.EventEmitter {
                             eventData = {
                                 id: message.id,
                                 from: message.from,
+                                ...sender,
                                 timestamp: message.timestamp,
                                 type: message.type,
                                 context: message.context,
                                 ...this.extractMessageContent(message),
                             };
                             eventType = EventType.MESSAGE_RECEIVED;
+                        }
+                        // Meta delivers reactions as messages. `emoji` is missing when the user removed their reaction
+                        if (message.type === "reaction") {
+                            this.emit(EventType.MESSAGE_REACTION, {
+                                ...message.reaction,
+                                from: message.from,
+                                ...sender,
+                                timestamp: message.timestamp,
+                            });
                         }
                         // Check if any collector should handle this message exclusively
                         let shouldPreventDefault = false;
@@ -244,10 +274,12 @@ class WebhookHandler extends events_1.EventEmitter {
                 // Process delivery status updates
                 if (value.statuses && value.statuses.length > 0) {
                     for (const status of value.statuses) {
+                        const recipient = pickDefined(status, RECIPIENT_KEYS);
                         if (status.status === "sent") {
                             this.emit(EventType.MESSAGE_SENT, {
                                 id: status.id,
                                 recipient_id: status.recipient_id,
+                                ...recipient,
                                 timestamp: status.timestamp,
                             });
                         }
@@ -255,6 +287,7 @@ class WebhookHandler extends events_1.EventEmitter {
                             this.emit(EventType.MESSAGE_DELIVERED, {
                                 id: status.id,
                                 recipient_id: status.recipient_id,
+                                ...recipient,
                                 timestamp: status.timestamp,
                             });
                         }
@@ -262,6 +295,7 @@ class WebhookHandler extends events_1.EventEmitter {
                             this.emit(EventType.MESSAGE_READ, {
                                 id: status.id,
                                 recipient_id: status.recipient_id,
+                                ...recipient,
                                 timestamp: status.timestamp,
                             });
                         }
@@ -269,6 +303,7 @@ class WebhookHandler extends events_1.EventEmitter {
                             this.emit(EventType.MESSAGE_FAILED, {
                                 id: status.id,
                                 recipient_id: status.recipient_id,
+                                ...recipient,
                                 timestamp: status.timestamp,
                                 errors: status.errors,
                             });
@@ -291,6 +326,16 @@ class WebhookHandler extends events_1.EventEmitter {
                 }
             }
         }
+    }
+    /**
+     * Finds the contact entry that describes the sender of a message
+     * @param message Message object
+     * @param contacts Contacts sent in the same webhook
+     * @returns The matching contact, if any
+     */
+    findContact(message, contacts = []) {
+        return contacts.find((contact) => (message.from_user_id && contact.user_id === message.from_user_id) ||
+            (message.from && contact.wa_id === message.from));
     }
     /**
      * Extracts the content from a message based on its type
@@ -334,11 +379,14 @@ class WebhookHandler extends events_1.EventEmitter {
             case "reaction":
                 content.reaction = message.reaction;
                 break;
-            case "sticker":
-                content.sticker = message.sticker;
-                break;
             case "order":
                 content.order = message.order;
+                break;
+            case "system":
+                content.system = message.system;
+                break;
+            case "unsupported":
+                Object.assign(content, pickDefined(message, ["unsupported", "errors"]));
                 break;
         }
         return content;

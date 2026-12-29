@@ -4,15 +4,15 @@ title: "Class: Message"
 parent: Classes
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / Message
+[@somosobra/whatsapp.js](../globals.md) / Message
 
 # Class: Message
 
-Defined in: [src/client/actions/Message.ts:25](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Message.ts#L25)
+Defined in: [src/client/actions/Message.ts:26](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Message.ts#L26)
 
 ## Constructors
 
@@ -20,7 +20,7 @@ Defined in: [src/client/actions/Message.ts:25](https://github.com/TheJulianJara/
 
 > **new Message**(`client`): `Message`
 
-Defined in: [src/client/actions/Message.ts:28](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Message.ts#L28)
+Defined in: [src/client/actions/Message.ts:29](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Message.ts#L29)
 
 #### Parameters
 
@@ -36,15 +36,15 @@ Defined in: [src/client/actions/Message.ts:28](https://github.com/TheJulianJara/
 
 ### send()
 
-> **send**(`payload`): `Promise`\<[`MessageApiResponse`](../interfaces/MessageApiResponse.md)\>
+> **send**(`message`): `Promise`\<[`MessageApiResponse`](../interfaces/MessageApiResponse.md)\>
 
-Defined in: [src/client/actions/Message.ts:37](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Message.ts#L37)
+Defined in: [src/client/actions/Message.ts:38](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Message.ts#L38)
 
 Sends a message through the WhatsApp API with flexible content options
 
 #### Parameters
 
-##### payload
+##### message
 
 [`MessagePayload`](../interfaces/MessagePayload.md)
 

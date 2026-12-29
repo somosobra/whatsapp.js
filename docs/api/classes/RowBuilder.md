@@ -4,15 +4,15 @@ title: "Class: RowBuilder"
 parent: Classes
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / RowBuilder
+[@somosobra/whatsapp.js](../globals.md) / RowBuilder
 
 # Class: RowBuilder
 
-Defined in: [src/models/Row.ts:14](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Row.ts#L14)
+Defined in: [src/models/Row.ts:14](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Row.ts#L14)
 
 Builder class for constructing an array of rows for interactive list messages.
 
@@ -31,7 +31,7 @@ const rows = new RowBuilder()
 
 > **new RowBuilder**(`rows?`): `RowBuilder`
 
-Defined in: [src/models/Row.ts:21](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Row.ts#L21)
+Defined in: [src/models/Row.ts:21](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Row.ts#L21)
 
 Creates a new RowBuilder instance.
 
@@ -53,7 +53,7 @@ Optional initial array of rows.
 
 > **addRow**(`row`): `RowBuilder`
 
-Defined in: [src/models/Row.ts:30](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Row.ts#L30)
+Defined in: [src/models/Row.ts:30](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Row.ts#L30)
 
 Adds a row to the builder.
 
@@ -77,7 +77,7 @@ The RowBuilder instance for chaining.
 
 > **build**(): [`Row`](../interfaces/Row.md)[]
 
-Defined in: [src/models/Row.ts:39](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Row.ts#L39)
+Defined in: [src/models/Row.ts:39](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Row.ts#L39)
 
 Builds and returns the final array of rows.
 

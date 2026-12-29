@@ -4,15 +4,15 @@ title: "Interface: GroupSummary"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / GroupSummary
+[@somosobra/whatsapp.js](../globals.md) / GroupSummary
 
 # Interface: GroupSummary
 
-Defined in: [src/types/groups.ts:97](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L97)
+Defined in: [src/types/groups.ts:105](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L105)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/groups.ts:97](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **created\_at?**: `string`
 
-Defined in: [src/types/groups.ts:100](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L100)
+Defined in: [src/types/groups.ts:108](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L108)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/groups.ts:100](https://github.com/TheJulianJara/whatsapp.
 
 > **id**: `string`
 
-Defined in: [src/types/groups.ts:98](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L98)
+Defined in: [src/types/groups.ts:106](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L106)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [src/types/groups.ts:98](https://github.com/TheJulianJara/whatsapp.j
 
 > **subject**: `string`
 
-Defined in: [src/types/groups.ts:99](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L99)
+Defined in: [src/types/groups.ts:107](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L107)

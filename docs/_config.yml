@@ -1,6 +1,6 @@
-title: "@thejulianjara/whatsapp.js"
+title: "@somosobra/whatsapp.js"
 description: "API documentation for the WhatsApp Cloud API client for Node.js"
-url: "https://thejulianjara.github.io"
+url: "https://somosobra.github.io"
 baseurl: "/whatsapp.js"
 
 remote_theme: just-the-docs/just-the-docs@v0.10.0
@@ -9,9 +9,9 @@ color_scheme: dark
 
 aux_links:
   "GitHub":
-    - "https://github.com/TheJulianJara/whatsapp.js"
+    - "https://github.com/somosobra/whatsapp.js"
   "npm":
-    - "https://www.npmjs.com/package/@thejulianjara/whatsapp.js"
+    - "https://www.npmjs.com/package/@somosobra/whatsapp.js"
 
 aux_links_new_tab: true
 
@@ -26,7 +26,7 @@ search:
 back_to_top: true
 back_to_top_text: "Back to top"
 
-footer_content: 'MIT License &copy; <a href="https://github.com/TheJulianJara">TheJulianJara</a>'
+footer_content: 'MIT License. Maintained by <a href="https://somosobra.net">OBRA</a>'
 
 exclude:
   - node_modules/

@@ -85,6 +85,13 @@ export declare class WebhookHandler extends EventEmitter {
      */
     private processEvent;
     /**
+     * Finds the contact entry that describes the sender of a message
+     * @param message Message object
+     * @param contacts Contacts sent in the same webhook
+     * @returns The matching contact, if any
+     */
+    private findContact;
+    /**
      * Extracts the content from a message based on its type
      * @param message Message object
      * @returns Extracted content

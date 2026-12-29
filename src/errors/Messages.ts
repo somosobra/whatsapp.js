@@ -89,6 +89,32 @@ export const ERROR_MESSAGES: Record<number, string> = {
   [WhatsAppErrorCode.UNABLE_TO_SEND_MESSAGE_DUE_TO_PARAMETERS]:
     "Generic user error - unknown error with request parameters",
 
+  [WhatsAppErrorCode.RECIPIENT_BLOCKED_BY_BUSINESS]: "Your business has blocked this user on WhatsApp",
+  [WhatsAppErrorCode.RECIPIENT_NOT_IN_ALLOWED_LIST]:
+    "Recipient phone number is not in the allowed list of your test phone number",
+  [WhatsAppErrorCode.INVALID_TEST_PHONE_NUMBER]: "The sender could not be validated as a test phone number",
+  [WhatsAppErrorCode.RECIPIENT_OPTED_OUT_OF_MARKETING]:
+    "The recipient opted out of marketing messages from your business",
+  [WhatsAppErrorCode.METHOD_NOT_ALLOWED]: "Method not allowed",
+  [WhatsAppErrorCode.INVALID_PAGINATION_CURSOR]:
+    "Invalid pagination cursor - retry without the before/after parameters",
+  [WhatsAppErrorCode.BSUID_RECIPIENT_NOT_SUPPORTED]:
+    "This message can't be sent to a business-scoped user ID (BSUID) - send it to a phone number instead",
+  [WhatsAppErrorCode.MARKETING_TEMPLATES_DISABLED]: "Marketing templates are disabled in your Cloud API settings",
+  [WhatsAppErrorCode.TEMPLATE_CLASSIFICATION_LIMIT_REACHED]:
+    "The account reached its messaging limit due to template classification violations",
+  [WhatsAppErrorCode.MAX_PRICE_NOT_AVAILABLE_IN_COUNTRY]:
+    "Max-price delivery is not available in the recipient's country",
+  [WhatsAppErrorCode.MARKETING_MESSAGE_NOT_DELIVERED]:
+    "Marketing message not delivered due to template quality or price",
+  [WhatsAppErrorCode.NOT_CONVERSATION_OWNER]: "Your app doesn't own this conversation",
+  [WhatsAppErrorCode.PAYMENTS_TERMS_NOT_ACCEPTED]:
+    "WhatsApp Payments terms of service have not been accepted for this WhatsApp Business Account",
+  [WhatsAppErrorCode.ONLY_MARKETING_MESSAGES_SUPPORTED]: "Only marketing messages are supported by this endpoint",
+  [WhatsAppErrorCode.TEMPLATE_VALIDATION_ERROR]: "Template validation error",
+  [WhatsAppErrorCode.TEMPLATE_STILL_SYNCING]: "The template is still syncing - retry later",
+  [WhatsAppErrorCode.TEMPLATE_UNAVAILABLE]: "The template is unavailable for use",
+
   // Synchronization errors
   [WhatsAppErrorCode.RATELIMIT_ON_SYNCHRONIZATION]: "Synchronization request limit exceeded",
   [WhatsAppErrorCode.SYNCHRONIZATION_NOT_AVAILABLE_AFTER_24_HOURS]:

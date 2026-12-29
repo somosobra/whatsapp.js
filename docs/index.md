@@ -5,11 +5,11 @@ nav_order: 1
 permalink: /
 ---
 
-# @thejulianjara/whatsapp.js
+# @somosobra/whatsapp.js
 
-A modern, fully-typed **WhatsApp Cloud API** client for Node.js.
+The WhatsApp Cloud API for Node.js, without the boilerplate. Maintained by [OBRA](https://somosobra.net).
 
-Send text, images, documents, templates, interactive buttons, lists, locations, contacts, products, and more — with first-class TypeScript support.
+Send messages, receive webhooks and manage your WhatsApp Business account from one typed package with zero dependencies.
 
 ---
 
@@ -23,17 +23,18 @@ Send text, images, documents, templates, interactive buttons, lists, locations, 
 | [Enumerations](./api/enumerations/) | `EventType`, `LanguageCode`, `WhatsAppErrorCode` |
 | [Type Aliases](./api/type-aliases/) | Shared type aliases (categories, statuses, and similar unions) |
 | [Functions](./api/functions/) | Utility functions |
+| [Variables](./api/variables/) | `GRAPH_API_VERSION` |
 
 ---
 
 ## Installation
 
 ```bash
-npm install @thejulianjara/whatsapp.js
+npm install @somosobra/whatsapp.js
 ```
 
 ```bash
-pnpm add @thejulianjara/whatsapp.js
+pnpm add @somosobra/whatsapp.js
 ```
 
 ---
@@ -41,7 +42,7 @@ pnpm add @thejulianjara/whatsapp.js
 ## Quick Start
 
 ```typescript
-import { Client } from '@thejulianjara/whatsapp.js';
+import { Client, LanguageCode } from '@somosobra/whatsapp.js';
 
 const client = new Client({
   phoneId: 'YOUR_PHONE_NUMBER_ID',
@@ -52,19 +53,23 @@ const client = new Client({
   },
 });
 
-// Send a text message
+// Start a conversation with an approved template
 await client.message.send({
-  to: '5491112345678',
-  content: 'Hello from whatsapp.js!',
+  to: '15551234567',
+  template: { name: 'hello_world', language: LanguageCode.en_US },
 });
 
-// Listen for incoming messages
-client.on('message.received', (message) => {
-  console.log(`From: ${message.from}, Text: ${message.text}`);
+// Reply to incoming messages
+client.on('message.received', async (message) => {
+  if (message.text) {
+    await message.reply({ content: `You said: ${message.text}` });
+  }
 });
 ```
 
-See the main [README](https://github.com/TheJulianJara/whatsapp.js#readme) for the full usage guide, including webhook signature verification and every feature below.
+You can send any type of message during the 24 hours after a user last wrote to you or called you. Outside that window, WhatsApp only delivers approved templates.
+
+See the main [README](https://github.com/somosobra/whatsapp.js#readme) for the full usage guide, including webhook signature verification and every feature below.
 
 ---
 
@@ -94,6 +99,6 @@ See the main [README](https://github.com/TheJulianJara/whatsapp.js#readme) for t
 - **Message collectors** — collect multiple messages with filters, timeouts, and limits
 - **Media management** — upload, download, and delete media files
 - **Typing indicator** — show "typing..." status to users
-- **Typed error handling** — every API error code mapped to an enum
+- **Typed error handling** — Meta's error codes mapped to an enum, each with an explanation
 - **Strict validation** — payloads validated before hitting the API
 - **Tested** — test suite powered by Jest

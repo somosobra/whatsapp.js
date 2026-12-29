@@ -4,15 +4,15 @@ title: "Interface: GroupPaging"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / GroupPaging
+[@somosobra/whatsapp.js](../globals.md) / GroupPaging
 
 # Interface: GroupPaging
 
-Defined in: [src/types/groups.ts:68](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L68)
+Defined in: [src/types/groups.ts:76](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L76)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/groups.ts:68](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **cursors?**: `object`
 
-Defined in: [src/types/groups.ts:69](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L69)
+Defined in: [src/types/groups.ts:77](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L77)
 
 #### after?
 
@@ -36,7 +36,7 @@ Defined in: [src/types/groups.ts:69](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **next?**: `string`
 
-Defined in: [src/types/groups.ts:73](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L73)
+Defined in: [src/types/groups.ts:81](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L81)
 
 ***
 
@@ -44,4 +44,4 @@ Defined in: [src/types/groups.ts:73](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **previous?**: `string`
 
-Defined in: [src/types/groups.ts:74](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L74)
+Defined in: [src/types/groups.ts:82](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L82)

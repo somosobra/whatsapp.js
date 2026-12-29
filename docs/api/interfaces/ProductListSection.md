@@ -4,15 +4,15 @@ title: "Interface: ProductListSection"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / ProductListSection
+[@somosobra/whatsapp.js](../globals.md) / ProductListSection
 
 # Interface: ProductListSection
 
-Defined in: [src/types/message.ts:419](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L419)
+Defined in: [src/types/message.ts:466](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L466)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/message.ts:419](https://github.com/TheJulianJara/whatsapp
 
 > **product\_items**: `object`[]
 
-Defined in: [src/types/message.ts:421](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L421)
+Defined in: [src/types/message.ts:468](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L468)
 
 #### product\_retailer\_id
 
@@ -32,4 +32,4 @@ Defined in: [src/types/message.ts:421](https://github.com/TheJulianJara/whatsapp
 
 > **title**: `string`
 
-Defined in: [src/types/message.ts:420](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L420)
+Defined in: [src/types/message.ts:467](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L467)

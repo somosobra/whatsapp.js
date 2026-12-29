@@ -176,6 +176,15 @@ describe('GroupManager', () => {
       });
     });
 
+    it('removes participants by BSUID', async () => {
+      await manager.removeParticipants('group_1', ['US.13491208655302741918']);
+
+      expect(client.makeGraphRequest).toHaveBeenCalledWith('group_1/participants', 'DELETE', {
+        messaging_product: 'whatsapp',
+        participants: [{ user_id: 'US.13491208655302741918' }],
+      });
+    });
+
     it('throws when the list is empty', async () => {
       await expect(manager.removeParticipants('group_1', [])).rejects.toThrow(/At least one participant/);
     });

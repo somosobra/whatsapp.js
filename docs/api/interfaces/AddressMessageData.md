@@ -4,23 +4,35 @@ title: "Interface: AddressMessageData"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / AddressMessageData
+[@somosobra/whatsapp.js](../globals.md) / AddressMessageData
 
 # Interface: AddressMessageData
 
-Defined in: [src/types/message.ts:235](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L235)
+Defined in: [src/types/message.ts:299](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L299)
 
 ## Properties
+
+### body
+
+> **body**: `string`
+
+Defined in: [src/types/message.ts:301](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L301)
+
+Text shown above the address form
+
+***
 
 ### country
 
 > **country**: `string`
 
-Defined in: [src/types/message.ts:236](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L236)
+Defined in: [src/types/message.ts:303](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L303)
+
+ISO country code. Meta currently supports address messages in India ("IN") only.
 
 ***
 
@@ -28,7 +40,7 @@ Defined in: [src/types/message.ts:236](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **saved\_addresses?**: `object`[]
 
-Defined in: [src/types/message.ts:249](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L249)
+Defined in: [src/types/message.ts:317](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L317)
 
 #### id
 
@@ -84,7 +96,7 @@ Defined in: [src/types/message.ts:249](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **values?**: `object`
 
-Defined in: [src/types/message.ts:237](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L237)
+Defined in: [src/types/message.ts:304](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L304)
 
 #### address?
 
@@ -101,6 +113,10 @@ Defined in: [src/types/message.ts:237](https://github.com/TheJulianJara/whatsapp
 #### floor\_number?
 
 > `optional` **floor\_number?**: `string`
+
+#### house\_number?
+
+> `optional` **house\_number?**: `string`
 
 #### in\_pin\_code?
 

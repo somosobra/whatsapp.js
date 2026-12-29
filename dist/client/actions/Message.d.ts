@@ -5,10 +5,18 @@ export declare class Message {
     constructor(client: Client);
     /**
      * Sends a message through the WhatsApp API with flexible content options
-     * @param payload Message payload with various content options
+     * @param message Message payload with various content options
      * @returns API response
      */
-    send(payload: MessagePayload): Promise<MessageApiResponse>;
+    send(message: MessagePayload): Promise<MessageApiResponse>;
+    /**
+     * Normalizes the recipient of a message. Phone numbers go in `to` and business-scoped user IDs (BSUIDs)
+     * in `recipient`; a BSUID passed as `to` is moved to `recipient`. Group IDs are sent untouched, since
+     * they contain letters.
+     * @param payload Message payload
+     * @returns A copy of the payload with its recipient normalized
+     */
+    private resolveRecipient;
     /**
      * Cleans up the phone number to make it compatible with WhatsApp API.
      * Removes the extra 9 for Argentine numbers.

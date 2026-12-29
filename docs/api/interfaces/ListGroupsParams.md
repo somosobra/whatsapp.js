@@ -4,15 +4,15 @@ title: "Interface: ListGroupsParams"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / ListGroupsParams
+[@somosobra/whatsapp.js](../globals.md) / ListGroupsParams
 
 # Interface: ListGroupsParams
 
-Defined in: [src/types/groups.ts:103](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L103)
+Defined in: [src/types/groups.ts:111](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L111)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/groups.ts:103](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **after?**: `string`
 
-Defined in: [src/types/groups.ts:105](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L105)
+Defined in: [src/types/groups.ts:113](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L113)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/groups.ts:105](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **before?**: `string`
 
-Defined in: [src/types/groups.ts:106](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L106)
+Defined in: [src/types/groups.ts:114](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L114)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [src/types/groups.ts:106](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **limit?**: `number`
 
-Defined in: [src/types/groups.ts:104](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L104)
+Defined in: [src/types/groups.ts:112](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L112)

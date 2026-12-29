@@ -2,6 +2,7 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.CallingManager = void 0;
 const Messages_1 = require("../../errors/Messages");
+const recipient_1 = require("../../utils/recipient");
 /**
  * Manages WhatsApp Business Calling: initiating and controlling calls, and calling
  * settings, via the `calls` and `settings` endpoints.
@@ -16,7 +17,7 @@ class CallingManager {
     }
     /**
      * Initiates a business-to-user call.
-     * @param to Recipient's WhatsApp ID (phone number, international format, no leading "+")
+     * @param to Recipient's WhatsApp ID (phone number, international format, no leading "+") or business-scoped user ID (BSUID)
      * @param session Optional SDP offer to send with the call request
      * @returns The initiated call's ID
      */
@@ -26,7 +27,7 @@ class CallingManager {
         }
         return this.client.makeApiRequest("calls", "POST", {
             messaging_product: "whatsapp",
-            to,
+            ...((0, recipient_1.isBusinessScopedUserId)(to) ? { recipient: to } : { to }),
             action: "connect",
             ...(session ? { session } : {}),
         });

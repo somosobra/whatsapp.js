@@ -4,15 +4,15 @@ title: "Interface: FlowListResponse"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / FlowListResponse
+[@somosobra/whatsapp.js](../globals.md) / FlowListResponse
 
 # Interface: FlowListResponse
 
-Defined in: [src/types/flows.ts:74](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L74)
+Defined in: [src/types/flows.ts:74](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L74)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/flows.ts:74](https://github.com/TheJulianJara/whatsapp.js
 
 > **data**: [`FlowSummary`](FlowSummary.md)[]
 
-Defined in: [src/types/flows.ts:75](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L75)
+Defined in: [src/types/flows.ts:75](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L75)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [src/types/flows.ts:75](https://github.com/TheJulianJara/whatsapp.js
 
 > `optional` **paging?**: [`FlowPaging`](FlowPaging.md)
 
-Defined in: [src/types/flows.ts:76](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L76)
+Defined in: [src/types/flows.ts:76](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L76)

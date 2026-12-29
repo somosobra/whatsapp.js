@@ -4,15 +4,15 @@ title: "Interface: TemplateData"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / TemplateData
+[@somosobra/whatsapp.js](../globals.md) / TemplateData
 
 # Interface: TemplateData
 
-Defined in: [src/types/message.ts:43](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L43)
+Defined in: [src/types/message.ts:48](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L48)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/message.ts:43](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **components?**: [`TemplateComponent`](TemplateComponent.md)[]
 
-Defined in: [src/types/message.ts:46](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L46)
+Defined in: [src/types/message.ts:51](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L51)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/message.ts:46](https://github.com/TheJulianJara/whatsapp.
 
 > **language**: [`LanguageCode`](../enumerations/LanguageCode.md)
 
-Defined in: [src/types/message.ts:45](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L45)
+Defined in: [src/types/message.ts:50](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L50)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [src/types/message.ts:45](https://github.com/TheJulianJara/whatsapp.
 
 > **name**: `string`
 
-Defined in: [src/types/message.ts:44](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L44)
+Defined in: [src/types/message.ts:49](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L49)

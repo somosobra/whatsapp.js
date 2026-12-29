@@ -10,6 +10,9 @@ export { ConversationalAutomationManager } from "./client/actions/Conversational
 export { QrCodeManager } from "./client/actions/QrCodes"
 export { BlockedUsersManager } from "./client/actions/BlockedUsers"
 
+// Export the Graph API version this release targets
+export { GRAPH_API_VERSION } from "./version"
+
 // Export types
 export * from "./types"
 
@@ -21,6 +24,7 @@ export { WhatsAppErrorCode, type WhatsAppApiError, type WhatsAppApiErrorResponse
 export { WhatsAppApiException, getErrorMessage } from "./errors/Messages"
 export { isErrorCode } from "./services/wa-api-cloud.service"
 export * from './utils/MessageCollector';
+export { isBusinessScopedUserId } from './utils/recipient';
 
 // Export builders
 export * from './models/Location'

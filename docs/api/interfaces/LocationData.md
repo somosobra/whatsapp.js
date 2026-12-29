@@ -4,15 +4,15 @@ title: "Interface: LocationData"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / LocationData
+[@somosobra/whatsapp.js](../globals.md) / LocationData
 
 # Interface: LocationData
 
-Defined in: [src/types/message.ts:35](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L35)
+Defined in: [src/types/message.ts:40](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L40)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/message.ts:35](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **address?**: `string`
 
-Defined in: [src/types/message.ts:39](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L39)
+Defined in: [src/types/message.ts:44](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L44)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/message.ts:39](https://github.com/TheJulianJara/whatsapp.
 
 > **latitude**: `number`
 
-Defined in: [src/types/message.ts:36](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L36)
+Defined in: [src/types/message.ts:41](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L41)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/types/message.ts:36](https://github.com/TheJulianJara/whatsapp.
 
 > **longitude**: `number`
 
-Defined in: [src/types/message.ts:37](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L37)
+Defined in: [src/types/message.ts:42](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L42)
 
 ***
 
@@ -44,4 +44,4 @@ Defined in: [src/types/message.ts:37](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **name?**: `string`
 
-Defined in: [src/types/message.ts:38](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L38)
+Defined in: [src/types/message.ts:43](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L43)

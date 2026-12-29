@@ -4,15 +4,15 @@ title: "Interface: UnblockUsersResponse"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / UnblockUsersResponse
+[@somosobra/whatsapp.js](../globals.md) / UnblockUsersResponse
 
 # Interface: UnblockUsersResponse
 
-Defined in: [src/types/blockUsers.ts:22](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/blockUsers.ts#L22)
+Defined in: [src/types/blockUsers.ts:25](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/blockUsers.ts#L25)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/blockUsers.ts:22](https://github.com/TheJulianJara/whatsa
 
 > **block\_users**: `object`
 
-Defined in: [src/types/blockUsers.ts:24](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/blockUsers.ts#L24)
+Defined in: [src/types/blockUsers.ts:27](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/blockUsers.ts#L27)
 
 #### removed\_users?
 
@@ -32,4 +32,4 @@ Defined in: [src/types/blockUsers.ts:24](https://github.com/TheJulianJara/whatsa
 
 > **messaging\_product**: `"whatsapp"`
 
-Defined in: [src/types/blockUsers.ts:23](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/blockUsers.ts#L23)
+Defined in: [src/types/blockUsers.ts:26](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/blockUsers.ts#L26)

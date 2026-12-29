@@ -12,9 +12,9 @@ import { Component, Embed as EmbedInterface } from '../types';
  * ```
  */
 export declare class EmbedBuilder implements EmbedInterface {
-    title: string;
+    title?: string;
     body: string;
-    footer: string;
+    footer?: string;
     components?: Component[] | undefined;
     /**
      * Creates a new EmbedBuilder instance.

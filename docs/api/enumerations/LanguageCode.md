@@ -4,15 +4,15 @@ title: "Enumeration: LanguageCode"
 parent: Enumerations
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / LanguageCode
+[@somosobra/whatsapp.js](../globals.md) / LanguageCode
 
 # Enumeration: LanguageCode
 
-Defined in: [src/types/language.ts:6](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L6)
+Defined in: [src/types/language.ts:6](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L6)
 
 Enum for supported languages
 
@@ -26,7 +26,7 @@ https://developers.facebook.com/docs/whatsapp/api/messages/templates#supported-l
 
 > **af**: `"af"`
 
-Defined in: [src/types/language.ts:7](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L7)
+Defined in: [src/types/language.ts:7](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L7)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/types/language.ts:7](https://github.com/TheJulianJara/whatsapp.
 
 > **ar**: `"ar"`
 
-Defined in: [src/types/language.ts:9](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L9)
+Defined in: [src/types/language.ts:9](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L9)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/types/language.ts:9](https://github.com/TheJulianJara/whatsapp.
 
 > **ar\_AE**: `"ar_AE"`
 
-Defined in: [src/types/language.ts:11](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L11)
+Defined in: [src/types/language.ts:11](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L11)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/types/language.ts:11](https://github.com/TheJulianJara/whatsapp
 
 > **ar\_EG**: `"ar_EG"`
 
-Defined in: [src/types/language.ts:10](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L10)
+Defined in: [src/types/language.ts:10](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L10)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/types/language.ts:10](https://github.com/TheJulianJara/whatsapp
 
 > **ar\_LB**: `"ar_LB"`
 
-Defined in: [src/types/language.ts:12](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L12)
+Defined in: [src/types/language.ts:12](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L12)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/types/language.ts:12](https://github.com/TheJulianJara/whatsapp
 
 > **ar\_MA**: `"ar_MA"`
 
-Defined in: [src/types/language.ts:13](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L13)
+Defined in: [src/types/language.ts:13](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L13)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [src/types/language.ts:13](https://github.com/TheJulianJara/whatsapp
 
 > **ar\_QA**: `"ar_QA"`
 
-Defined in: [src/types/language.ts:14](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L14)
+Defined in: [src/types/language.ts:14](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L14)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [src/types/language.ts:14](https://github.com/TheJulianJara/whatsapp
 
 > **az**: `"az"`
 
-Defined in: [src/types/language.ts:15](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L15)
+Defined in: [src/types/language.ts:15](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L15)
 
 ***
 
@@ -90,7 +90,7 @@ Defined in: [src/types/language.ts:15](https://github.com/TheJulianJara/whatsapp
 
 > **be\_BY**: `"be_BY"`
 
-Defined in: [src/types/language.ts:16](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L16)
+Defined in: [src/types/language.ts:16](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L16)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [src/types/language.ts:16](https://github.com/TheJulianJara/whatsapp
 
 > **bg**: `"bg"`
 
-Defined in: [src/types/language.ts:19](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L19)
+Defined in: [src/types/language.ts:19](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L19)
 
 ***
 
@@ -106,7 +106,7 @@ Defined in: [src/types/language.ts:19](https://github.com/TheJulianJara/whatsapp
 
 > **bn**: `"bn"`
 
-Defined in: [src/types/language.ts:17](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L17)
+Defined in: [src/types/language.ts:17](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L17)
 
 ***
 
@@ -114,7 +114,7 @@ Defined in: [src/types/language.ts:17](https://github.com/TheJulianJara/whatsapp
 
 > **bn\_IN**: `"bn_IN"`
 
-Defined in: [src/types/language.ts:18](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L18)
+Defined in: [src/types/language.ts:18](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L18)
 
 ***
 
@@ -122,7 +122,7 @@ Defined in: [src/types/language.ts:18](https://github.com/TheJulianJara/whatsapp
 
 > **ca**: `"ca"`
 
-Defined in: [src/types/language.ts:20](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L20)
+Defined in: [src/types/language.ts:20](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L20)
 
 ***
 
@@ -130,7 +130,7 @@ Defined in: [src/types/language.ts:20](https://github.com/TheJulianJara/whatsapp
 
 > **cs**: `"cs"`
 
-Defined in: [src/types/language.ts:25](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L25)
+Defined in: [src/types/language.ts:25](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L25)
 
 ***
 
@@ -138,7 +138,7 @@ Defined in: [src/types/language.ts:25](https://github.com/TheJulianJara/whatsapp
 
 > **da**: `"da"`
 
-Defined in: [src/types/language.ts:26](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L26)
+Defined in: [src/types/language.ts:26](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L26)
 
 ***
 
@@ -146,7 +146,7 @@ Defined in: [src/types/language.ts:26](https://github.com/TheJulianJara/whatsapp
 
 > **de**: `"de"`
 
-Defined in: [src/types/language.ts:56](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L56)
+Defined in: [src/types/language.ts:56](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L56)
 
 ***
 
@@ -154,7 +154,7 @@ Defined in: [src/types/language.ts:56](https://github.com/TheJulianJara/whatsapp
 
 > **de\_AT**: `"de_AT"`
 
-Defined in: [src/types/language.ts:57](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L57)
+Defined in: [src/types/language.ts:57](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L57)
 
 ***
 
@@ -162,7 +162,7 @@ Defined in: [src/types/language.ts:57](https://github.com/TheJulianJara/whatsapp
 
 > **de\_CH**: `"de_CH"`
 
-Defined in: [src/types/language.ts:58](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L58)
+Defined in: [src/types/language.ts:58](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L58)
 
 ***
 
@@ -170,7 +170,7 @@ Defined in: [src/types/language.ts:58](https://github.com/TheJulianJara/whatsapp
 
 > **el**: `"el"`
 
-Defined in: [src/types/language.ts:59](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L59)
+Defined in: [src/types/language.ts:59](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L59)
 
 ***
 
@@ -178,7 +178,7 @@ Defined in: [src/types/language.ts:59](https://github.com/TheJulianJara/whatsapp
 
 > **en**: `"en"`
 
-Defined in: [src/types/language.ts:30](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L30)
+Defined in: [src/types/language.ts:30](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L30)
 
 ***
 
@@ -186,7 +186,7 @@ Defined in: [src/types/language.ts:30](https://github.com/TheJulianJara/whatsapp
 
 > **en\_AE**: `"en_AE"`
 
-Defined in: [src/types/language.ts:33](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L33)
+Defined in: [src/types/language.ts:33](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L33)
 
 ***
 
@@ -194,7 +194,7 @@ Defined in: [src/types/language.ts:33](https://github.com/TheJulianJara/whatsapp
 
 > **en\_AU**: `"en_AU"`
 
-Defined in: [src/types/language.ts:34](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L34)
+Defined in: [src/types/language.ts:34](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L34)
 
 ***
 
@@ -202,7 +202,7 @@ Defined in: [src/types/language.ts:34](https://github.com/TheJulianJara/whatsapp
 
 > **en\_CA**: `"en_CA"`
 
-Defined in: [src/types/language.ts:35](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L35)
+Defined in: [src/types/language.ts:35](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L35)
 
 ***
 
@@ -210,7 +210,7 @@ Defined in: [src/types/language.ts:35](https://github.com/TheJulianJara/whatsapp
 
 > **en\_GB**: `"en_GB"`
 
-Defined in: [src/types/language.ts:31](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L31)
+Defined in: [src/types/language.ts:31](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L31)
 
 ***
 
@@ -218,7 +218,7 @@ Defined in: [src/types/language.ts:31](https://github.com/TheJulianJara/whatsapp
 
 > **en\_GH**: `"en_GH"`
 
-Defined in: [src/types/language.ts:36](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L36)
+Defined in: [src/types/language.ts:36](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L36)
 
 ***
 
@@ -226,7 +226,7 @@ Defined in: [src/types/language.ts:36](https://github.com/TheJulianJara/whatsapp
 
 > **en\_IE**: `"en_IE"`
 
-Defined in: [src/types/language.ts:37](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L37)
+Defined in: [src/types/language.ts:37](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L37)
 
 ***
 
@@ -234,7 +234,7 @@ Defined in: [src/types/language.ts:37](https://github.com/TheJulianJara/whatsapp
 
 > **en\_IN**: `"en_IN"`
 
-Defined in: [src/types/language.ts:38](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L38)
+Defined in: [src/types/language.ts:38](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L38)
 
 ***
 
@@ -242,7 +242,7 @@ Defined in: [src/types/language.ts:38](https://github.com/TheJulianJara/whatsapp
 
 > **en\_JM**: `"en_JM"`
 
-Defined in: [src/types/language.ts:39](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L39)
+Defined in: [src/types/language.ts:39](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L39)
 
 ***
 
@@ -250,7 +250,7 @@ Defined in: [src/types/language.ts:39](https://github.com/TheJulianJara/whatsapp
 
 > **en\_MY**: `"en_MY"`
 
-Defined in: [src/types/language.ts:40](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L40)
+Defined in: [src/types/language.ts:40](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L40)
 
 ***
 
@@ -258,7 +258,7 @@ Defined in: [src/types/language.ts:40](https://github.com/TheJulianJara/whatsapp
 
 > **en\_NZ**: `"en_NZ"`
 
-Defined in: [src/types/language.ts:41](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L41)
+Defined in: [src/types/language.ts:41](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L41)
 
 ***
 
@@ -266,7 +266,7 @@ Defined in: [src/types/language.ts:41](https://github.com/TheJulianJara/whatsapp
 
 > **en\_QA**: `"en_QA"`
 
-Defined in: [src/types/language.ts:42](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L42)
+Defined in: [src/types/language.ts:42](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L42)
 
 ***
 
@@ -274,7 +274,7 @@ Defined in: [src/types/language.ts:42](https://github.com/TheJulianJara/whatsapp
 
 > **en\_SG**: `"en_SG"`
 
-Defined in: [src/types/language.ts:43](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L43)
+Defined in: [src/types/language.ts:43](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L43)
 
 ***
 
@@ -282,7 +282,7 @@ Defined in: [src/types/language.ts:43](https://github.com/TheJulianJara/whatsapp
 
 > **en\_UG**: `"en_UG"`
 
-Defined in: [src/types/language.ts:44](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L44)
+Defined in: [src/types/language.ts:44](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L44)
 
 ***
 
@@ -290,7 +290,7 @@ Defined in: [src/types/language.ts:44](https://github.com/TheJulianJara/whatsapp
 
 > **en\_US**: `"en_US"`
 
-Defined in: [src/types/language.ts:32](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L32)
+Defined in: [src/types/language.ts:32](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L32)
 
 ***
 
@@ -298,7 +298,7 @@ Defined in: [src/types/language.ts:32](https://github.com/TheJulianJara/whatsapp
 
 > **en\_ZA**: `"en_ZA"`
 
-Defined in: [src/types/language.ts:45](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L45)
+Defined in: [src/types/language.ts:45](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L45)
 
 ***
 
@@ -306,7 +306,7 @@ Defined in: [src/types/language.ts:45](https://github.com/TheJulianJara/whatsapp
 
 > **es**: `"es"`
 
-Defined in: [src/types/language.ts:94](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L94)
+Defined in: [src/types/language.ts:94](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L94)
 
 ***
 
@@ -314,7 +314,7 @@ Defined in: [src/types/language.ts:94](https://github.com/TheJulianJara/whatsapp
 
 > **es\_AR**: `"es_AR"`
 
-Defined in: [src/types/language.ts:95](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L95)
+Defined in: [src/types/language.ts:95](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L95)
 
 ***
 
@@ -322,7 +322,7 @@ Defined in: [src/types/language.ts:95](https://github.com/TheJulianJara/whatsapp
 
 > **es\_CL**: `"es_CL"`
 
-Defined in: [src/types/language.ts:96](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L96)
+Defined in: [src/types/language.ts:96](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L96)
 
 ***
 
@@ -330,7 +330,7 @@ Defined in: [src/types/language.ts:96](https://github.com/TheJulianJara/whatsapp
 
 > **es\_CO**: `"es_CO"`
 
-Defined in: [src/types/language.ts:97](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L97)
+Defined in: [src/types/language.ts:97](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L97)
 
 ***
 
@@ -338,7 +338,7 @@ Defined in: [src/types/language.ts:97](https://github.com/TheJulianJara/whatsapp
 
 > **es\_CR**: `"es_CR"`
 
-Defined in: [src/types/language.ts:98](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L98)
+Defined in: [src/types/language.ts:98](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L98)
 
 ***
 
@@ -346,7 +346,7 @@ Defined in: [src/types/language.ts:98](https://github.com/TheJulianJara/whatsapp
 
 > **es\_DO**: `"es_DO"`
 
-Defined in: [src/types/language.ts:99](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L99)
+Defined in: [src/types/language.ts:99](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L99)
 
 ***
 
@@ -354,7 +354,7 @@ Defined in: [src/types/language.ts:99](https://github.com/TheJulianJara/whatsapp
 
 > **es\_EC**: `"es_EC"`
 
-Defined in: [src/types/language.ts:100](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L100)
+Defined in: [src/types/language.ts:100](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L100)
 
 ***
 
@@ -362,7 +362,7 @@ Defined in: [src/types/language.ts:100](https://github.com/TheJulianJara/whatsap
 
 > **es\_ES**: `"es_ES"`
 
-Defined in: [src/types/language.ts:105](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L105)
+Defined in: [src/types/language.ts:105](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L105)
 
 ***
 
@@ -370,7 +370,7 @@ Defined in: [src/types/language.ts:105](https://github.com/TheJulianJara/whatsap
 
 > **es\_HN**: `"es_HN"`
 
-Defined in: [src/types/language.ts:101](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L101)
+Defined in: [src/types/language.ts:101](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L101)
 
 ***
 
@@ -378,7 +378,7 @@ Defined in: [src/types/language.ts:101](https://github.com/TheJulianJara/whatsap
 
 > **es\_MX**: `"es_MX"`
 
-Defined in: [src/types/language.ts:102](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L102)
+Defined in: [src/types/language.ts:102](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L102)
 
 ***
 
@@ -386,7 +386,7 @@ Defined in: [src/types/language.ts:102](https://github.com/TheJulianJara/whatsap
 
 > **es\_PA**: `"es_PA"`
 
-Defined in: [src/types/language.ts:103](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L103)
+Defined in: [src/types/language.ts:103](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L103)
 
 ***
 
@@ -394,7 +394,7 @@ Defined in: [src/types/language.ts:103](https://github.com/TheJulianJara/whatsap
 
 > **es\_PE**: `"es_PE"`
 
-Defined in: [src/types/language.ts:104](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L104)
+Defined in: [src/types/language.ts:104](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L104)
 
 ***
 
@@ -402,7 +402,7 @@ Defined in: [src/types/language.ts:104](https://github.com/TheJulianJara/whatsap
 
 > **es\_UY**: `"es_UY"`
 
-Defined in: [src/types/language.ts:106](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L106)
+Defined in: [src/types/language.ts:106](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L106)
 
 ***
 
@@ -410,7 +410,7 @@ Defined in: [src/types/language.ts:106](https://github.com/TheJulianJara/whatsap
 
 > **et**: `"et"`
 
-Defined in: [src/types/language.ts:46](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L46)
+Defined in: [src/types/language.ts:46](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L46)
 
 ***
 
@@ -418,7 +418,7 @@ Defined in: [src/types/language.ts:46](https://github.com/TheJulianJara/whatsapp
 
 > **fa**: `"fa"`
 
-Defined in: [src/types/language.ts:83](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L83)
+Defined in: [src/types/language.ts:83](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L83)
 
 ***
 
@@ -426,7 +426,7 @@ Defined in: [src/types/language.ts:83](https://github.com/TheJulianJara/whatsapp
 
 > **fi**: `"fi"`
 
-Defined in: [src/types/language.ts:48](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L48)
+Defined in: [src/types/language.ts:48](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L48)
 
 ***
 
@@ -434,7 +434,7 @@ Defined in: [src/types/language.ts:48](https://github.com/TheJulianJara/whatsapp
 
 > **fil**: `"fil"`
 
-Defined in: [src/types/language.ts:47](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L47)
+Defined in: [src/types/language.ts:47](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L47)
 
 ***
 
@@ -442,7 +442,7 @@ Defined in: [src/types/language.ts:47](https://github.com/TheJulianJara/whatsapp
 
 > **fr**: `"fr"`
 
-Defined in: [src/types/language.ts:49](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L49)
+Defined in: [src/types/language.ts:49](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L49)
 
 ***
 
@@ -450,7 +450,7 @@ Defined in: [src/types/language.ts:49](https://github.com/TheJulianJara/whatsapp
 
 > **fr\_BE**: `"fr_BE"`
 
-Defined in: [src/types/language.ts:50](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L50)
+Defined in: [src/types/language.ts:50](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L50)
 
 ***
 
@@ -458,7 +458,7 @@ Defined in: [src/types/language.ts:50](https://github.com/TheJulianJara/whatsapp
 
 > **fr\_CA**: `"fr_CA"`
 
-Defined in: [src/types/language.ts:51](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L51)
+Defined in: [src/types/language.ts:51](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L51)
 
 ***
 
@@ -466,7 +466,7 @@ Defined in: [src/types/language.ts:51](https://github.com/TheJulianJara/whatsapp
 
 > **fr\_CH**: `"fr_CH"`
 
-Defined in: [src/types/language.ts:52](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L52)
+Defined in: [src/types/language.ts:52](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L52)
 
 ***
 
@@ -474,7 +474,7 @@ Defined in: [src/types/language.ts:52](https://github.com/TheJulianJara/whatsapp
 
 > **fr\_CI**: `"fr_CI"`
 
-Defined in: [src/types/language.ts:53](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L53)
+Defined in: [src/types/language.ts:53](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L53)
 
 ***
 
@@ -482,7 +482,7 @@ Defined in: [src/types/language.ts:53](https://github.com/TheJulianJara/whatsapp
 
 > **fr\_MA**: `"fr_MA"`
 
-Defined in: [src/types/language.ts:54](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L54)
+Defined in: [src/types/language.ts:54](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L54)
 
 ***
 
@@ -490,7 +490,7 @@ Defined in: [src/types/language.ts:54](https://github.com/TheJulianJara/whatsapp
 
 > **ga**: `"ga"`
 
-Defined in: [src/types/language.ts:66](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L66)
+Defined in: [src/types/language.ts:66](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L66)
 
 ***
 
@@ -498,7 +498,7 @@ Defined in: [src/types/language.ts:66](https://github.com/TheJulianJara/whatsapp
 
 > **gu**: `"gu"`
 
-Defined in: [src/types/language.ts:60](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L60)
+Defined in: [src/types/language.ts:60](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L60)
 
 ***
 
@@ -506,7 +506,7 @@ Defined in: [src/types/language.ts:60](https://github.com/TheJulianJara/whatsapp
 
 > **ha**: `"ha"`
 
-Defined in: [src/types/language.ts:61](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L61)
+Defined in: [src/types/language.ts:61](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L61)
 
 ***
 
@@ -514,7 +514,7 @@ Defined in: [src/types/language.ts:61](https://github.com/TheJulianJara/whatsapp
 
 > **he**: `"he"`
 
-Defined in: [src/types/language.ts:62](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L62)
+Defined in: [src/types/language.ts:62](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L62)
 
 ***
 
@@ -522,7 +522,7 @@ Defined in: [src/types/language.ts:62](https://github.com/TheJulianJara/whatsapp
 
 > **hi**: `"hi"`
 
-Defined in: [src/types/language.ts:63](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L63)
+Defined in: [src/types/language.ts:63](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L63)
 
 ***
 
@@ -530,7 +530,7 @@ Defined in: [src/types/language.ts:63](https://github.com/TheJulianJara/whatsapp
 
 > **hr**: `"hr"`
 
-Defined in: [src/types/language.ts:24](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L24)
+Defined in: [src/types/language.ts:24](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L24)
 
 ***
 
@@ -538,7 +538,7 @@ Defined in: [src/types/language.ts:24](https://github.com/TheJulianJara/whatsapp
 
 > **hu**: `"hu"`
 
-Defined in: [src/types/language.ts:64](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L64)
+Defined in: [src/types/language.ts:64](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L64)
 
 ***
 
@@ -546,7 +546,7 @@ Defined in: [src/types/language.ts:64](https://github.com/TheJulianJara/whatsapp
 
 > **id**: `"id"`
 
-Defined in: [src/types/language.ts:65](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L65)
+Defined in: [src/types/language.ts:65](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L65)
 
 ***
 
@@ -554,7 +554,7 @@ Defined in: [src/types/language.ts:65](https://github.com/TheJulianJara/whatsapp
 
 > **it**: `"it"`
 
-Defined in: [src/types/language.ts:67](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L67)
+Defined in: [src/types/language.ts:67](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L67)
 
 ***
 
@@ -562,7 +562,7 @@ Defined in: [src/types/language.ts:67](https://github.com/TheJulianJara/whatsapp
 
 > **ja**: `"ja"`
 
-Defined in: [src/types/language.ts:68](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L68)
+Defined in: [src/types/language.ts:68](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L68)
 
 ***
 
@@ -570,7 +570,7 @@ Defined in: [src/types/language.ts:68](https://github.com/TheJulianJara/whatsapp
 
 > **ka**: `"ka"`
 
-Defined in: [src/types/language.ts:55](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L55)
+Defined in: [src/types/language.ts:55](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L55)
 
 ***
 
@@ -578,7 +578,7 @@ Defined in: [src/types/language.ts:55](https://github.com/TheJulianJara/whatsapp
 
 > **kk**: `"kk"`
 
-Defined in: [src/types/language.ts:70](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L70)
+Defined in: [src/types/language.ts:70](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L70)
 
 ***
 
@@ -586,7 +586,7 @@ Defined in: [src/types/language.ts:70](https://github.com/TheJulianJara/whatsapp
 
 > **kn**: `"kn"`
 
-Defined in: [src/types/language.ts:69](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L69)
+Defined in: [src/types/language.ts:69](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L69)
 
 ***
 
@@ -594,7 +594,7 @@ Defined in: [src/types/language.ts:69](https://github.com/TheJulianJara/whatsapp
 
 > **ko**: `"ko"`
 
-Defined in: [src/types/language.ts:72](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L72)
+Defined in: [src/types/language.ts:72](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L72)
 
 ***
 
@@ -602,7 +602,7 @@ Defined in: [src/types/language.ts:72](https://github.com/TheJulianJara/whatsapp
 
 > **ky\_KG**: `"ky_KG"`
 
-Defined in: [src/types/language.ts:73](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L73)
+Defined in: [src/types/language.ts:73](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L73)
 
 ***
 
@@ -610,7 +610,7 @@ Defined in: [src/types/language.ts:73](https://github.com/TheJulianJara/whatsapp
 
 > **lo**: `"lo"`
 
-Defined in: [src/types/language.ts:74](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L74)
+Defined in: [src/types/language.ts:74](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L74)
 
 ***
 
@@ -618,7 +618,7 @@ Defined in: [src/types/language.ts:74](https://github.com/TheJulianJara/whatsapp
 
 > **lt**: `"lt"`
 
-Defined in: [src/types/language.ts:76](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L76)
+Defined in: [src/types/language.ts:76](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L76)
 
 ***
 
@@ -626,7 +626,7 @@ Defined in: [src/types/language.ts:76](https://github.com/TheJulianJara/whatsapp
 
 > **lv**: `"lv"`
 
-Defined in: [src/types/language.ts:75](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L75)
+Defined in: [src/types/language.ts:75](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L75)
 
 ***
 
@@ -634,7 +634,7 @@ Defined in: [src/types/language.ts:75](https://github.com/TheJulianJara/whatsapp
 
 > **mk**: `"mk"`
 
-Defined in: [src/types/language.ts:77](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L77)
+Defined in: [src/types/language.ts:77](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L77)
 
 ***
 
@@ -642,7 +642,7 @@ Defined in: [src/types/language.ts:77](https://github.com/TheJulianJara/whatsapp
 
 > **ml**: `"ml"`
 
-Defined in: [src/types/language.ts:79](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L79)
+Defined in: [src/types/language.ts:79](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L79)
 
 ***
 
@@ -650,7 +650,7 @@ Defined in: [src/types/language.ts:79](https://github.com/TheJulianJara/whatsapp
 
 > **mr**: `"mr"`
 
-Defined in: [src/types/language.ts:80](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L80)
+Defined in: [src/types/language.ts:80](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L80)
 
 ***
 
@@ -658,7 +658,7 @@ Defined in: [src/types/language.ts:80](https://github.com/TheJulianJara/whatsapp
 
 > **ms**: `"ms"`
 
-Defined in: [src/types/language.ts:78](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L78)
+Defined in: [src/types/language.ts:78](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L78)
 
 ***
 
@@ -666,7 +666,7 @@ Defined in: [src/types/language.ts:78](https://github.com/TheJulianJara/whatsapp
 
 > **nb**: `"nb"`
 
-Defined in: [src/types/language.ts:81](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L81)
+Defined in: [src/types/language.ts:81](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L81)
 
 ***
 
@@ -674,7 +674,7 @@ Defined in: [src/types/language.ts:81](https://github.com/TheJulianJara/whatsapp
 
 > **nl**: `"nl"`
 
-Defined in: [src/types/language.ts:28](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L28)
+Defined in: [src/types/language.ts:28](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L28)
 
 ***
 
@@ -682,7 +682,7 @@ Defined in: [src/types/language.ts:28](https://github.com/TheJulianJara/whatsapp
 
 > **nl\_BE**: `"nl_BE"`
 
-Defined in: [src/types/language.ts:29](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L29)
+Defined in: [src/types/language.ts:29](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L29)
 
 ***
 
@@ -690,7 +690,7 @@ Defined in: [src/types/language.ts:29](https://github.com/TheJulianJara/whatsapp
 
 > **pa**: `"pa"`
 
-Defined in: [src/types/language.ts:87](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L87)
+Defined in: [src/types/language.ts:87](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L87)
 
 ***
 
@@ -698,7 +698,7 @@ Defined in: [src/types/language.ts:87](https://github.com/TheJulianJara/whatsapp
 
 > **pl**: `"pl"`
 
-Defined in: [src/types/language.ts:84](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L84)
+Defined in: [src/types/language.ts:84](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L84)
 
 ***
 
@@ -706,7 +706,7 @@ Defined in: [src/types/language.ts:84](https://github.com/TheJulianJara/whatsapp
 
 > **prs\_AF**: `"prs_AF"`
 
-Defined in: [src/types/language.ts:27](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L27)
+Defined in: [src/types/language.ts:27](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L27)
 
 ***
 
@@ -714,7 +714,7 @@ Defined in: [src/types/language.ts:27](https://github.com/TheJulianJara/whatsapp
 
 > **ps\_AF**: `"ps_AF"`
 
-Defined in: [src/types/language.ts:82](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L82)
+Defined in: [src/types/language.ts:82](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L82)
 
 ***
 
@@ -722,7 +722,7 @@ Defined in: [src/types/language.ts:82](https://github.com/TheJulianJara/whatsapp
 
 > **pt\_BR**: `"pt_BR"`
 
-Defined in: [src/types/language.ts:85](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L85)
+Defined in: [src/types/language.ts:85](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L85)
 
 ***
 
@@ -730,7 +730,7 @@ Defined in: [src/types/language.ts:85](https://github.com/TheJulianJara/whatsapp
 
 > **pt\_PT**: `"pt_PT"`
 
-Defined in: [src/types/language.ts:86](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L86)
+Defined in: [src/types/language.ts:86](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L86)
 
 ***
 
@@ -738,7 +738,7 @@ Defined in: [src/types/language.ts:86](https://github.com/TheJulianJara/whatsapp
 
 > **ro**: `"ro"`
 
-Defined in: [src/types/language.ts:88](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L88)
+Defined in: [src/types/language.ts:88](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L88)
 
 ***
 
@@ -746,7 +746,7 @@ Defined in: [src/types/language.ts:88](https://github.com/TheJulianJara/whatsapp
 
 > **ru**: `"ru"`
 
-Defined in: [src/types/language.ts:89](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L89)
+Defined in: [src/types/language.ts:89](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L89)
 
 ***
 
@@ -754,7 +754,7 @@ Defined in: [src/types/language.ts:89](https://github.com/TheJulianJara/whatsapp
 
 > **rw\_RW**: `"rw_RW"`
 
-Defined in: [src/types/language.ts:71](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L71)
+Defined in: [src/types/language.ts:71](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L71)
 
 ***
 
@@ -762,7 +762,7 @@ Defined in: [src/types/language.ts:71](https://github.com/TheJulianJara/whatsapp
 
 > **si\_LK**: `"si_LK"`
 
-Defined in: [src/types/language.ts:91](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L91)
+Defined in: [src/types/language.ts:91](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L91)
 
 ***
 
@@ -770,7 +770,7 @@ Defined in: [src/types/language.ts:91](https://github.com/TheJulianJara/whatsapp
 
 > **sk**: `"sk"`
 
-Defined in: [src/types/language.ts:92](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L92)
+Defined in: [src/types/language.ts:92](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L92)
 
 ***
 
@@ -778,7 +778,7 @@ Defined in: [src/types/language.ts:92](https://github.com/TheJulianJara/whatsapp
 
 > **sl**: `"sl"`
 
-Defined in: [src/types/language.ts:93](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L93)
+Defined in: [src/types/language.ts:93](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L93)
 
 ***
 
@@ -786,7 +786,7 @@ Defined in: [src/types/language.ts:93](https://github.com/TheJulianJara/whatsapp
 
 > **sq**: `"sq"`
 
-Defined in: [src/types/language.ts:8](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L8)
+Defined in: [src/types/language.ts:8](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L8)
 
 ***
 
@@ -794,7 +794,7 @@ Defined in: [src/types/language.ts:8](https://github.com/TheJulianJara/whatsapp.
 
 > **sr**: `"sr"`
 
-Defined in: [src/types/language.ts:90](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L90)
+Defined in: [src/types/language.ts:90](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L90)
 
 ***
 
@@ -802,7 +802,7 @@ Defined in: [src/types/language.ts:90](https://github.com/TheJulianJara/whatsapp
 
 > **sv**: `"sv"`
 
-Defined in: [src/types/language.ts:108](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L108)
+Defined in: [src/types/language.ts:108](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L108)
 
 ***
 
@@ -810,7 +810,7 @@ Defined in: [src/types/language.ts:108](https://github.com/TheJulianJara/whatsap
 
 > **sw**: `"sw"`
 
-Defined in: [src/types/language.ts:107](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L107)
+Defined in: [src/types/language.ts:107](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L107)
 
 ***
 
@@ -818,7 +818,7 @@ Defined in: [src/types/language.ts:107](https://github.com/TheJulianJara/whatsap
 
 > **ta**: `"ta"`
 
-Defined in: [src/types/language.ts:109](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L109)
+Defined in: [src/types/language.ts:109](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L109)
 
 ***
 
@@ -826,7 +826,7 @@ Defined in: [src/types/language.ts:109](https://github.com/TheJulianJara/whatsap
 
 > **te**: `"te"`
 
-Defined in: [src/types/language.ts:110](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L110)
+Defined in: [src/types/language.ts:110](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L110)
 
 ***
 
@@ -834,7 +834,7 @@ Defined in: [src/types/language.ts:110](https://github.com/TheJulianJara/whatsap
 
 > **th**: `"th"`
 
-Defined in: [src/types/language.ts:111](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L111)
+Defined in: [src/types/language.ts:111](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L111)
 
 ***
 
@@ -842,7 +842,7 @@ Defined in: [src/types/language.ts:111](https://github.com/TheJulianJara/whatsap
 
 > **tr**: `"tr"`
 
-Defined in: [src/types/language.ts:112](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L112)
+Defined in: [src/types/language.ts:112](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L112)
 
 ***
 
@@ -850,7 +850,7 @@ Defined in: [src/types/language.ts:112](https://github.com/TheJulianJara/whatsap
 
 > **uk**: `"uk"`
 
-Defined in: [src/types/language.ts:113](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L113)
+Defined in: [src/types/language.ts:113](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L113)
 
 ***
 
@@ -858,7 +858,7 @@ Defined in: [src/types/language.ts:113](https://github.com/TheJulianJara/whatsap
 
 > **ur**: `"ur"`
 
-Defined in: [src/types/language.ts:114](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L114)
+Defined in: [src/types/language.ts:114](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L114)
 
 ***
 
@@ -866,7 +866,7 @@ Defined in: [src/types/language.ts:114](https://github.com/TheJulianJara/whatsap
 
 > **uz**: `"uz"`
 
-Defined in: [src/types/language.ts:115](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L115)
+Defined in: [src/types/language.ts:115](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L115)
 
 ***
 
@@ -874,7 +874,7 @@ Defined in: [src/types/language.ts:115](https://github.com/TheJulianJara/whatsap
 
 > **vi**: `"vi"`
 
-Defined in: [src/types/language.ts:116](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L116)
+Defined in: [src/types/language.ts:116](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L116)
 
 ***
 
@@ -882,7 +882,7 @@ Defined in: [src/types/language.ts:116](https://github.com/TheJulianJara/whatsap
 
 > **zh\_CN**: `"zh_CN"`
 
-Defined in: [src/types/language.ts:21](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L21)
+Defined in: [src/types/language.ts:21](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L21)
 
 ***
 
@@ -890,7 +890,7 @@ Defined in: [src/types/language.ts:21](https://github.com/TheJulianJara/whatsapp
 
 > **zh\_HK**: `"zh_HK"`
 
-Defined in: [src/types/language.ts:22](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L22)
+Defined in: [src/types/language.ts:22](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L22)
 
 ***
 
@@ -898,7 +898,7 @@ Defined in: [src/types/language.ts:22](https://github.com/TheJulianJara/whatsapp
 
 > **zh\_TW**: `"zh_TW"`
 
-Defined in: [src/types/language.ts:23](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L23)
+Defined in: [src/types/language.ts:23](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L23)
 
 ***
 
@@ -906,4 +906,4 @@ Defined in: [src/types/language.ts:23](https://github.com/TheJulianJara/whatsapp
 
 > **zu**: `"zu"`
 
-Defined in: [src/types/language.ts:117](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/language.ts#L117)
+Defined in: [src/types/language.ts:117](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/language.ts#L117)

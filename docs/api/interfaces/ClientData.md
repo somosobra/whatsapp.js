@@ -4,15 +4,15 @@ title: "Interface: ClientData"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / ClientData
+[@somosobra/whatsapp.js](../globals.md) / ClientData
 
 # Interface: ClientData
 
-Defined in: [src/types/client.ts:42](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L42)
+Defined in: [src/types/client.ts:47](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L47)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/client.ts:42](https://github.com/TheJulianJara/whatsapp.j
 
 > **code\_verification\_status**: `string`
 
-Defined in: [src/types/client.ts:44](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L44)
+Defined in: [src/types/client.ts:49](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L49)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/client.ts:44](https://github.com/TheJulianJara/whatsapp.j
 
 > **display\_phone\_number**: `string`
 
-Defined in: [src/types/client.ts:45](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L45)
+Defined in: [src/types/client.ts:50](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L50)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/types/client.ts:45](https://github.com/TheJulianJara/whatsapp.j
 
 > **id**: `string`
 
-Defined in: [src/types/client.ts:49](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L49)
+Defined in: [src/types/client.ts:54](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L54)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/types/client.ts:49](https://github.com/TheJulianJara/whatsapp.j
 
 > **platform\_type**: `string`
 
-Defined in: [src/types/client.ts:47](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L47)
+Defined in: [src/types/client.ts:52](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L52)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/types/client.ts:47](https://github.com/TheJulianJara/whatsapp.j
 
 > **quality\_rating**: `string`
 
-Defined in: [src/types/client.ts:46](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L46)
+Defined in: [src/types/client.ts:51](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L51)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/types/client.ts:46](https://github.com/TheJulianJara/whatsapp.j
 
 > **throughput**: [`Throughput`](Throughput.md)
 
-Defined in: [src/types/client.ts:48](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L48)
+Defined in: [src/types/client.ts:53](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L53)
 
 ***
 
@@ -68,4 +68,4 @@ Defined in: [src/types/client.ts:48](https://github.com/TheJulianJara/whatsapp.j
 
 > **verified\_name**: `string`
 
-Defined in: [src/types/client.ts:43](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/client.ts#L43)
+Defined in: [src/types/client.ts:48](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/client.ts#L48)

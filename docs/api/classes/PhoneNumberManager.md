@@ -4,15 +4,15 @@ title: "Class: PhoneNumberManager"
 parent: Classes
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / PhoneNumberManager
+[@somosobra/whatsapp.js](../globals.md) / PhoneNumberManager
 
 # Class: PhoneNumberManager
 
-Defined in: [src/client/actions/PhoneNumbers.ts:28](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/PhoneNumbers.ts#L28)
+Defined in: [src/client/actions/PhoneNumbers.ts:28](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/PhoneNumbers.ts#L28)
 
 Manages WhatsApp Business phone numbers: listing, registration, verification, and
 two-step verification, via the Business Management API.
@@ -23,7 +23,7 @@ two-step verification, via the Business Management API.
 
 > **new PhoneNumberManager**(`client`): `PhoneNumberManager`
 
-Defined in: [src/client/actions/PhoneNumbers.ts:31](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/PhoneNumbers.ts#L31)
+Defined in: [src/client/actions/PhoneNumbers.ts:31](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/PhoneNumbers.ts#L31)
 
 #### Parameters
 
@@ -41,7 +41,7 @@ Defined in: [src/client/actions/PhoneNumbers.ts:31](https://github.com/TheJulian
 
 > **deregister**(`phoneNumberId?`): `Promise`\<[`SuccessResponse`](../interfaces/SuccessResponse.md)\>
 
-Defined in: [src/client/actions/PhoneNumbers.ts:150](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/PhoneNumbers.ts#L150)
+Defined in: [src/client/actions/PhoneNumbers.ts:150](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/PhoneNumbers.ts#L150)
 
 Deregisters a phone number from the Cloud API. The number stops being reachable through
 this integration until it's registered again.
@@ -66,7 +66,7 @@ API response
 
 > **get**(`phoneNumberId?`, `fields?`): `Promise`\<[`PhoneNumberDetails`](../interfaces/PhoneNumberDetails.md)\>
 
-Defined in: [src/client/actions/PhoneNumbers.ts:78](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/PhoneNumbers.ts#L78)
+Defined in: [src/client/actions/PhoneNumbers.ts:78](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/PhoneNumbers.ts#L78)
 
 Gets details for a single phone number.
 
@@ -96,7 +96,7 @@ The phone number details
 
 > **list**(`params?`): `Promise`\<[`PhoneNumberListResponse`](../interfaces/PhoneNumberListResponse.md)\>
 
-Defined in: [src/client/actions/PhoneNumbers.ts:48](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/PhoneNumbers.ts#L48)
+Defined in: [src/client/actions/PhoneNumbers.ts:48](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/PhoneNumbers.ts#L48)
 
 Lists every phone number on the WhatsApp Business Account.
 Requires `wabaId` to be set on the Client.
@@ -121,7 +121,7 @@ The list of phone numbers
 
 > **register**(`pin`, `phoneNumberId?`): `Promise`\<[`SuccessResponse`](../interfaces/SuccessResponse.md)\>
 
-Defined in: [src/client/actions/PhoneNumbers.ts:134](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/PhoneNumbers.ts#L134)
+Defined in: [src/client/actions/PhoneNumbers.ts:134](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/PhoneNumbers.ts#L134)
 
 Registers a verified phone number for use with the Cloud API.
 
@@ -151,7 +151,7 @@ API response
 
 > **requestVerificationCode**(`params`, `phoneNumberId?`): `Promise`\<[`SuccessResponse`](../interfaces/SuccessResponse.md)\>
 
-Defined in: [src/client/actions/PhoneNumbers.ts:92](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/PhoneNumbers.ts#L92)
+Defined in: [src/client/actions/PhoneNumbers.ts:92](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/PhoneNumbers.ts#L92)
 
 Requests a verification code (via SMS or voice call) for a phone number that has
 already been added but not yet verified.
@@ -182,7 +182,7 @@ API response
 
 > **setTwoStepVerificationPin**(`pin`, `phoneNumberId?`): `Promise`\<[`SuccessResponse`](../interfaces/SuccessResponse.md)\>
 
-Defined in: [src/client/actions/PhoneNumbers.ts:162](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/PhoneNumbers.ts#L162)
+Defined in: [src/client/actions/PhoneNumbers.ts:162](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/PhoneNumbers.ts#L162)
 
 Sets or updates the two-step verification PIN for a phone number.
 
@@ -212,7 +212,7 @@ API response
 
 > **updateSettings**(`settings`, `phoneNumberId?`): `Promise`\<[`SuccessResponse`](../interfaces/SuccessResponse.md)\>
 
-Defined in: [src/client/actions/PhoneNumbers.ts:175](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/PhoneNumbers.ts#L175)
+Defined in: [src/client/actions/PhoneNumbers.ts:175](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/PhoneNumbers.ts#L175)
 
 Updates phone number settings, such as identity change notifications.
 
@@ -242,7 +242,7 @@ API response
 
 > **verifyCode**(`code`, `phoneNumberId?`): `Promise`\<[`SuccessResponse`](../interfaces/SuccessResponse.md)\>
 
-Defined in: [src/client/actions/PhoneNumbers.ts:118](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/PhoneNumbers.ts#L118)
+Defined in: [src/client/actions/PhoneNumbers.ts:118](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/PhoneNumbers.ts#L118)
 
 Submits the verification code received via SMS/voice to complete phone number verification.
 

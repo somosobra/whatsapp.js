@@ -4,15 +4,15 @@ title: "Class: MessageCollector"
 parent: Classes
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / MessageCollector
+[@somosobra/whatsapp.js](../globals.md) / MessageCollector
 
 # Class: MessageCollector
 
-Defined in: [src/utils/MessageCollector.ts:20](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/utils/MessageCollector.ts#L20)
+Defined in: [src/utils/MessageCollector.ts:20](https://github.com/somosobra/whatsapp.js/blob/prod/src/utils/MessageCollector.ts#L20)
 
 Collects messages and interactions from the webhook handler
 
@@ -26,7 +26,7 @@ Collects messages and interactions from the webhook handler
 
 > **new MessageCollector**(`client`, `options?`, `eventTypes?`): `MessageCollector`
 
-Defined in: [src/utils/MessageCollector.ts:37](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/utils/MessageCollector.ts#L37)
+Defined in: [src/utils/MessageCollector.ts:41](https://github.com/somosobra/whatsapp.js/blob/prod/src/utils/MessageCollector.ts#L41)
 
 Creates a new message collector
 
@@ -64,7 +64,7 @@ Event types to listen for (defaults to MESSAGE_RECEIVED and INTERACTION_CREATE)
 
 > `static` **captureRejections**: `boolean`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:459
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:425
 
 Value: [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Boolean_type)
 
@@ -84,7 +84,7 @@ v13.4.0, v12.16.0
 
 > `readonly` `static` **captureRejectionSymbol**: *typeof* [`captureRejectionSymbol`](WebhookHandler.md#capturerejectionsymbol)
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:452
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:418
 
 Value: `Symbol.for('nodejs.rejection')`
 
@@ -104,7 +104,7 @@ v13.4.0, v12.16.0
 
 > `static` **defaultMaxListeners**: `number`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:498
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:464
 
 By default, a maximum of `10` listeners can be registered for any single
 event. This limit can be changed for individual `EventEmitter` instances
@@ -156,7 +156,7 @@ v0.11.2
 
 > `readonly` `static` **errorMonitor**: *typeof* [`errorMonitor`](WebhookHandler.md#errormonitor)
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:445
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:411
 
 This symbol shall be used to install a listener for only monitoring `'error'` events. Listeners installed using this symbol are called before the regular `'error'` listeners are called.
 
@@ -177,7 +177,7 @@ v13.6.0, v12.17.0
 
 > `optional` **\[captureRejectionSymbol\]**\<`K`\>(`error`, `event`, ...`args`): `void`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:136
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:103
 
 #### Type Parameters
 
@@ -213,7 +213,7 @@ Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/e
 
 > **addListener**\<`K`\>(`eventName`, `listener`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:597
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:642
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -251,7 +251,7 @@ v0.1.26
 
 > **awaitMessages**(): `Promise`\<`Map`\<`string`, `any`\>\>
 
-Defined in: [src/utils/MessageCollector.ts:141](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/utils/MessageCollector.ts#L141)
+Defined in: [src/utils/MessageCollector.ts:145](https://github.com/somosobra/whatsapp.js/blob/prod/src/utils/MessageCollector.ts#L145)
 
 Returns a promise that resolves when the collector ends
 
@@ -267,7 +267,7 @@ A promise that resolves with the collected messages
 
 > **emit**\<`K`\>(`eventName`, ...`args`): `boolean`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:859
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:904
 
 Synchronously calls each of the listeners registered for the event named `eventName`, in the order they were registered, passing the supplied arguments
 to each.
@@ -341,7 +341,7 @@ v0.1.26
 
 > **eventNames**(): (`string` \| `symbol`)[]
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:922
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:967
 
 Returns an array listing the events for which the emitter has registered
 listeners. The values in the array are strings or `Symbol`s.
@@ -378,7 +378,7 @@ v6.0.0
 
 > **getMaxListeners**(): `number`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:774
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:819
 
 Returns the current max listener value for the `EventEmitter` which is either
 set by `emitter.setMaxListeners(n)` or defaults to [EventEmitter.defaultMaxListeners](WebhookHandler.md#defaultmaxlisteners).
@@ -401,7 +401,7 @@ v1.0.0
 
 > **listenerCount**\<`K`\>(`eventName`, `listener?`): `number`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:868
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:913
 
 Returns the number of listeners listening for the event named `eventName`.
 If `listener` is provided, it will return how many times the listener is found
@@ -445,7 +445,7 @@ v3.2.0
 
 > **listeners**\<`K`\>(`eventName`): `Function`[]
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:787
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:832
 
 Returns a copy of the array of listeners for the event named `eventName`.
 
@@ -487,7 +487,7 @@ v0.1.26
 
 > **off**\<`K`\>(`eventName`, `listener`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:747
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:792
 
 Alias for `emitter.removeListener()`.
 
@@ -525,7 +525,7 @@ v10.0.0
 
 > **on**\<`K`\>(`eventName`, `listener`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:629
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:674
 
 Adds the `listener` function to the end of the listeners array for the event
 named `eventName`. No checks are made to see if the `listener` has already
@@ -592,7 +592,7 @@ v0.1.101
 
 > **once**\<`K`\>(`eventName`, `listener`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:659
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:704
 
 Adds a **one-time** `listener` function for the event named `eventName`. The
 next time `eventName` is triggered, this listener is removed and then invoked.
@@ -657,7 +657,7 @@ v0.3.0
 
 > **prependListener**\<`K`\>(`eventName`, `listener`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:886
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:931
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -710,7 +710,7 @@ v6.0.0
 
 > **prependOnceListener**\<`K`\>(`eventName`, `listener`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:902
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:947
 
 Adds a **one-time**`listener` function for the event named `eventName` to the _beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -761,7 +761,7 @@ v6.0.0
 
 > **rawListeners**\<`K`\>(`eventName`): `Function`[]
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:818
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:863
 
 Returns a copy of the array of listeners for the event named `eventName`,
 including any wrappers (such as those created by `.once()`).
@@ -821,7 +821,7 @@ v9.4.0
 
 > **removeAllListeners**(`eventName?`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:758
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:803
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -855,7 +855,7 @@ v0.1.26
 
 > **removeListener**\<`K`\>(`eventName`, `listener`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:742
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:787
 
 Removes the specified `listener` from the listener array for the event named `eventName`.
 
@@ -971,7 +971,7 @@ v0.1.26
 
 > **resetTimer**(): `boolean`
 
-Defined in: [src/utils/MessageCollector.ts:124](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/utils/MessageCollector.ts#L124)
+Defined in: [src/utils/MessageCollector.ts:128](https://github.com/somosobra/whatsapp.js/blob/prod/src/utils/MessageCollector.ts#L128)
 
 Resets the collector's timer
 
@@ -987,7 +987,7 @@ true if the timer was reset, false if there was no timer
 
 > **setMaxListeners**(`n`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:768
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:813
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -1020,7 +1020,7 @@ v0.3.5
 
 > **stop**(): `void`
 
-Defined in: [src/utils/MessageCollector.ts:97](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/utils/MessageCollector.ts#L97)
+Defined in: [src/utils/MessageCollector.ts:101](https://github.com/somosobra/whatsapp.js/blob/prod/src/utils/MessageCollector.ts#L101)
 
 Stops the collector
 
@@ -1034,9 +1034,7 @@ Stops the collector
 
 > `static` **addAbortListener**(`signal`, `resource`): `Disposable`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:437
-
-**`Experimental`**
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:403
 
 Listens once to the `abort` event on the provided `signal`.
 
@@ -1098,7 +1096,7 @@ v20.5.0
 
 > `static` **awaitMessage**(`client`, `filter?`, `time?`, `eventTypes?`): `Promise`\<`any`\>
 
-Defined in: [src/utils/MessageCollector.ts:156](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/utils/MessageCollector.ts#L156)
+Defined in: [src/utils/MessageCollector.ts:160](https://github.com/somosobra/whatsapp.js/blob/prod/src/utils/MessageCollector.ts#L160)
 
 Returns the first message that passes the filter
 
@@ -1138,7 +1136,7 @@ A promise that resolves with the first message
 
 > `static` **getEventListeners**(`emitter`, `name`): `Function`[]
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:358
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:325
 
 Returns a copy of the array of listeners for the event named `eventName`.
 
@@ -1193,7 +1191,7 @@ v15.2.0, v14.17.0
 
 > `static` **getMaxListeners**(`emitter`): `number`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:387
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:354
 
 Returns the currently set max amount of listeners.
 
@@ -1245,7 +1243,7 @@ v19.9.0
 
 > `static` **listenerCount**(`emitter`, `eventName`): `number`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:330
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:297
 
 A class method that returns the number of listeners for the given `eventName` registered on the given `emitter`.
 
@@ -1297,7 +1295,7 @@ Since v3.2.0 - Use `listenerCount` instead.
 
 > `static` **on**(`emitter`, `eventName`, `options?`): `AsyncIterator`\<`any`[]\>
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:303
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:270
 
 ```js
 import { on, EventEmitter } from 'node:events';
@@ -1408,7 +1406,7 @@ v13.6.0, v12.16.0
 
 > `static` **on**(`emitter`, `eventName`, `options?`): `AsyncIterator`\<`any`[]\>
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:308
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:275
 
 ```js
 import { on, EventEmitter } from 'node:events';
@@ -1523,7 +1521,7 @@ v13.6.0, v12.16.0
 
 > `static` **once**(`emitter`, `eventName`, `options?`): `Promise`\<`any`[]\>
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:217
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:184
 
 Creates a `Promise` that is fulfilled when the `EventEmitter` emits the given
 event or that is rejected if the `EventEmitter` emits `'error'` while waiting.
@@ -1632,7 +1630,7 @@ v11.13.0, v10.16.0
 
 > `static` **once**(`emitter`, `eventName`, `options?`): `Promise`\<`any`[]\>
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:222
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:189
 
 Creates a `Promise` that is fulfilled when the `EventEmitter` emits the given
 event or that is rejected if the `EventEmitter` emits `'error'` while waiting.
@@ -1743,7 +1741,7 @@ v11.13.0, v10.16.0
 
 > `static` **setMaxListeners**(`n?`, ...`eventTargets`): `void`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:402
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:369
 
 ```js
 import { setMaxListeners, EventEmitter } from 'node:events';

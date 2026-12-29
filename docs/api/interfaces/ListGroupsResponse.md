@@ -4,15 +4,15 @@ title: "Interface: ListGroupsResponse"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / ListGroupsResponse
+[@somosobra/whatsapp.js](../globals.md) / ListGroupsResponse
 
 # Interface: ListGroupsResponse
 
-Defined in: [src/types/groups.ts:109](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L109)
+Defined in: [src/types/groups.ts:117](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L117)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/groups.ts:109](https://github.com/TheJulianJara/whatsapp.
 
 > **data**: [`GroupSummary`](GroupSummary.md)[]
 
-Defined in: [src/types/groups.ts:110](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L110)
+Defined in: [src/types/groups.ts:118](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L118)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [src/types/groups.ts:110](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **paging?**: [`GroupPaging`](GroupPaging.md)
 
-Defined in: [src/types/groups.ts:111](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L111)
+Defined in: [src/types/groups.ts:119](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L119)
