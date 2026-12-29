@@ -12,7 +12,6 @@ tests/
 ├── errors/          # Error handling and exception tests
 ├── models/          # Model and builder pattern tests
 ├── utils/           # Utility function tests
-├── mocks/           # Mock utilities and test helpers
 └── setup.ts         # Global test configuration
 ```
 
@@ -73,7 +72,6 @@ Tests error handling and exception management:
 ## Testing Conventions
 
 ### Mock Usage
-- Use mocks from `tests/mocks/index.ts` for consistent test data
 - Mock external dependencies to isolate unit tests
 - Use Jest's built-in mocking capabilities
 
@@ -92,21 +90,6 @@ Tests error handling and exception management:
 - Test timeout scenarios with `jest.useFakeTimers()`
 - Verify promise resolution and rejection
 
-## Test Data and Mocks
-
-The `tests/mocks/index.ts` file provides utilities for creating consistent test data:
-
-```typescript
-// Create mock WhatsApp messages
-const message = createMockWhatsAppMessage({ type: 'text' });
-
-// Create mock interactive messages
-const interactive = createMockInteractiveMessage('button');
-
-// Create mock contact data
-const contact = createMockContactData();
-```
-
 ## Coverage Goals
 
 Aim for high test coverage focusing on:
@@ -122,8 +105,7 @@ When adding features to the library:
 1. Create corresponding test files in the appropriate directory
 2. Follow existing naming conventions
 3. Include both unit and integration test scenarios
-4. Add mock data to `tests/mocks/index.ts` if needed
-5. Update this guide if introducing new testing patterns
+4. Update this guide if introducing new testing patterns
 
 ## Testing Best Practices
 

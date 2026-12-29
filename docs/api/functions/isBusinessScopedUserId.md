@@ -4,7 +4,7 @@ title: "Function: isBusinessScopedUserId()"
 parent: Functions
 grand_parent: API Reference
 ---
-[**@somosobra/whatsapp.js v3.0.0**](../README.md)
+[**@somosobra/whatsapp.js v3.0.1**](../README.md)
 
 ***
 
@@ -14,7 +14,7 @@ grand_parent: API Reference
 
 > **isBusinessScopedUserId**(`value`): `boolean`
 
-Defined in: src/utils/recipient.ts:11
+Defined in: [src/utils/recipient.ts:11](https://github.com/somosobra/whatsapp.js/blob/prod/src/utils/recipient.ts#L11)
 
 Checks whether a value is a business-scoped user ID (BSUID), the identifier Meta uses for users who
 adopted a username and whose phone number may not be available.
