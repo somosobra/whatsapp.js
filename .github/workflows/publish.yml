@@ -10,6 +10,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Check that the release tag matches package.json
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          version=$(node -p "require('./package.json').version")
+          if [ "$TAG" != "v$version" ]; then
+            echo "::error::Release tag $TAG does not match package.json version $version (expected v$version)"
+            exit 1
+          fi
+
       - uses: pnpm/action-setup@v4
 
       - name: Use Node.js 22
@@ -27,6 +37,8 @@ jobs:
       - name: Run tests
         run: pnpm test
 
+  # Uses npm trusted publishing (OIDC), so there is no npm token. The trusted publisher configured on npmjs.com
+  # points to this repository and to this file name: renaming the file breaks publishing.
   publish-npm:
     needs: test
     runs-on: ubuntu-latest
@@ -34,15 +46,16 @@ jobs:
       contents: read
       id-token: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - uses: pnpm/action-setup@v4
 
-      - name: Use Node.js 22
-        uses: actions/setup-node@v4
+      # Trusted publishing needs npm 11.5.1 or later. Node.js 22 ships npm 10, Node.js 24 ships npm 11.
+      - name: Use Node.js 24
+        uses: actions/setup-node@v6
         with:
-          node-version: 22
-          cache: pnpm
+          node-version: 24
+          package-manager-cache: false
           registry-url: https://registry.npmjs.org
 
       - name: Install dependencies
@@ -51,37 +64,26 @@ jobs:
       - name: Build
         run: pnpm run build
 
+      - name: Check whether this version is already on npm
+        id: npm
+        run: |
+          name=$(node -p "require('./package.json').name")
+          version=$(node -p "require('./package.json').version")
+          status=$(curl -sS --retry 3 -o /dev/null -w '%{http_code}' "https://registry.npmjs.org/$name/$version")
+          case "$status" in
+            200)
+              echo "::notice::$name@$version is already on npm, nothing to publish"
+              echo "published=true" >> "$GITHUB_OUTPUT"
+              ;;
+            404)
+              echo "published=false" >> "$GITHUB_OUTPUT"
+              ;;
+            *)
+              echo "::error::Unexpected response from the npm registry: HTTP $status"
+              exit 1
+              ;;
+          esac
+
       - name: Publish to npm
-        run: npm publish --access public --provenance
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-
-  publish-gpr:
-    needs: test
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      packages: write
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: pnpm/action-setup@v4
-
-      - name: Use Node.js 22
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: pnpm
-          registry-url: https://npm.pkg.github.com
-          scope: '@somosobra'
-
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
-
-      - name: Build
-        run: pnpm run build
-
-      - name: Publish to GitHub Packages
+        if: steps.npm.outputs.published == 'false'
         run: npm publish --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
