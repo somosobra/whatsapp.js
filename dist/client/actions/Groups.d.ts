@@ -59,7 +59,7 @@ export declare class GroupManager {
     /**
      * Removes participants from a group (up to 8 per call).
      * @param groupId Group ID
-     * @param waIds WhatsApp IDs or business-scoped user IDs (BSUIDs) of the participants to remove
+     * @param waIds Phone numbers with country code / WhatsApp IDs, or business-scoped user IDs (BSUIDs) of the participants to remove
      * @returns API response
      */
     removeParticipants(groupId: string, waIds: string[]): Promise<RemoveGroupParticipantsResponse>;

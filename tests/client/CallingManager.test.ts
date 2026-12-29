@@ -38,9 +38,29 @@ describe('CallingManager', () => {
 
       expect(client.makeApiRequest).toHaveBeenCalledWith('calls', 'POST', {
         messaging_product: 'whatsapp',
-        to: '5491155551234',
+        to: '541155551234',
         action: 'connect',
       });
+    });
+
+    it.each([
+      ['+1 (555) 123-4567', '15551234567'],
+      ['15551234567', '15551234567'],
+      ['+54 9 11 5555-1234', '541155551234'],
+      ['541155551234', '541155551234'],
+    ])('calls %s without formatting or plus sign', async (to, expected) => {
+      await manager.connect(to);
+
+      expect(client.makeApiRequest.mock.calls[0][2]).toEqual({
+        messaging_product: 'whatsapp',
+        to: expected,
+        action: 'connect',
+      });
+    });
+
+    it('rejects a phone number without digits', async () => {
+      await expect(manager.connect('abc')).rejects.toThrow('Invalid phone number: "abc"');
+      expect(client.makeApiRequest).not.toHaveBeenCalled();
     });
 
     it('includes an SDP session when provided', async () => {
@@ -49,7 +69,7 @@ describe('CallingManager', () => {
 
       expect(client.makeApiRequest).toHaveBeenCalledWith('calls', 'POST', {
         messaging_product: 'whatsapp',
-        to: '5491155551234',
+        to: '541155551234',
         action: 'connect',
         session,
       });

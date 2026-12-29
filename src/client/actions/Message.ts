@@ -13,7 +13,7 @@ import {
   type ProductListSection,
 } from "../../types/index";
 import { WhatsAppApiException } from "../../errors/Messages";
-import { isBusinessScopedUserId } from "../../utils/recipient";
+import { isBusinessScopedUserId, normalizePhoneNumber } from "../../utils/recipient";
 import {
   ButtonBuilder,
   type Client,
@@ -65,20 +65,7 @@ export class Message {
       return { ...payload, to: undefined, recipient: payload.to };
     }
 
-    return { ...payload, to: this.cleanPhoneNumber(payload.to) };
-  }
-
-  /**
-   * Cleans up the phone number to make it compatible with WhatsApp API.
-   * Removes formatting characters and the 9 that Argentine mobile numbers have after the country code.
-   * Meta doesn't document which form the Cloud API expects. Both are reported to reach the same user, but test
-   * phone numbers reject the one with the 9 (error 131030).
-   * @param phoneNumber The phone number in international format, with or without formatting.
-   * @returns Cleaned phone number for WhatsApp API.
-   */
-  private cleanPhoneNumber(phoneNumber: string): string {
-    // Remove the formatting first, so the same number gives the same result however it's written
-    return phoneNumber.replace(/\D/g, "").replace(/^549/, "54");
+    return { ...payload, to: normalizePhoneNumber(payload.to) };
   }
 
   /**
@@ -90,14 +77,6 @@ export class Message {
     if (!payload.to && !payload.recipient) {
       throw new WhatsAppApiException(
         "A recipient is required: a phone number or group ID in \"to\", or a business-scoped user ID in \"recipient\"",
-        0
-      );
-    }
-
-    // Validate phone number format
-    if (payload.to && payload.recipient_type !== "group" && !/^\d+$/.test(payload.to)) {
-      throw new WhatsAppApiException(
-        "Phone number must contain only digits",
         0
       );
     }

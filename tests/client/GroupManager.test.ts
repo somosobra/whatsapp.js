@@ -172,7 +172,16 @@ describe('GroupManager', () => {
 
       expect(client.makeGraphRequest).toHaveBeenCalledWith('group_1/participants', 'DELETE', {
         messaging_product: 'whatsapp',
-        participants: [{ user: '5491100000000' }, { user: '5491111111111' }],
+        participants: [{ user: '+541100000000' }, { user: '+541111111111' }],
+      });
+    });
+
+    it('sends the same format however the number is written', async () => {
+      await manager.removeParticipants('group_1', ['+1 (555) 123-4567', '15551234567', '+54 9 11 5555-1234']);
+
+      expect(client.makeGraphRequest.mock.calls[0][2]).toEqual({
+        messaging_product: 'whatsapp',
+        participants: [{ user: '+15551234567' }, { user: '+15551234567' }, { user: '+541155551234' }],
       });
     });
 
