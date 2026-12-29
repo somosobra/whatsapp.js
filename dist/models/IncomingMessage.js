@@ -2,6 +2,8 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.IncomingMessage = void 0;
 const Messages_1 = require("../errors/Messages");
+/** Splits text into the characters a person sees: "👨‍👩‍👧" is one, even though it takes 8 UTF-16 code units */
+const graphemeSegmenter = new Intl.Segmenter("en", { granularity: "grapheme" });
 /**
  * Represents a message received from WhatsApp
  */
@@ -46,7 +48,7 @@ class IncomingMessage {
         if (!this.id) {
             throw new Messages_1.WhatsAppApiException("Cannot react to a message without an ID", 0);
         }
-        if (emoji.length > 2) {
+        if ([...graphemeSegmenter.segment(emoji)].length > 1) {
             throw new Messages_1.WhatsAppApiException("Cannot react with more than one emoji", 0);
         }
         return this.client.message.send({

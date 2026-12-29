@@ -4,6 +4,16 @@ All notable changes to this package are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and version numbers follow the rules in
 [VERSIONING.md](./VERSIONING.md).
 
+## [3.0.2] - 2026-12-29
+
+### Fixed
+
+- `message.react()` accepts every single emoji. It used to reject the ones made of several characters, such as 👍🏽, 👨‍👩‍👧
+  and 🇦🇷, and to let some pairs through, such as ⭐⚡.
+- Argentine mobile numbers in `to` give the same result however they are written. The 9 after the country code was
+  removed from `5491155551234` but not from `+5491155551234` or `+54 9 11 5555-1234`. Now all of them are sent as
+  `541155551234`.
+
 ## [3.0.1] - 2026-12-29
 
 ### Fixed

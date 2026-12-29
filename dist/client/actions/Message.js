@@ -42,18 +42,15 @@ class Message {
     }
     /**
      * Cleans up the phone number to make it compatible with WhatsApp API.
-     * Removes the extra 9 for Argentine numbers.
-     * @param phoneNumber The phone number in international format.
+     * Removes formatting characters and the 9 that Argentine mobile numbers have after the country code.
+     * Meta doesn't document which form the Cloud API expects. Both are reported to reach the same user, but test
+     * phone numbers reject the one with the 9 (error 131030).
+     * @param phoneNumber The phone number in international format, with or without formatting.
      * @returns Cleaned phone number for WhatsApp API.
      */
     cleanPhoneNumber(phoneNumber) {
-        // Check if the number starts with +54 9 (Argentina with mobile identifier)
-        if (phoneNumber.startsWith("549")) {
-            // Remove the "9" after the country code
-            return phoneNumber.replace(/^549/, "54");
-        }
-        // Remove any non-numeric characters (like +, spaces, parentheses)
-        return phoneNumber.replace(/\D/g, "");
+        // Remove the formatting first, so the same number gives the same result however it's written
+        return phoneNumber.replace(/\D/g, "").replace(/^549/, "54");
     }
     /**
      * Validates the message payload

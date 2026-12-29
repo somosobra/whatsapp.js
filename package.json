@@ -1,6 +1,6 @@
 {
     "name": "@somosobra/whatsapp.js",
-    "version": "3.0.1",
+    "version": "3.0.2",
     "description": "Typed WhatsApp Cloud API client for Node.js, with webhooks included and zero dependencies",
     "main": "dist/index.js",
     "types": "dist/index.d.ts",
