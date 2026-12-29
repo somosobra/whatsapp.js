@@ -4,11 +4,11 @@ title: Globals
 parent: API Reference
 ---
 
-[**@somosobra/whatsapp.js v3.0.0**](README.md)
+[**@somosobra/whatsapp.js v3.0.1**](README.md)
 
 ***
 
-# @somosobra/whatsapp.js v3.0.0
+# @somosobra/whatsapp.js v3.0.1
 
 ## Enumerations
 

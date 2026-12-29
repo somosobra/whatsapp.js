@@ -4,6 +4,16 @@ All notable changes to this package are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and version numbers follow the rules in
 [VERSIONING.md](./VERSIONING.md).
 
+## [3.0.1] - 2026-12-29
+
+### Fixed
+
+- The npm package no longer includes eight files left over from old versions. Nothing used them.
+
+### Development
+
+- Removed unused development dependencies and files, including a copy of the repository that was committed by mistake.
+
 ## [3.0.0] - 2026-12-29
 
 **The package moved.** It is now maintained by [OBRA](https://somosobra.net) and published as
@@ -117,6 +127,7 @@ Published as `@thejulianjara/whatsapp.js`, like every release below. Targets Gra
 
 - First stable release.
 
+[3.0.1]: https://github.com/somosobra/whatsapp.js/compare/v3.0.0...v3.0.1
 [3.0.0]: https://github.com/somosobra/whatsapp.js/compare/v2.1.0...v3.0.0
 [2.1.0]: https://github.com/somosobra/whatsapp.js/compare/v1.3.8...v2.1.0
 [1.3.8]: https://github.com/somosobra/whatsapp.js/compare/v1.3.7...v1.3.8
