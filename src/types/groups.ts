@@ -21,7 +21,11 @@ export interface CreateGroupResponse {
 }
 
 export interface GroupParticipant {
-  wa_id: string
+  /** Omitted when the user's phone number isn't available */
+  wa_id?: string
+  user_id?: string
+  parent_user_id?: string
+  username?: string
   [key: string]: unknown
 }
 
@@ -61,7 +65,11 @@ export interface RemoveGroupParticipantsResponse {
 
 export interface GroupJoinRequest {
   join_request_id: string
-  wa_id: string
+  /** Omitted when the user's phone number isn't available */
+  wa_id?: string
+  user_id?: string
+  parent_user_id?: string
+  username?: string
   creation_timestamp?: string
 }
 

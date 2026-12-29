@@ -13,6 +13,7 @@ import {
   type ProductListSection,
 } from "../../types/index";
 import { WhatsAppApiException } from "../../errors/Messages";
+import { isBusinessScopedUserId } from "../../utils/recipient";
 import {
   ButtonBuilder,
   type Client,
@@ -31,10 +32,13 @@ export class Message {
 
   /**
    * Sends a message through the WhatsApp API with flexible content options
-   * @param payload Message payload with various content options
+   * @param message Message payload with various content options
    * @returns API response
    */
-  async send(payload: MessagePayload): Promise<MessageApiResponse> {
+  async send(message: MessagePayload): Promise<MessageApiResponse> {
+    // Resolve who the message goes to, without modifying the caller's object
+    const payload = this.resolveRecipient(message);
+
     // Validate the payload
     this.validatePayload(payload);
 
@@ -43,6 +47,25 @@ export class Message {
 
     // Send the request to the API
     return await this.client.makeApiRequest(`messages`, "POST", body);
+  }
+
+  /**
+   * Normalizes the recipient of a message. Phone numbers go in `to` and business-scoped user IDs (BSUIDs)
+   * in `recipient`; a BSUID passed as `to` is moved to `recipient`. Group IDs are sent untouched, since
+   * they contain letters.
+   * @param payload Message payload
+   * @returns A copy of the payload with its recipient normalized
+   */
+  private resolveRecipient(payload: MessagePayload): MessagePayload {
+    if (!payload.to || payload.recipient_type === "group") {
+      return { ...payload };
+    }
+
+    if (isBusinessScopedUserId(payload.to)) {
+      return { ...payload, to: undefined, recipient: payload.to };
+    }
+
+    return { ...payload, to: this.cleanPhoneNumber(payload.to) };
   }
 
   /**
@@ -67,15 +90,15 @@ export class Message {
    */
   private validatePayload(payload: MessagePayload): void {
     // Check if recipient is provided
-    if (!payload.to) {
-      throw new WhatsAppApiException("Recipient phone number is required", 0);
+    if (!payload.to && !payload.recipient) {
+      throw new WhatsAppApiException(
+        "A recipient is required: a phone number or group ID in \"to\", or a business-scoped user ID in \"recipient\"",
+        0
+      );
     }
 
-    // Clean the phone number before sending
-    payload.to = this.cleanPhoneNumber(payload.to);
-
     // Validate phone number format
-    if (!/^\d+$/.test(payload.to)) {
+    if (payload.to && payload.recipient_type !== "group" && !/^\d+$/.test(payload.to)) {
       throw new WhatsAppApiException(
         "Phone number must contain only digits",
         0
@@ -263,6 +286,12 @@ export class Message {
 
     // Validate address message if provided
     if (payload.addressMessage) {
+      if (!payload.addressMessage.body) {
+        throw new WhatsAppApiException(
+          "Body text is required for address messages",
+          0
+        );
+      }
       if (!payload.addressMessage.country) {
         throw new WhatsAppApiException(
           "Country is required for address messages",
@@ -500,27 +529,43 @@ export class Message {
       throw new WhatsAppApiException("Interactive type is required", 0);
     }
 
-    if (
-      ![
-        "button",
-        "list",
-        "product",
-        "product_list",
-        "cta_url",
-        "text",
-      ].includes(interactive.type)
-    ) {
+    const allowedTypes = [
+      "button",
+      "list",
+      "product",
+      "product_list",
+      "cta_url",
+      "text",
+      "carousel",
+      "catalog_message",
+      "voice_call",
+      "call_permission_request",
+      "request_contact_info",
+    ];
+
+    if (!allowedTypes.includes(interactive.type)) {
       throw new WhatsAppApiException(
-        `Invalid interactive type: ${interactive.type}. Allowed types are: button, list, product, product_list, cta_url, text.`,
+        `Invalid interactive type: ${interactive.type}. Allowed types are: ${allowedTypes.join(", ")}.`,
         0
       );
     }
 
-    if (!interactive.body || !interactive.body.text) {
+    const isBodyOptional = ["product", "call_permission_request"].includes(interactive.type);
+
+    if (!isBodyOptional && !interactive.body?.text) {
       throw new WhatsAppApiException(
         "Body text is required for interactive messages",
         0
       );
+    }
+
+    // Validate carousel cards
+    if (interactive.type === "carousel") {
+      const cards = interactive.action?.cards ?? [];
+
+      if (cards.length < 2 || cards.length > 10) {
+        throw new WhatsAppApiException("A carousel requires between 2 and 10 cards", 0);
+      }
     }
 
     // Validate header if provided
@@ -887,7 +932,7 @@ export class Message {
     const messageBody: Partial<MessageBodyPayload> = {
       messaging_product: "whatsapp",
       recipient_type: payload.recipient_type || "individual",
-      to: payload.to,
+      ...(payload.to ? { to: payload.to } : { recipient: payload.recipient }),
     };
 
     if (payload.context) {
@@ -950,6 +995,7 @@ export class Message {
           messageBody.audio = {
             ...(file.id ? { id: file.id } : {}),
             ...(file.url ? { link: file.url } : {}),
+            ...(file.voice ? { voice: true } : {}),
           };
           break;
         case "video":
@@ -1016,19 +1062,27 @@ export class Message {
         },
       };
     } else if (payload.addressMessage) {
-      messageBody.type = "address_message";
-      (messageBody as any).address_message = {
-        country: payload.addressMessage.country,
-        ...(payload.addressMessage.values ? { values: payload.addressMessage.values } : {}),
-        ...(payload.addressMessage.saved_addresses ? { saved_addresses: payload.addressMessage.saved_addresses } : {}),
+      messageBody.type = "interactive";
+      messageBody.interactive = {
+        type: "address_message",
+        body: {
+          text: payload.addressMessage.body,
+        },
+        action: {
+          name: "address_message",
+          parameters: {
+            country: payload.addressMessage.country,
+            ...(payload.addressMessage.values ? { values: payload.addressMessage.values } : {}),
+            ...(payload.addressMessage.saved_addresses ? { saved_addresses: payload.addressMessage.saved_addresses } : {}),
+          },
+        },
       };
     } else if (payload.product) {
       messageBody.type = "interactive";
       messageBody.interactive = {
         type: "product",
-        body: {
-          text: "",
-        },
+        ...(payload.product.body ? { body: { text: payload.product.body } } : {}),
+        ...(payload.product.footer ? { footer: { text: payload.product.footer } } : {}),
         action: {
           catalog_id: payload.product.catalog_id,
           product_retailer_id: payload.product.product_retailer_id,
@@ -1221,7 +1275,7 @@ export class Message {
                     rows: { id: string; title: string; description?: string }[];
                   } => section !== undefined
                 ),
-              button: (payload.components[0] as unknown as ListBuilder)
+              button: (payload.components[0] as ListBuilder)
                 .buttonText,
             };
             break;

@@ -12,14 +12,30 @@ class IncomingMessage {
         Object.assign(this, data);
     }
     /**
-     * Replies to the message with text
-     * @param content Text content to send
+     * Where a response to this message goes: the group it was sent to, the sender's phone number or,
+     * when the phone number isn't available, the sender's BSUID.
+     */
+    replyTarget() {
+        if (this.group_id)
+            return { to: this.group_id, recipient_type: "group" };
+        if (this.from)
+            return { to: this.from };
+        return { recipient: this.from_user_id };
+    }
+    /**
+     * Replies to the message, quoting it. Any recipient in the payload is ignored: the reply goes to the
+     * sender, or to the group when the message was sent to one.
+     * @param payload Content to send
      * @returns API response
      */
     async reply(payload) {
-        payload.to = this.from;
-        payload.context = { message_id: this.id };
-        return this.client.message.send(payload);
+        return this.client.message.send({
+            ...payload,
+            to: undefined,
+            recipient: undefined,
+            ...this.replyTarget(),
+            context: { message_id: this.id },
+        });
     }
     /**
      * Reacts to the message with an emoji
@@ -34,7 +50,7 @@ class IncomingMessage {
             throw new Messages_1.WhatsAppApiException("Cannot react with more than one emoji", 0);
         }
         return this.client.message.send({
-            to: this.from,
+            ...this.replyTarget(),
             reaction: {
                 message_id: this.id,
                 emoji,

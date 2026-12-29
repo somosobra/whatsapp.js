@@ -23,6 +23,16 @@ describe('CallingManager', () => {
   });
 
   describe('connect', () => {
+    it('calls a BSUID through "recipient"', async () => {
+      await manager.connect('US.13491208655302741918');
+
+      expect(client.makeApiRequest).toHaveBeenCalledWith('calls', 'POST', {
+        messaging_product: 'whatsapp',
+        recipient: 'US.13491208655302741918',
+        action: 'connect',
+      });
+    });
+
     it('initiates a call without a session', async () => {
       await manager.connect('5491155551234');
 

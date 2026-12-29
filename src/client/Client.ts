@@ -12,6 +12,7 @@ import { IncomingMessage } from "../models/IncomingMessage"
 import { WhatsAppApiService } from "../services/wa-api-cloud.service"
 import type { ClientData, ClientInfoResponse, ClientOptions, BusinessProfileUpdate, MediaUploadResponse, MediaUrlResponse, MediaDeleteResponse } from "../types"
 import { WebhookHandler, EventType } from "./webhook/handlers/WebhookHandler"
+import { GRAPH_API_VERSION } from "../version"
 
 /**
  * This is the starting point for any WhatsApp Client and the main hub for interacting with the WhatsApp API Cloud
@@ -41,7 +42,7 @@ export class Client extends EventEmitter {
   constructor(options: ClientOptions) {
     super()
 
-    const { phoneId, accessToken, webhook, wabaId } = options
+    const { phoneId, accessToken, webhook, wabaId, apiVersion = GRAPH_API_VERSION } = options
 
     if (!phoneId || !accessToken) {
       throw new Error("Phone ID and Access Token are required")
@@ -65,7 +66,11 @@ export class Client extends EventEmitter {
       this.wabaId = wabaId
     }
 
-    this.apiService = new WhatsAppApiService(accessToken, "v25.0", phoneId)
+    if (!/^v\d+\.\d+$/.test(apiVersion)) {
+      throw new Error("API version must look like \"v27.0\"")
+    }
+
+    this.apiService = new WhatsAppApiService(accessToken, apiVersion, phoneId)
 
     this.message = new Message(this)
     this.phoneNumbers = new PhoneNumberManager(this)

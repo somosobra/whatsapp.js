@@ -4,15 +4,15 @@ title: "Class: CallingManager"
 parent: Classes
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / CallingManager
+[@somosobra/whatsapp.js](../globals.md) / CallingManager
 
 # Class: CallingManager
 
-Defined in: [src/client/actions/Calling.ts:20](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Calling.ts#L20)
+Defined in: [src/client/actions/Calling.ts:21](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Calling.ts#L21)
 
 Manages WhatsApp Business Calling: initiating and controlling calls, and calling
 settings, via the `calls` and `settings` endpoints.
@@ -27,7 +27,7 @@ but field names/behavior may still change on Meta's side.
 
 > **new CallingManager**(`client`): `CallingManager`
 
-Defined in: [src/client/actions/Calling.ts:23](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Calling.ts#L23)
+Defined in: [src/client/actions/Calling.ts:24](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Calling.ts#L24)
 
 #### Parameters
 
@@ -45,7 +45,7 @@ Defined in: [src/client/actions/Calling.ts:23](https://github.com/TheJulianJara/
 
 > **accept**(`callId`, `session`): `Promise`\<[`CallActionResponse`](../interfaces/CallActionResponse.md)\>
 
-Defined in: [src/client/actions/Calling.ts:62](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Calling.ts#L62)
+Defined in: [src/client/actions/Calling.ts:63](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Calling.ts#L63)
 
 Accepts an incoming call.
 
@@ -75,7 +75,7 @@ API response
 
 > **connect**(`to`, `session?`): `Promise`\<[`InitiateCallResponse`](../interfaces/InitiateCallResponse.md)\>
 
-Defined in: [src/client/actions/Calling.ts:33](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Calling.ts#L33)
+Defined in: [src/client/actions/Calling.ts:34](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Calling.ts#L34)
 
 Initiates a business-to-user call.
 
@@ -85,7 +85,7 @@ Initiates a business-to-user call.
 
 `string`
 
-Recipient's WhatsApp ID (phone number, international format, no leading "+")
+Recipient's WhatsApp ID (phone number, international format, no leading "+") or business-scoped user ID (BSUID)
 
 ##### session?
 
@@ -105,7 +105,7 @@ The initiated call's ID
 
 > **getSettings**(): `Promise`\<[`CallingSettings`](../interfaces/CallingSettings.md) \| `undefined`\>
 
-Defined in: [src/client/actions/Calling.ts:105](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Calling.ts#L105)
+Defined in: [src/client/actions/Calling.ts:106](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Calling.ts#L106)
 
 Gets the phone number's current calling settings.
 
@@ -121,7 +121,7 @@ The calling settings, if calling has been configured for this number
 
 > **preAccept**(`callId`, `session`): `Promise`\<[`CallActionResponse`](../interfaces/CallActionResponse.md)\>
 
-Defined in: [src/client/actions/Calling.ts:52](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Calling.ts#L52)
+Defined in: [src/client/actions/Calling.ts:53](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Calling.ts#L53)
 
 Sends a pre-accept SDP answer for an incoming call, before fully accepting it.
 
@@ -151,7 +151,7 @@ API response
 
 > **reject**(`callId`): `Promise`\<[`CallActionResponse`](../interfaces/CallActionResponse.md)\>
 
-Defined in: [src/client/actions/Calling.ts:71](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Calling.ts#L71)
+Defined in: [src/client/actions/Calling.ts:72](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Calling.ts#L72)
 
 Rejects an incoming call.
 
@@ -175,7 +175,7 @@ API response
 
 > **terminate**(`callId`): `Promise`\<[`CallActionResponse`](../interfaces/CallActionResponse.md)\>
 
-Defined in: [src/client/actions/Calling.ts:80](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Calling.ts#L80)
+Defined in: [src/client/actions/Calling.ts:81](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Calling.ts#L81)
 
 Terminates an ongoing call.
 
@@ -199,7 +199,7 @@ API response
 
 > **updateSettings**(`settings`): `Promise`\<[`CallSettingsSuccessResponse`](../interfaces/CallSettingsSuccessResponse.md)\>
 
-Defined in: [src/client/actions/Calling.ts:119](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/actions/Calling.ts#L119)
+Defined in: [src/client/actions/Calling.ts:120](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/actions/Calling.ts#L120)
 
 Updates the phone number's calling settings.
 

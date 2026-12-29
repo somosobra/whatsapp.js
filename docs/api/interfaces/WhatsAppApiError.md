@@ -4,15 +4,15 @@ title: "Interface: WhatsAppApiError"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / WhatsAppApiError
+[@somosobra/whatsapp.js](../globals.md) / WhatsAppApiError
 
 # Interface: WhatsAppApiError
 
-Defined in: [src/errors/ErrorCodes.ts:80](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L80)
+Defined in: [src/errors/ErrorCodes.ts:97](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L97)
 
 Interface for WhatsApp API errors.
 
@@ -22,7 +22,7 @@ Interface for WhatsApp API errors.
 
 > **code**: `number`
 
-Defined in: [src/errors/ErrorCodes.ts:83](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L83)
+Defined in: [src/errors/ErrorCodes.ts:100](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L100)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/errors/ErrorCodes.ts:83](https://github.com/TheJulianJara/whats
 
 > `optional` **error\_data?**: `object`
 
-Defined in: [src/errors/ErrorCodes.ts:84](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L84)
+Defined in: [src/errors/ErrorCodes.ts:101](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L101)
 
 #### details?
 
@@ -46,7 +46,7 @@ Defined in: [src/errors/ErrorCodes.ts:84](https://github.com/TheJulianJara/whats
 
 > `optional` **error\_subcode?**: `number`
 
-Defined in: [src/errors/ErrorCodes.ts:88](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L88)
+Defined in: [src/errors/ErrorCodes.ts:105](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L105)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/errors/ErrorCodes.ts:88](https://github.com/TheJulianJara/whats
 
 > `optional` **fbtrace\_id?**: `string`
 
-Defined in: [src/errors/ErrorCodes.ts:89](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L89)
+Defined in: [src/errors/ErrorCodes.ts:106](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L106)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/errors/ErrorCodes.ts:89](https://github.com/TheJulianJara/whats
 
 > **message**: `string`
 
-Defined in: [src/errors/ErrorCodes.ts:81](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L81)
+Defined in: [src/errors/ErrorCodes.ts:98](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L98)
 
 ***
 
@@ -70,4 +70,4 @@ Defined in: [src/errors/ErrorCodes.ts:81](https://github.com/TheJulianJara/whats
 
 > **type**: `string`
 
-Defined in: [src/errors/ErrorCodes.ts:82](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/errors/ErrorCodes.ts#L82)
+Defined in: [src/errors/ErrorCodes.ts:99](https://github.com/somosobra/whatsapp.js/blob/prod/src/errors/ErrorCodes.ts#L99)

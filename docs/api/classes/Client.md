@@ -4,15 +4,15 @@ title: "Class: Client"
 parent: Classes
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / Client
+[@somosobra/whatsapp.js](../globals.md) / Client
 
 # Class: Client
 
-Defined in: [src/client/Client.ts:19](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L19)
+Defined in: [src/client/Client.ts:20](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L20)
 
 This is the starting point for any WhatsApp Client and the main hub for interacting with the WhatsApp API Cloud
 
@@ -26,7 +26,7 @@ This is the starting point for any WhatsApp Client and the main hub for interact
 
 > **new Client**(`options`): `Client`
 
-Defined in: [src/client/Client.ts:41](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L41)
+Defined in: [src/client/Client.ts:42](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L42)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [src/client/Client.ts:41](https://github.com/TheJulianJara/whatsapp.
 
 > **blockedUsers**: [`BlockedUsersManager`](BlockedUsersManager.md)
 
-Defined in: [src/client/Client.ts:39](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L39)
+Defined in: [src/client/Client.ts:40](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L40)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/client/Client.ts:39](https://github.com/TheJulianJara/whatsapp.
 
 > **calling**: [`CallingManager`](CallingManager.md)
 
-Defined in: [src/client/Client.ts:36](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L36)
+Defined in: [src/client/Client.ts:37](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L37)
 
 Beta: see [CallingManager](CallingManager.md)
 
@@ -66,7 +66,7 @@ Beta: see [CallingManager](CallingManager.md)
 
 > **conversationalAutomation**: [`ConversationalAutomationManager`](ConversationalAutomationManager.md)
 
-Defined in: [src/client/Client.ts:37](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L37)
+Defined in: [src/client/Client.ts:38](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L38)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [src/client/Client.ts:37](https://github.com/TheJulianJara/whatsapp.
 
 > **displayPhoneNumber**: `string` \| `null` = `null`
 
-Defined in: [src/client/Client.ts:28](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L28)
+Defined in: [src/client/Client.ts:29](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L29)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [src/client/Client.ts:28](https://github.com/TheJulianJara/whatsapp.
 
 > **flows**: [`FlowManager`](FlowManager.md)
 
-Defined in: [src/client/Client.ts:32](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L32)
+Defined in: [src/client/Client.ts:33](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L33)
 
 ***
 
@@ -90,7 +90,7 @@ Defined in: [src/client/Client.ts:32](https://github.com/TheJulianJara/whatsapp.
 
 > **groups**: [`GroupManager`](GroupManager.md)
 
-Defined in: [src/client/Client.ts:33](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L33)
+Defined in: [src/client/Client.ts:34](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L34)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [src/client/Client.ts:33](https://github.com/TheJulianJara/whatsapp.
 
 > **id**: `string` \| `null` = `null`
 
-Defined in: [src/client/Client.ts:27](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L27)
+Defined in: [src/client/Client.ts:28](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L28)
 
 ***
 
@@ -106,7 +106,7 @@ Defined in: [src/client/Client.ts:27](https://github.com/TheJulianJara/whatsapp.
 
 > **message**: [`Message`](Message.md)
 
-Defined in: [src/client/Client.ts:30](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L30)
+Defined in: [src/client/Client.ts:31](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L31)
 
 ***
 
@@ -114,7 +114,7 @@ Defined in: [src/client/Client.ts:30](https://github.com/TheJulianJara/whatsapp.
 
 > **name**: `string` \| `null` = `null`
 
-Defined in: [src/client/Client.ts:25](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L25)
+Defined in: [src/client/Client.ts:26](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L26)
 
 ***
 
@@ -122,7 +122,7 @@ Defined in: [src/client/Client.ts:25](https://github.com/TheJulianJara/whatsapp.
 
 > **phoneNumbers**: [`PhoneNumberManager`](PhoneNumberManager.md)
 
-Defined in: [src/client/Client.ts:31](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L31)
+Defined in: [src/client/Client.ts:32](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L32)
 
 ***
 
@@ -130,7 +130,7 @@ Defined in: [src/client/Client.ts:31](https://github.com/TheJulianJara/whatsapp.
 
 > **qrCodes**: [`QrCodeManager`](QrCodeManager.md)
 
-Defined in: [src/client/Client.ts:38](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L38)
+Defined in: [src/client/Client.ts:39](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L39)
 
 ***
 
@@ -138,7 +138,7 @@ Defined in: [src/client/Client.ts:38](https://github.com/TheJulianJara/whatsapp.
 
 > **quality**: `string` \| `null` = `null`
 
-Defined in: [src/client/Client.ts:26](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L26)
+Defined in: [src/client/Client.ts:27](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L27)
 
 ***
 
@@ -146,7 +146,7 @@ Defined in: [src/client/Client.ts:26](https://github.com/TheJulianJara/whatsapp.
 
 > **templates**: [`TemplateManager`](TemplateManager.md)
 
-Defined in: [src/client/Client.ts:34](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L34)
+Defined in: [src/client/Client.ts:35](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L35)
 
 ***
 
@@ -154,7 +154,7 @@ Defined in: [src/client/Client.ts:34](https://github.com/TheJulianJara/whatsapp.
 
 > `static` **captureRejections**: `boolean`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:459
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:425
 
 Value: [boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#Boolean_type)
 
@@ -174,7 +174,7 @@ v13.4.0, v12.16.0
 
 > `readonly` `static` **captureRejectionSymbol**: *typeof* [`captureRejectionSymbol`](WebhookHandler.md#capturerejectionsymbol)
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:452
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:418
 
 Value: `Symbol.for('nodejs.rejection')`
 
@@ -194,7 +194,7 @@ v13.4.0, v12.16.0
 
 > `static` **defaultMaxListeners**: `number`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:498
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:464
 
 By default, a maximum of `10` listeners can be registered for any single
 event. This limit can be changed for individual `EventEmitter` instances
@@ -246,7 +246,7 @@ v0.11.2
 
 > `readonly` `static` **errorMonitor**: *typeof* [`errorMonitor`](WebhookHandler.md#errormonitor)
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:445
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:411
 
 This symbol shall be used to install a listener for only monitoring `'error'` events. Listeners installed using this symbol are called before the regular `'error'` listeners are called.
 
@@ -267,7 +267,7 @@ v13.6.0, v12.17.0
 
 > `optional` **\[captureRejectionSymbol\]**\<`K`\>(`error`, `event`, ...`args`): `void`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:136
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:103
 
 #### Type Parameters
 
@@ -303,7 +303,7 @@ Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/e
 
 > **addListener**\<`K`\>(`eventName`, `listener`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:597
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:642
 
 Alias for `emitter.on(eventName, listener)`.
 
@@ -341,7 +341,7 @@ v0.1.26
 
 > **awaitMessage**(`filter?`, `time?`, `eventTypes?`): `Promise`\<`any`\>
 
-Defined in: [src/client/Client.ts:311](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L311)
+Defined in: [src/client/Client.ts:316](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L316)
 
 Waits for a single message that passes the filter
 
@@ -377,7 +377,7 @@ A promise that resolves with the first message
 
 > **createMessageCollector**(`options?`, `eventTypes?`): [`MessageCollector`](MessageCollector.md)
 
-Defined in: [src/client/Client.ts:296](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L296)
+Defined in: [src/client/Client.ts:301](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L301)
 
 Creates a message collector
 
@@ -407,7 +407,7 @@ A new message collector
 
 > **deleteMedia**(`mediaId`): `Promise`\<[`MediaDeleteResponse`](../interfaces/MediaDeleteResponse.md)\>
 
-Defined in: [src/client/Client.ts:391](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L391)
+Defined in: [src/client/Client.ts:396](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L396)
 
 Deletes an uploaded media file
 
@@ -431,7 +431,7 @@ Promise with the deletion result
 
 > **downloadMedia**(`mediaUrl`): `Promise`\<`ArrayBuffer`\>
 
-Defined in: [src/client/Client.ts:400](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L400)
+Defined in: [src/client/Client.ts:405](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L405)
 
 Downloads media from WhatsApp servers
 
@@ -455,7 +455,7 @@ Promise with the media as ArrayBuffer
 
 > **downloadMediaById**(`mediaId`): `Promise`\<`ArrayBuffer`\>
 
-Defined in: [src/client/Client.ts:409](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L409)
+Defined in: [src/client/Client.ts:414](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L414)
 
 Downloads media by its ID (convenience method)
 
@@ -479,7 +479,7 @@ Promise with the media as ArrayBuffer
 
 > **emit**\<`K`\>(`eventName`, ...`args`): `boolean`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:859
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:904
 
 Synchronously calls each of the listeners registered for the event named `eventName`, in the order they were registered, passing the supplied arguments
 to each.
@@ -553,7 +553,7 @@ v0.1.26
 
 > **eventNames**(): (`string` \| `symbol`)[]
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:922
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:967
 
 Returns an array listing the events for which the emitter has registered
 listeners. The values in the array are strings or `Symbol`s.
@@ -590,7 +590,7 @@ v6.0.0
 
 > **getBusinessProfile**(): `Promise`\<[`ClientInfoResponse`](../interfaces/ClientInfoResponse.md)\>
 
-Defined in: [src/client/Client.ts:320](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L320)
+Defined in: [src/client/Client.ts:325](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L325)
 
 #### Returns
 
@@ -602,7 +602,7 @@ Defined in: [src/client/Client.ts:320](https://github.com/TheJulianJara/whatsapp
 
 > **getMaxListeners**(): `number`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:774
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:819
 
 Returns the current max listener value for the `EventEmitter` which is either
 set by `emitter.setMaxListeners(n)` or defaults to [EventEmitter.defaultMaxListeners](WebhookHandler.md#defaultmaxlisteners).
@@ -625,7 +625,7 @@ v1.0.0
 
 > **getMediaUrl**(`mediaId`): `Promise`\<[`MediaUrlResponse`](../interfaces/MediaUrlResponse.md)\>
 
-Defined in: [src/client/Client.ts:382](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L382)
+Defined in: [src/client/Client.ts:387](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L387)
 
 Gets the URL of an uploaded media file
 
@@ -649,7 +649,7 @@ Promise with the media URL information
 
 > **getPhoneId**(): `string`
 
-Defined in: [src/client/Client.ts:253](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L253)
+Defined in: [src/client/Client.ts:258](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L258)
 
 Gets the phone number ID this client was configured with
 
@@ -665,7 +665,7 @@ The phone number ID
 
 > **getWabaId**(): `string` \| `null`
 
-Defined in: [src/client/Client.ts:261](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L261)
+Defined in: [src/client/Client.ts:266](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L266)
 
 Gets the WhatsApp Business Account ID this client was configured with, if any
 
@@ -681,7 +681,7 @@ The WABA ID, or null if it wasn't provided
 
 > **listenerCount**\<`K`\>(`eventName`, `listener?`): `number`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:868
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:913
 
 Returns the number of listeners listening for the event named `eventName`.
 If `listener` is provided, it will return how many times the listener is found
@@ -725,7 +725,7 @@ v3.2.0
 
 > **listeners**\<`K`\>(`eventName`): `Function`[]
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:787
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:832
 
 Returns a copy of the array of listeners for the event named `eventName`.
 
@@ -767,7 +767,7 @@ v0.1.26
 
 > **markAsRead**(`messageId`): `Promise`\<`any`\>
 
-Defined in: [src/client/Client.ts:358](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L358)
+Defined in: [src/client/Client.ts:363](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L363)
 
 Marks a message as read (shows blue check marks)
 
@@ -791,7 +791,7 @@ API response
 
 > **off**\<`K`\>(`eventName`, `listener`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:747
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:792
 
 Alias for `emitter.removeListener()`.
 
@@ -829,7 +829,7 @@ v10.0.0
 
 > **on**\<`K`\>(`eventName`, `listener`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:629
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:674
 
 Adds the `listener` function to the end of the listeners array for the event
 named `eventName`. No checks are made to see if the `listener` has already
@@ -896,7 +896,7 @@ v0.1.101
 
 > **once**\<`K`\>(`eventName`, `listener`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:659
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:704
 
 Adds a **one-time** `listener` function for the event named `eventName`. The
 next time `eventName` is triggered, this listener is removed and then invoked.
@@ -961,7 +961,7 @@ v0.3.0
 
 > **prependListener**\<`K`\>(`eventName`, `listener`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:886
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:931
 
 Adds the `listener` function to the _beginning_ of the listeners array for the
 event named `eventName`. No checks are made to see if the `listener` has
@@ -1014,7 +1014,7 @@ v6.0.0
 
 > **prependOnceListener**\<`K`\>(`eventName`, `listener`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:902
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:947
 
 Adds a **one-time**`listener` function for the event named `eventName` to the _beginning_ of the listeners array. The next time `eventName` is triggered, this
 listener is removed, and then invoked.
@@ -1065,7 +1065,7 @@ v6.0.0
 
 > **rawListeners**\<`K`\>(`eventName`): `Function`[]
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:818
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:863
 
 Returns a copy of the array of listeners for the event named `eventName`,
 including any wrappers (such as those created by `.once()`).
@@ -1125,7 +1125,7 @@ v9.4.0
 
 > **removeAllListeners**(`eventName?`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:758
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:803
 
 Removes all listeners, or those of the specified `eventName`.
 
@@ -1159,7 +1159,7 @@ v0.1.26
 
 > **removeListener**\<`K`\>(`eventName`, `listener`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:742
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:787
 
 Removes the specified `listener` from the listener array for the event named `eventName`.
 
@@ -1275,7 +1275,7 @@ v0.1.26
 
 > **sendTypingIndicator**(`messageId`): `Promise`\<`any`\>
 
-Defined in: [src/client/Client.ts:342](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L342)
+Defined in: [src/client/Client.ts:347](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L347)
 
 Sends a typing indicator to the user
 
@@ -1299,7 +1299,7 @@ API response
 
 > **setMaxListeners**(`n`): `this`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:768
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:813
 
 By default `EventEmitter`s will print a warning if more than `10` listeners are
 added for a particular event. This is a useful default that helps finding
@@ -1332,7 +1332,7 @@ v0.3.5
 
 > **startServer**(`port`, `callback?`): `any`
 
-Defined in: [src/client/Client.ts:159](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L159)
+Defined in: [src/client/Client.ts:164](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L164)
 
 Starts the webhook server if it's not already running
 
@@ -1362,7 +1362,7 @@ HTTP server instance
 
 > **stopServer**(`callback?`): `void`
 
-Defined in: [src/client/Client.ts:176](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L176)
+Defined in: [src/client/Client.ts:181](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L181)
 
 Stops the webhook server if it's running
 
@@ -1384,7 +1384,7 @@ Callback function called when the server stops
 
 > **updateBusinessProfile**(`profile`): `Promise`\<`any`\>
 
-Defined in: [src/client/Client.ts:330](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L330)
+Defined in: [src/client/Client.ts:335](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L335)
 
 Updates the business profile
 
@@ -1408,7 +1408,7 @@ API response
 
 > **uploadMedia**(`fileBuffer`, `mimeType`, `filename`): `Promise`\<[`MediaUploadResponse`](../interfaces/MediaUploadResponse.md)\>
 
-Defined in: [src/client/Client.ts:373](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/client/Client.ts#L373)
+Defined in: [src/client/Client.ts:378](https://github.com/somosobra/whatsapp.js/blob/prod/src/client/Client.ts#L378)
 
 Uploads media to WhatsApp servers
 
@@ -1444,9 +1444,7 @@ Promise with the media ID
 
 > `static` **addAbortListener**(`signal`, `resource`): `Disposable`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:437
-
-**`Experimental`**
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:403
 
 Listens once to the `abort` event on the provided `signal`.
 
@@ -1508,7 +1506,7 @@ v20.5.0
 
 > `static` **getEventListeners**(`emitter`, `name`): `Function`[]
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:358
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:325
 
 Returns a copy of the array of listeners for the event named `eventName`.
 
@@ -1563,7 +1561,7 @@ v15.2.0, v14.17.0
 
 > `static` **getMaxListeners**(`emitter`): `number`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:387
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:354
 
 Returns the currently set max amount of listeners.
 
@@ -1615,7 +1613,7 @@ v19.9.0
 
 > `static` **listenerCount**(`emitter`, `eventName`): `number`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:330
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:297
 
 A class method that returns the number of listeners for the given `eventName` registered on the given `emitter`.
 
@@ -1667,7 +1665,7 @@ Since v3.2.0 - Use `listenerCount` instead.
 
 > `static` **on**(`emitter`, `eventName`, `options?`): `AsyncIterator`\<`any`[]\>
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:303
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:270
 
 ```js
 import { on, EventEmitter } from 'node:events';
@@ -1778,7 +1776,7 @@ v13.6.0, v12.16.0
 
 > `static` **on**(`emitter`, `eventName`, `options?`): `AsyncIterator`\<`any`[]\>
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:308
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:275
 
 ```js
 import { on, EventEmitter } from 'node:events';
@@ -1893,7 +1891,7 @@ v13.6.0, v12.16.0
 
 > `static` **once**(`emitter`, `eventName`, `options?`): `Promise`\<`any`[]\>
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:217
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:184
 
 Creates a `Promise` that is fulfilled when the `EventEmitter` emits the given
 event or that is rejected if the `EventEmitter` emits `'error'` while waiting.
@@ -2002,7 +2000,7 @@ v11.13.0, v10.16.0
 
 > `static` **once**(`emitter`, `eventName`, `options?`): `Promise`\<`any`[]\>
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:222
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:189
 
 Creates a `Promise` that is fulfilled when the `EventEmitter` emits the given
 event or that is rejected if the `EventEmitter` emits `'error'` while waiting.
@@ -2113,7 +2111,7 @@ v11.13.0, v10.16.0
 
 > `static` **setMaxListeners**(`n?`, ...`eventTargets`): `void`
 
-Defined in: node\_modules/.pnpm/@types+node@22.13.14/node\_modules/@types/node/events.d.ts:402
+Defined in: node\_modules/.pnpm/@types+node@22.20.8/node\_modules/@types/node/events.d.ts:369
 
 ```js
 import { setMaxListeners, EventEmitter } from 'node:events';

@@ -43,15 +43,6 @@ class NewMessageTypeValidator {
     }
   }
 
-  validateAddressMessage(payload: any): void {
-    if (!payload.addressMessage) {
-      throw new MockWhatsAppApiException('addressMessage is required', 0);
-    }
-    if (!payload.addressMessage.country) {
-      throw new MockWhatsAppApiException('Country is required for address messages', 0);
-    }
-  }
-
   validateProduct(payload: any): void {
     if (!payload.product) {
       throw new MockWhatsAppApiException('product is required', 0);
@@ -125,20 +116,6 @@ class NewMessageTypeValidator {
             ...(payload.flow.mode ? { mode: payload.flow.mode } : {}),
           },
         },
-      },
-    };
-  }
-
-  buildAddressMessageBody(payload: any): any {
-    return {
-      messaging_product: 'whatsapp',
-      recipient_type: 'individual',
-      to: payload.to,
-      type: 'address_message',
-      address_message: {
-        country: payload.addressMessage.country,
-        ...(payload.addressMessage.values ? { values: payload.addressMessage.values } : {}),
-        ...(payload.addressMessage.saved_addresses ? { saved_addresses: payload.addressMessage.saved_addresses } : {}),
       },
     };
   }
@@ -423,85 +400,6 @@ describe('New Message Types', () => {
     it('should not include footer when not provided', () => {
       const body = validator.buildFlowBody(validFlow);
       expect(body.interactive.footer).toBeUndefined();
-    });
-  });
-
-  describe('Address Messages', () => {
-    it('should validate a valid address message', () => {
-      const payload = { addressMessage: { country: 'IN' } };
-      expect(() => validator.validateAddressMessage(payload)).not.toThrow();
-    });
-
-    it('should throw error when addressMessage is missing', () => {
-      expect(() => validator.validateAddressMessage({}))
-        .toThrow('addressMessage is required');
-    });
-
-    it('should throw error when country is missing', () => {
-      const payload = { addressMessage: {} };
-      expect(() => validator.validateAddressMessage(payload))
-        .toThrow('Country is required for address messages');
-    });
-
-    it('should throw error when country is empty', () => {
-      const payload = { addressMessage: { country: '' } };
-      expect(() => validator.validateAddressMessage(payload))
-        .toThrow('Country is required for address messages');
-    });
-
-    it('should build correct address message body', () => {
-      const payload = {
-        to: '5491155551234',
-        addressMessage: {
-          country: 'IN',
-          values: {
-            name: 'John Doe',
-            phone_number: '+911234567890',
-            city: 'Mumbai',
-          },
-        },
-      };
-
-      const body = validator.buildAddressMessageBody(payload);
-
-      expect(body.type).toBe('address_message');
-      expect(body.address_message.country).toBe('IN');
-      expect(body.address_message.values.name).toBe('John Doe');
-      expect(body.address_message.values.city).toBe('Mumbai');
-    });
-
-    it('should build address message without optional values', () => {
-      const payload = {
-        to: '5491155551234',
-        addressMessage: { country: 'US' },
-      };
-
-      const body = validator.buildAddressMessageBody(payload);
-
-      expect(body.address_message.country).toBe('US');
-      expect(body.address_message.values).toBeUndefined();
-      expect(body.address_message.saved_addresses).toBeUndefined();
-    });
-
-    it('should build address message with saved addresses', () => {
-      const payload = {
-        to: '5491155551234',
-        addressMessage: {
-          country: 'IN',
-          saved_addresses: [
-            {
-              id: 'addr_1',
-              value: { name: 'Home', address: '123 Main St', city: 'Delhi' },
-            },
-          ],
-        },
-      };
-
-      const body = validator.buildAddressMessageBody(payload);
-
-      expect(body.address_message.saved_addresses).toHaveLength(1);
-      expect(body.address_message.saved_addresses[0].id).toBe('addr_1');
-      expect(body.address_message.saved_addresses[0].value.name).toBe('Home');
     });
   });
 

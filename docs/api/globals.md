@@ -4,11 +4,11 @@ title: Globals
 parent: API Reference
 ---
 
-[**@thejulianjara/whatsapp.js v1.3.8**](README.md)
+[**@somosobra/whatsapp.js v3.0.0**](README.md)
 
 ***
 
-# @thejulianjara/whatsapp.js v1.3.8
+# @somosobra/whatsapp.js v3.0.0
 
 ## Enumerations
 
@@ -117,6 +117,7 @@ parent: API Reference
 - [ListTemplatesParams](interfaces/ListTemplatesParams.md)
 - [Location](interfaces/Location.md)
 - [LocationData](interfaces/LocationData.md)
+- [MediaCarouselCard](interfaces/MediaCarouselCard.md)
 - [MediaDeleteResponse](interfaces/MediaDeleteResponse.md)
 - [MediaUploadResponse](interfaces/MediaUploadResponse.md)
 - [MediaUrlResponse](interfaces/MediaUrlResponse.md)
@@ -129,6 +130,7 @@ parent: API Reference
 - [PhoneNumberPaging](interfaces/PhoneNumberPaging.md)
 - [PhoneNumberSummary](interfaces/PhoneNumberSummary.md)
 - [PhoneNumberThroughput](interfaces/PhoneNumberThroughput.md)
+- [ProductCarouselCard](interfaces/ProductCarouselCard.md)
 - [ProductData](interfaces/ProductData.md)
 - [ProductListSection](interfaces/ProductListSection.md)
 - [QrCodeListResponse](interfaces/QrCodeListResponse.md)
@@ -167,6 +169,7 @@ parent: API Reference
 ## Type Aliases
 
 - [CallAction](type-aliases/CallAction.md)
+- [CarouselCard](type-aliases/CarouselCard.md)
 - [Component](type-aliases/Component.md)
 - [FlowCategory](type-aliases/FlowCategory.md)
 - [FlowStatus](type-aliases/FlowStatus.md)
@@ -180,7 +183,12 @@ parent: API Reference
 - [TemplateStatus](type-aliases/TemplateStatus.md)
 - [VerificationCodeMethod](type-aliases/VerificationCodeMethod.md)
 
+## Variables
+
+- [GRAPH\_API\_VERSION](variables/GRAPH_API_VERSION.md)
+
 ## Functions
 
 - [getErrorMessage](functions/getErrorMessage.md)
+- [isBusinessScopedUserId](functions/isBusinessScopedUserId.md)
 - [isErrorCode](functions/isErrorCode.md)

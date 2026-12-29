@@ -13,7 +13,7 @@ export class WhatsAppApiService {
   /**
    * Creates a new WhatsApp API service
    * @param accessToken Access token for the WhatsApp API
-   * @param version API version (e.g., "v22.0")
+   * @param version API version (e.g., "v27.0")
    */
   constructor(accessToken: string, version: string, phoneId: string) {
     this.accessToken = accessToken
@@ -39,7 +39,7 @@ export class WhatsAppApiService {
 
   /**
    * Gets the configured Graph API version
-   * @returns The API version (e.g. "v25.0")
+   * @returns The API version (e.g. "v27.0")
    */
   getVersion(): string {
     return this.version
@@ -119,7 +119,7 @@ export class WhatsAppApiService {
       const formData = new FormData()
       formData.append("name", filename)
       formData.append("asset_type", "FLOW_JSON")
-      formData.append("file", new Blob([fileBuffer], { type: "application/json" }), filename)
+      formData.append("file", new Blob([fileBuffer as Uint8Array<ArrayBuffer>], { type: "application/json" }), filename)
 
       const response = await fetch(`https://graph.facebook.com/${this.version}/${flowId}/assets`, {
         method: "POST",
@@ -173,7 +173,7 @@ export class WhatsAppApiService {
     try {
       const formData = new FormData()
       formData.append("messaging_product", "whatsapp")
-      formData.append("file", new Blob([fileBuffer], { type: mimeType }), filename)
+      formData.append("file", new Blob([fileBuffer as Uint8Array<ArrayBuffer>], { type: mimeType }), filename)
       formData.append("type", mimeType)
 
       const response = await fetch(`${this.getApiUrl()}/media`, {
@@ -300,7 +300,7 @@ export class WhatsAppApiService {
         formData.append(key, value)
       }
 
-      formData.append("profile_picture_file", new Blob([fileBuffer], { type: "image/jpeg" }), "profile_picture.jpg")
+      formData.append("profile_picture_file", new Blob([fileBuffer as Uint8Array<ArrayBuffer>], { type: "image/jpeg" }), "profile_picture.jpg")
 
       const response = await fetch(`https://graph.facebook.com/${this.version}/${groupId}`, {
         method: "POST",

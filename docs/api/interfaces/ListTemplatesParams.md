@@ -4,15 +4,15 @@ title: "Interface: ListTemplatesParams"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / ListTemplatesParams
+[@somosobra/whatsapp.js](../globals.md) / ListTemplatesParams
 
 # Interface: ListTemplatesParams
 
-Defined in: [src/types/templates.ts:96](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L96)
+Defined in: [src/types/templates.ts:98](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L98)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/templates.ts:96](https://github.com/TheJulianJara/whatsap
 
 > `optional` **after?**: `string`
 
-Defined in: [src/types/templates.ts:99](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L99)
+Defined in: [src/types/templates.ts:101](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L101)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/templates.ts:99](https://github.com/TheJulianJara/whatsap
 
 > `optional` **before?**: `string`
 
-Defined in: [src/types/templates.ts:100](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L100)
+Defined in: [src/types/templates.ts:102](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L102)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/types/templates.ts:100](https://github.com/TheJulianJara/whatsa
 
 > `optional` **category?**: [`TemplateCategory`](../type-aliases/TemplateCategory.md)
 
-Defined in: [src/types/templates.ts:102](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L102)
+Defined in: [src/types/templates.ts:104](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L104)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/types/templates.ts:102](https://github.com/TheJulianJara/whatsa
 
 > `optional` **fields?**: `string`[]
 
-Defined in: [src/types/templates.ts:97](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L97)
+Defined in: [src/types/templates.ts:99](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L99)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/types/templates.ts:97](https://github.com/TheJulianJara/whatsap
 
 > `optional` **limit?**: `number`
 
-Defined in: [src/types/templates.ts:98](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L98)
+Defined in: [src/types/templates.ts:100](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L100)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/types/templates.ts:98](https://github.com/TheJulianJara/whatsap
 
 > `optional` **name?**: `string`
 
-Defined in: [src/types/templates.ts:104](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L104)
+Defined in: [src/types/templates.ts:106](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L106)
 
 Filter by exact template name
 
@@ -70,4 +70,4 @@ Filter by exact template name
 
 > `optional` **status?**: [`TemplateStatus`](../type-aliases/TemplateStatus.md)
 
-Defined in: [src/types/templates.ts:101](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L101)
+Defined in: [src/types/templates.ts:103](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L103)

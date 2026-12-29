@@ -4,15 +4,15 @@ title: "Interface: BlockedUsersPaging"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / BlockedUsersPaging
+[@somosobra/whatsapp.js](../globals.md) / BlockedUsersPaging
 
 # Interface: BlockedUsersPaging
 
-Defined in: [src/types/blockUsers.ts:29](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/blockUsers.ts#L29)
+Defined in: [src/types/blockUsers.ts:32](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/blockUsers.ts#L32)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/blockUsers.ts:29](https://github.com/TheJulianJara/whatsa
 
 > `optional` **cursors?**: `object`
 
-Defined in: [src/types/blockUsers.ts:30](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/blockUsers.ts#L30)
+Defined in: [src/types/blockUsers.ts:33](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/blockUsers.ts#L33)
 
 #### after?
 
@@ -36,7 +36,7 @@ Defined in: [src/types/blockUsers.ts:30](https://github.com/TheJulianJara/whatsa
 
 > `optional` **next?**: `string`
 
-Defined in: [src/types/blockUsers.ts:34](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/blockUsers.ts#L34)
+Defined in: [src/types/blockUsers.ts:37](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/blockUsers.ts#L37)
 
 ***
 
@@ -44,4 +44,4 @@ Defined in: [src/types/blockUsers.ts:34](https://github.com/TheJulianJara/whatsa
 
 > `optional` **previous?**: `string`
 
-Defined in: [src/types/blockUsers.ts:35](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/blockUsers.ts#L35)
+Defined in: [src/types/blockUsers.ts:38](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/blockUsers.ts#L38)

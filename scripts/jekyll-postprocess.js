@@ -18,6 +18,7 @@ const SECTION_MAP = {
   enumerations: { title: 'Enumerations', order: 3 },
   functions: { title: 'Functions', order: 4 },
   'type-aliases': { title: 'Type Aliases', order: 5 },
+  variables: { title: 'Variables', order: 6 },
 };
 
 // --- Index page templates ---
@@ -31,15 +32,16 @@ has_children: true
 
 # API Reference
 
-Auto-generated API documentation for \`@thejulianjara/whatsapp.js\`.
+Auto-generated API documentation for \`@somosobra/whatsapp.js\`.
 
 | Section | Description |
 |---------|-------------|
 | [Classes](./classes/) | Core classes — Client, Message, WebhookHandler, builders |
 | [Interfaces](./interfaces/) | All TypeScript interfaces |
 | [Enumerations](./enumerations/) | EventType, LanguageCode, WhatsAppErrorCode |
-| [Functions](./functions/) | getErrorMessage(), isErrorCode() |
+| [Functions](./functions/) | getErrorMessage(), isErrorCode(), isBusinessScopedUserId() |
 | [Type Aliases](./type-aliases/) | Shared type aliases |
+| [Variables](./variables/) | GRAPH_API_VERSION |
 `;
 
 function sectionIndex(section, title, order) {
@@ -60,7 +62,7 @@ nav_order: ${order}
 function extractTitle(content, filename) {
   const match = content.match(/^#\s+(.+)$/m);
   if (match) {
-    return match[1].replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').trim();
+    return match[1].replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\\_/g, '_').trim();
   }
   return path.basename(filename, '.md');
 }
@@ -139,5 +141,8 @@ if (fs.existsSync(readmePath)) {
   fs.unlinkSync(readmePath);
   console.log('✓ Removed api/README.md (using index.md instead)');
 }
+
+// Files linked from the README, which TypeDoc copies here. Without the README nothing uses them.
+fs.rmSync(path.join(DOCS_DIR, '_media'), { recursive: true, force: true });
 
 console.log('\nDone! Jekyll front matter added to all TypeDoc pages.');

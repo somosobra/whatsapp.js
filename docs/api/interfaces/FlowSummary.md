@@ -4,15 +4,15 @@ title: "Interface: FlowSummary"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / FlowSummary
+[@somosobra/whatsapp.js](../globals.md) / FlowSummary
 
 # Interface: FlowSummary
 
-Defined in: [src/types/flows.ts:45](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L45)
+Defined in: [src/types/flows.ts:45](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L45)
 
 ## Extended by
 
@@ -24,7 +24,7 @@ Defined in: [src/types/flows.ts:45](https://github.com/TheJulianJara/whatsapp.js
 
 > **categories**: [`FlowCategory`](../type-aliases/FlowCategory.md)[]
 
-Defined in: [src/types/flows.ts:49](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L49)
+Defined in: [src/types/flows.ts:49](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L49)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/types/flows.ts:49](https://github.com/TheJulianJara/whatsapp.js
 
 > **id**: `string`
 
-Defined in: [src/types/flows.ts:46](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L46)
+Defined in: [src/types/flows.ts:46](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L46)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/types/flows.ts:46](https://github.com/TheJulianJara/whatsapp.js
 
 > **name**: `string`
 
-Defined in: [src/types/flows.ts:47](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L47)
+Defined in: [src/types/flows.ts:47](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L47)
 
 ***
 
@@ -48,4 +48,4 @@ Defined in: [src/types/flows.ts:47](https://github.com/TheJulianJara/whatsapp.js
 
 > **status**: [`FlowStatus`](../type-aliases/FlowStatus.md)
 
-Defined in: [src/types/flows.ts:48](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/flows.ts#L48)
+Defined in: [src/types/flows.ts:48](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/flows.ts#L48)

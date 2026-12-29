@@ -4,15 +4,15 @@ title: "Interface: TemplateComponent"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / TemplateComponent
+[@somosobra/whatsapp.js](../globals.md) / TemplateComponent
 
 # Interface: TemplateComponent
 
-Defined in: [src/types/message.ts:50](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L50)
+Defined in: [src/types/message.ts:55](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L55)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/message.ts:50](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **index?**: `string` \| `number`
 
-Defined in: [src/types/message.ts:53](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L53)
+Defined in: [src/types/message.ts:58](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L58)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/message.ts:53](https://github.com/TheJulianJara/whatsapp.
 
 > **parameters**: [`TemplateParameter`](TemplateParameter.md)[]
 
-Defined in: [src/types/message.ts:54](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L54)
+Defined in: [src/types/message.ts:59](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L59)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/types/message.ts:54](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **sub\_type?**: `"url"` \| `"quick_reply"` \| `"CATALOG"` \| `"flow"`
 
-Defined in: [src/types/message.ts:52](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L52)
+Defined in: [src/types/message.ts:57](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L57)
 
 ***
 
@@ -44,4 +44,4 @@ Defined in: [src/types/message.ts:52](https://github.com/TheJulianJara/whatsapp.
 
 > **type**: `"header"` \| `"body"` \| `"button"` \| `"footer"`
 
-Defined in: [src/types/message.ts:51](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L51)
+Defined in: [src/types/message.ts:56](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L56)

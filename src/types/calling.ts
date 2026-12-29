@@ -42,8 +42,14 @@ export interface CallSettingsSuccessResponse {
 /** Normalized shape of a single entry from the `calls` webhook field */
 export interface IncomingCallEvent {
   id: string
-  from: string
-  to: string
+  /** Omitted when the user's phone number isn't available */
+  from?: string
+  from_user_id?: string
+  from_parent_user_id?: string
+  /** Omitted when the user's phone number isn't available */
+  to?: string
+  to_user_id?: string
+  to_parent_user_id?: string
   event: string
   timestamp?: string
   direction?: string

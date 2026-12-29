@@ -4,15 +4,15 @@ title: "Interface: Location"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / Location
+[@somosobra/whatsapp.js](../globals.md) / Location
 
 # Interface: Location
 
-Defined in: [src/types/structures/Location.ts:1](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Location.ts#L1)
+Defined in: [src/types/structures/Location.ts:1](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Location.ts#L1)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/structures/Location.ts:1](https://github.com/TheJulianJar
 
 > `optional` **address?**: `string`
 
-Defined in: [src/types/structures/Location.ts:3](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Location.ts#L3)
+Defined in: [src/types/structures/Location.ts:3](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Location.ts#L3)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/structures/Location.ts:3](https://github.com/TheJulianJar
 
 > **latitude**: `number`
 
-Defined in: [src/types/structures/Location.ts:4](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Location.ts#L4)
+Defined in: [src/types/structures/Location.ts:4](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Location.ts#L4)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/types/structures/Location.ts:4](https://github.com/TheJulianJar
 
 > **longitude**: `number`
 
-Defined in: [src/types/structures/Location.ts:5](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Location.ts#L5)
+Defined in: [src/types/structures/Location.ts:5](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Location.ts#L5)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/types/structures/Location.ts:5](https://github.com/TheJulianJar
 
 > `optional` **name?**: `string`
 
-Defined in: [src/types/structures/Location.ts:2](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Location.ts#L2)
+Defined in: [src/types/structures/Location.ts:2](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Location.ts#L2)
 
 ***
 
@@ -52,4 +52,4 @@ Defined in: [src/types/structures/Location.ts:2](https://github.com/TheJulianJar
 
 > **phone\_number**: `number`
 
-Defined in: [src/types/structures/Location.ts:6](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Location.ts#L6)
+Defined in: [src/types/structures/Location.ts:6](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Location.ts#L6)

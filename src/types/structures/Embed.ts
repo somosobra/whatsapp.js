@@ -1,7 +1,7 @@
 import { Component } from "../message";
 
 export interface Embed {
-  title: string;
+  title?: string;
   body: string;
-  footer: string;
+  footer?: string;
 }

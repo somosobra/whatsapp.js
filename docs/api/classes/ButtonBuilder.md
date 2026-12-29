@@ -4,15 +4,15 @@ title: "Class: ButtonBuilder"
 parent: Classes
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / ButtonBuilder
+[@somosobra/whatsapp.js](../globals.md) / ButtonBuilder
 
 # Class: ButtonBuilder
 
-Defined in: [src/models/Button.ts:3](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Button.ts#L3)
+Defined in: [src/models/Button.ts:3](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Button.ts#L3)
 
 ## Implements
 
@@ -24,7 +24,7 @@ Defined in: [src/models/Button.ts:3](https://github.com/TheJulianJara/whatsapp.j
 
 > **new ButtonBuilder**(`data`): `ButtonBuilder`
 
-Defined in: [src/models/Button.ts:9](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Button.ts#L9)
+Defined in: [src/models/Button.ts:9](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Button.ts#L9)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/models/Button.ts:9](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **id?**: `string`
 
-Defined in: [src/models/Button.ts:5](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Button.ts#L5)
+Defined in: [src/models/Button.ts:5](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Button.ts#L5)
 
 #### Implementation of
 
@@ -54,7 +54,7 @@ Defined in: [src/models/Button.ts:5](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **text?**: `string`
 
-Defined in: [src/models/Button.ts:7](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Button.ts#L7)
+Defined in: [src/models/Button.ts:7](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Button.ts#L7)
 
 #### Implementation of
 
@@ -66,7 +66,7 @@ Defined in: [src/models/Button.ts:7](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **type?**: `"reply"` \| `"url"`
 
-Defined in: [src/models/Button.ts:4](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Button.ts#L4)
+Defined in: [src/models/Button.ts:4](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Button.ts#L4)
 
 #### Implementation of
 
@@ -78,7 +78,7 @@ Defined in: [src/models/Button.ts:4](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **url?**: `string`
 
-Defined in: [src/models/Button.ts:6](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Button.ts#L6)
+Defined in: [src/models/Button.ts:6](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Button.ts#L6)
 
 #### Implementation of
 
@@ -90,7 +90,7 @@ Defined in: [src/models/Button.ts:6](https://github.com/TheJulianJara/whatsapp.j
 
 > **setDisplayText**(`displayText`): `void`
 
-Defined in: [src/models/Button.ts:17](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Button.ts#L17)
+Defined in: [src/models/Button.ts:17](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Button.ts#L17)
 
 Sets the display text for the button.
 
@@ -112,7 +112,7 @@ The text to be displayed on the button.
 
 > **setId**(`id`): `void`
 
-Defined in: [src/models/Button.ts:33](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Button.ts#L33)
+Defined in: [src/models/Button.ts:33](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Button.ts#L33)
 
 Sets the ID for the button.
 
@@ -134,7 +134,7 @@ The unique identifier for the button.
 
 > **setType**(`type`): `void`
 
-Defined in: [src/models/Button.ts:41](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Button.ts#L41)
+Defined in: [src/models/Button.ts:41](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Button.ts#L41)
 
 Sets the type of the button.
 
@@ -156,7 +156,7 @@ The type of the button, either 'reply' or 'url'.
 
 > **setUrl**(`url`): `void`
 
-Defined in: [src/models/Button.ts:25](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Button.ts#L25)
+Defined in: [src/models/Button.ts:25](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Button.ts#L25)
 
 Sets the URL for the button.
 

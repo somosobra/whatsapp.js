@@ -4,15 +4,15 @@ title: "Interface: TemplatePaging"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / TemplatePaging
+[@somosobra/whatsapp.js](../globals.md) / TemplatePaging
 
 # Interface: TemplatePaging
 
-Defined in: [src/types/templates.ts:82](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L82)
+Defined in: [src/types/templates.ts:84](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L84)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/templates.ts:82](https://github.com/TheJulianJara/whatsap
 
 > `optional` **cursors?**: `object`
 
-Defined in: [src/types/templates.ts:83](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L83)
+Defined in: [src/types/templates.ts:85](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L85)
 
 #### after?
 
@@ -36,7 +36,7 @@ Defined in: [src/types/templates.ts:83](https://github.com/TheJulianJara/whatsap
 
 > `optional` **next?**: `string`
 
-Defined in: [src/types/templates.ts:87](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L87)
+Defined in: [src/types/templates.ts:89](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L89)
 
 ***
 
@@ -44,4 +44,4 @@ Defined in: [src/types/templates.ts:87](https://github.com/TheJulianJara/whatsap
 
 > `optional` **previous?**: `string`
 
-Defined in: [src/types/templates.ts:88](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L88)
+Defined in: [src/types/templates.ts:90](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L90)

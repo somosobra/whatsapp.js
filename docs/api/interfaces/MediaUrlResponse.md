@@ -4,15 +4,15 @@ title: "Interface: MediaUrlResponse"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / MediaUrlResponse
+[@somosobra/whatsapp.js](../globals.md) / MediaUrlResponse
 
 # Interface: MediaUrlResponse
 
-Defined in: [src/types/message.ts:352](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L352)
+Defined in: [src/types/message.ts:419](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L419)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/message.ts:352](https://github.com/TheJulianJara/whatsapp
 
 > **file\_size**: `string`
 
-Defined in: [src/types/message.ts:357](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L357)
+Defined in: [src/types/message.ts:424](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L424)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/message.ts:357](https://github.com/TheJulianJara/whatsapp
 
 > **id**: `string`
 
-Defined in: [src/types/message.ts:358](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L358)
+Defined in: [src/types/message.ts:425](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L425)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/types/message.ts:358](https://github.com/TheJulianJara/whatsapp
 
 > **messaging\_product**: `string`
 
-Defined in: [src/types/message.ts:353](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L353)
+Defined in: [src/types/message.ts:420](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L420)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/types/message.ts:353](https://github.com/TheJulianJara/whatsapp
 
 > **mime\_type**: `string`
 
-Defined in: [src/types/message.ts:355](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L355)
+Defined in: [src/types/message.ts:422](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L422)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/types/message.ts:355](https://github.com/TheJulianJara/whatsapp
 
 > **sha256**: `string`
 
-Defined in: [src/types/message.ts:356](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L356)
+Defined in: [src/types/message.ts:423](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L423)
 
 ***
 
@@ -60,4 +60,4 @@ Defined in: [src/types/message.ts:356](https://github.com/TheJulianJara/whatsapp
 
 > **url**: `string`
 
-Defined in: [src/types/message.ts:354](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L354)
+Defined in: [src/types/message.ts:421](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L421)

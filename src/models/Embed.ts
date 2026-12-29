@@ -13,9 +13,9 @@ import { Component, Embed as EmbedInterface } from '../types'
  * ```
  */
 export class EmbedBuilder implements EmbedInterface {
-  title!: string;
+  title?: string;
   body!: string;
-  footer!: string;
+  footer?: string;
   components?: Component[] | undefined;
 
   /**

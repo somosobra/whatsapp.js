@@ -4,15 +4,15 @@ title: "Interface: RemoveGroupParticipantsResponse"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / RemoveGroupParticipantsResponse
+[@somosobra/whatsapp.js](../globals.md) / RemoveGroupParticipantsResponse
 
 # Interface: RemoveGroupParticipantsResponse
 
-Defined in: [src/types/groups.ts:57](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L57)
+Defined in: [src/types/groups.ts:61](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L61)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/groups.ts:57](https://github.com/TheJulianJara/whatsapp.j
 
 > **messaging\_product**: `"whatsapp"`
 
-Defined in: [src/types/groups.ts:58](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L58)
+Defined in: [src/types/groups.ts:62](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L62)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [src/types/groups.ts:58](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **success?**: `boolean`
 
-Defined in: [src/types/groups.ts:59](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L59)
+Defined in: [src/types/groups.ts:63](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L63)

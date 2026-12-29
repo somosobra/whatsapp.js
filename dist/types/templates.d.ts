@@ -1,6 +1,6 @@
 export type TemplateCategory = "AUTHENTICATION" | "MARKETING" | "UTILITY";
 export type TemplateStatus = "APPROVED" | "IN_APPEAL" | "PENDING" | "REJECTED" | "PENDING_DELETION" | "DELETED" | "DISABLED" | "PAUSED" | "LIMIT_EXCEEDED";
-export type TemplateButtonType = "QUICK_REPLY" | "URL" | "PHONE_NUMBER" | "COPY_CODE" | "OTP" | "CATALOG" | "MPM" | "FLOW";
+export type TemplateButtonType = "QUICK_REPLY" | "URL" | "PHONE_NUMBER" | "COPY_CODE" | "OTP" | "CATALOG" | "MPM" | "FLOW" | "VOICE_CALL" | "REQUEST_CONTACT_INFO";
 export interface TemplateCreationButton {
     type: TemplateButtonType;
     text?: string;

@@ -4,15 +4,15 @@ title: "Interface: WebSite"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / WebSite
+[@somosobra/whatsapp.js](../globals.md) / WebSite
 
 # Interface: WebSite
 
-Defined in: [src/types/structures/Contact.ts:57](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L57)
+Defined in: [src/types/structures/Contact.ts:57](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L57)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/structures/Contact.ts:57](https://github.com/TheJulianJar
 
 > `optional` **type?**: `"work"` \| `"personal"`
 
-Defined in: [src/types/structures/Contact.ts:59](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L59)
+Defined in: [src/types/structures/Contact.ts:59](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L59)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [src/types/structures/Contact.ts:59](https://github.com/TheJulianJar
 
 > **url**: `string`
 
-Defined in: [src/types/structures/Contact.ts:58](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/structures/Contact.ts#L58)
+Defined in: [src/types/structures/Contact.ts:58](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/structures/Contact.ts#L58)

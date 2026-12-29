@@ -4,15 +4,15 @@ title: "Interface: TemplateSuccessResponse"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / TemplateSuccessResponse
+[@somosobra/whatsapp.js](../globals.md) / TemplateSuccessResponse
 
 # Interface: TemplateSuccessResponse
 
-Defined in: [src/types/templates.ts:119](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L119)
+Defined in: [src/types/templates.ts:121](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L121)
 
 ## Properties
 
@@ -20,4 +20,4 @@ Defined in: [src/types/templates.ts:119](https://github.com/TheJulianJara/whatsa
 
 > **success**: `boolean`
 
-Defined in: [src/types/templates.ts:120](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/templates.ts#L120)
+Defined in: [src/types/templates.ts:122](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/templates.ts#L122)

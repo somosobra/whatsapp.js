@@ -2,12 +2,15 @@
 // https://developers.facebook.com/docs/whatsapp/cloud-api/guides/block-users
 
 export interface BlockUserEntry {
-  /** WhatsApp ID / phone number in international format, without a leading "+" */
-  user: string
+  /** The user exactly as it was sent in the request (not returned when listing) */
+  input?: string
+  /** Present when the user was blocked by phone number */
+  wa_id?: string
+  /** Business-scoped user ID (BSUID), present when the user was blocked by it */
+  user_id?: string
 }
 
-export interface BlockUserError {
-  user: string
+export interface BlockUserError extends BlockUserEntry {
   errors: Array<{ code: number; message: string }>
 }
 

@@ -4,15 +4,15 @@ title: "Interface: ListBlockedUsersParams"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / ListBlockedUsersParams
+[@somosobra/whatsapp.js](../globals.md) / ListBlockedUsersParams
 
 # Interface: ListBlockedUsersParams
 
-Defined in: [src/types/blockUsers.ts:38](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/blockUsers.ts#L38)
+Defined in: [src/types/blockUsers.ts:41](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/blockUsers.ts#L41)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/blockUsers.ts:38](https://github.com/TheJulianJara/whatsa
 
 > `optional` **after?**: `string`
 
-Defined in: [src/types/blockUsers.ts:40](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/blockUsers.ts#L40)
+Defined in: [src/types/blockUsers.ts:43](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/blockUsers.ts#L43)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/blockUsers.ts:40](https://github.com/TheJulianJara/whatsa
 
 > `optional` **before?**: `string`
 
-Defined in: [src/types/blockUsers.ts:41](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/blockUsers.ts#L41)
+Defined in: [src/types/blockUsers.ts:44](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/blockUsers.ts#L44)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [src/types/blockUsers.ts:41](https://github.com/TheJulianJara/whatsa
 
 > `optional` **limit?**: `number`
 
-Defined in: [src/types/blockUsers.ts:39](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/blockUsers.ts#L39)
+Defined in: [src/types/blockUsers.ts:42](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/blockUsers.ts#L42)

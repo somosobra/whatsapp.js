@@ -4,15 +4,15 @@ title: "Class: EmbedBuilder"
 parent: Classes
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / EmbedBuilder
+[@somosobra/whatsapp.js](../globals.md) / EmbedBuilder
 
 # Class: EmbedBuilder
 
-Defined in: [src/models/Embed.ts:15](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Embed.ts#L15)
+Defined in: [src/models/Embed.ts:15](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Embed.ts#L15)
 
 Builder class for creating rich embed messages with a title, body, and footer.
 
@@ -36,7 +36,7 @@ const embed = new EmbedBuilder({
 
 > **new EmbedBuilder**(`data`): `EmbedBuilder`
 
-Defined in: [src/models/Embed.ts:25](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Embed.ts#L25)
+Defined in: [src/models/Embed.ts:25](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Embed.ts#L25)
 
 Creates a new EmbedBuilder instance.
 
@@ -58,7 +58,7 @@ The initial embed data.
 
 > **body**: `string`
 
-Defined in: [src/models/Embed.ts:17](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Embed.ts#L17)
+Defined in: [src/models/Embed.ts:17](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Embed.ts#L17)
 
 #### Implementation of
 
@@ -70,15 +70,15 @@ Defined in: [src/models/Embed.ts:17](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **components?**: [`Component`](../type-aliases/Component.md)[]
 
-Defined in: [src/models/Embed.ts:19](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Embed.ts#L19)
+Defined in: [src/models/Embed.ts:19](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Embed.ts#L19)
 
 ***
 
-### footer
+### footer?
 
-> **footer**: `string`
+> `optional` **footer?**: `string`
 
-Defined in: [src/models/Embed.ts:18](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Embed.ts#L18)
+Defined in: [src/models/Embed.ts:18](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Embed.ts#L18)
 
 #### Implementation of
 
@@ -86,11 +86,11 @@ Defined in: [src/models/Embed.ts:18](https://github.com/TheJulianJara/whatsapp.j
 
 ***
 
-### title
+### title?
 
-> **title**: `string`
+> `optional` **title?**: `string`
 
-Defined in: [src/models/Embed.ts:16](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Embed.ts#L16)
+Defined in: [src/models/Embed.ts:16](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Embed.ts#L16)
 
 #### Implementation of
 
@@ -102,7 +102,7 @@ Defined in: [src/models/Embed.ts:16](https://github.com/TheJulianJara/whatsapp.j
 
 > **setBody**(`text`): `void`
 
-Defined in: [src/models/Embed.ts:41](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Embed.ts#L41)
+Defined in: [src/models/Embed.ts:41](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Embed.ts#L41)
 
 Sets the body content of the embed.
 
@@ -124,7 +124,7 @@ The body text.
 
 > **setFooter**(`text`): `void`
 
-Defined in: [src/models/Embed.ts:49](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Embed.ts#L49)
+Defined in: [src/models/Embed.ts:49](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Embed.ts#L49)
 
 Sets the footer text of the embed.
 
@@ -146,7 +146,7 @@ The footer text.
 
 > **setTitle**(`text`): `void`
 
-Defined in: [src/models/Embed.ts:33](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Embed.ts#L33)
+Defined in: [src/models/Embed.ts:33](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Embed.ts#L33)
 
 Sets the title of the embed.
 

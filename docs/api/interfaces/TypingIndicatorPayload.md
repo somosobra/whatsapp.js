@@ -4,15 +4,15 @@ title: "Interface: TypingIndicatorPayload"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / TypingIndicatorPayload
+[@somosobra/whatsapp.js](../globals.md) / TypingIndicatorPayload
 
 # Interface: TypingIndicatorPayload
 
-Defined in: [src/types/message.ts:366](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L366)
+Defined in: [src/types/message.ts:433](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L433)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/message.ts:366](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **message\_id?**: `string`
 
-Defined in: [src/types/message.ts:372](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L372)
+Defined in: [src/types/message.ts:439](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L439)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/types/message.ts:372](https://github.com/TheJulianJara/whatsapp
 
 > **messaging\_product**: `string`
 
-Defined in: [src/types/message.ts:367](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L367)
+Defined in: [src/types/message.ts:434](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L434)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/types/message.ts:367](https://github.com/TheJulianJara/whatsapp
 
 > **recipient\_type**: `string`
 
-Defined in: [src/types/message.ts:368](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L368)
+Defined in: [src/types/message.ts:435](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L435)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/types/message.ts:368](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **status?**: `"read"`
 
-Defined in: [src/types/message.ts:371](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L371)
+Defined in: [src/types/message.ts:438](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L438)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/types/message.ts:371](https://github.com/TheJulianJara/whatsapp
 
 > **to**: `string`
 
-Defined in: [src/types/message.ts:369](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L369)
+Defined in: [src/types/message.ts:436](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L436)
 
 ***
 
@@ -60,4 +60,4 @@ Defined in: [src/types/message.ts:369](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **typing?**: `"typing"`
 
-Defined in: [src/types/message.ts:370](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L370)
+Defined in: [src/types/message.ts:437](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L437)

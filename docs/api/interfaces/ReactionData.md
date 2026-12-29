@@ -4,15 +4,15 @@ title: "Interface: ReactionData"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / ReactionData
+[@somosobra/whatsapp.js](../globals.md) / ReactionData
 
 # Interface: ReactionData
 
-Defined in: [src/types/message.ts:181](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L181)
+Defined in: [src/types/message.ts:239](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L239)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/message.ts:181](https://github.com/TheJulianJara/whatsapp
 
 > **emoji**: `string`
 
-Defined in: [src/types/message.ts:183](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L183)
+Defined in: [src/types/message.ts:241](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L241)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [src/types/message.ts:183](https://github.com/TheJulianJara/whatsapp
 
 > **message\_id**: `string`
 
-Defined in: [src/types/message.ts:182](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/message.ts#L182)
+Defined in: [src/types/message.ts:240](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/message.ts#L240)

@@ -27,6 +27,10 @@ export class MessageCollector extends EventEmitter {
   private eventTypes: EventType[]
   private time: number
   private client: Client
+  /** Kept as a reference so stop() can remove the same listener the constructor added */
+  private readonly onEvent = (message: any): void => {
+    this.handleCollect(message)
+  }
 
   /**
    * Creates a new message collector
@@ -59,7 +63,7 @@ export class MessageCollector extends EventEmitter {
 
     // Set up event listeners
     this.eventTypes.forEach((eventType) => {
-      this.handler.on(eventType, this.handleCollect.bind(this))
+      this.handler.on(eventType, this.onEvent)
     })
 
     // Set up timeout if provided
@@ -110,7 +114,7 @@ export class MessageCollector extends EventEmitter {
 
     // Remove event listeners
     this.eventTypes.forEach((eventType) => {
-      this.handler.removeListener(eventType, this.handleCollect.bind(this))
+      this.handler.removeListener(eventType, this.onEvent)
     })
 
     // Emit end event

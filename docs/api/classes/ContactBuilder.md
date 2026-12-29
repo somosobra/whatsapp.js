@@ -4,15 +4,15 @@ title: "Class: ContactBuilder"
 parent: Classes
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / ContactBuilder
+[@somosobra/whatsapp.js](../globals.md) / ContactBuilder
 
 # Class: ContactBuilder
 
-Defined in: [src/models/Contact.ts:3](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L3)
+Defined in: [src/models/Contact.ts:3](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L3)
 
 ## Implements
 
@@ -24,7 +24,7 @@ Defined in: [src/models/Contact.ts:3](https://github.com/TheJulianJara/whatsapp.
 
 > **new ContactBuilder**(`data`): `ContactBuilder`
 
-Defined in: [src/models/Contact.ts:19](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L19)
+Defined in: [src/models/Contact.ts:19](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L19)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/models/Contact.ts:19](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **addresses?**: [`Adress`](../interfaces/Adress.md)[]
 
-Defined in: [src/models/Contact.ts:4](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L4)
+Defined in: [src/models/Contact.ts:4](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L4)
 
 #### Implementation of
 
@@ -54,7 +54,7 @@ Defined in: [src/models/Contact.ts:4](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **birthday?**: `Date`
 
-Defined in: [src/models/Contact.ts:5](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L5)
+Defined in: [src/models/Contact.ts:5](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L5)
 
 #### Implementation of
 
@@ -66,7 +66,7 @@ Defined in: [src/models/Contact.ts:5](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **company?**: [`Company`](../interfaces/Company.md)
 
-Defined in: [src/models/Contact.ts:7](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L7)
+Defined in: [src/models/Contact.ts:7](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L7)
 
 #### Implementation of
 
@@ -78,7 +78,7 @@ Defined in: [src/models/Contact.ts:7](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **country?**: [`Country`](../interfaces/Country.md)
 
-Defined in: [src/models/Contact.ts:6](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L6)
+Defined in: [src/models/Contact.ts:6](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L6)
 
 #### Implementation of
 
@@ -90,7 +90,7 @@ Defined in: [src/models/Contact.ts:6](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **emails?**: [`Email`](../interfaces/Email.md)[]
 
-Defined in: [src/models/Contact.ts:8](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L8)
+Defined in: [src/models/Contact.ts:8](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L8)
 
 #### Implementation of
 
@@ -102,7 +102,7 @@ Defined in: [src/models/Contact.ts:8](https://github.com/TheJulianJara/whatsapp.
 
 > **firstName**: `string`
 
-Defined in: [src/models/Contact.ts:9](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L9)
+Defined in: [src/models/Contact.ts:9](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L9)
 
 #### Implementation of
 
@@ -114,7 +114,7 @@ Defined in: [src/models/Contact.ts:9](https://github.com/TheJulianJara/whatsapp.
 
 > `optional` **formattedName?**: `string`
 
-Defined in: [src/models/Contact.ts:12](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L12)
+Defined in: [src/models/Contact.ts:12](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L12)
 
 #### Implementation of
 
@@ -126,7 +126,7 @@ Defined in: [src/models/Contact.ts:12](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **job?**: [`Job`](../interfaces/Job.md)
 
-Defined in: [src/models/Contact.ts:13](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L13)
+Defined in: [src/models/Contact.ts:13](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L13)
 
 #### Implementation of
 
@@ -138,7 +138,7 @@ Defined in: [src/models/Contact.ts:13](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **lastName?**: `string`
 
-Defined in: [src/models/Contact.ts:11](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L11)
+Defined in: [src/models/Contact.ts:11](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L11)
 
 #### Implementation of
 
@@ -150,7 +150,7 @@ Defined in: [src/models/Contact.ts:11](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **middleName?**: `string`
 
-Defined in: [src/models/Contact.ts:10](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L10)
+Defined in: [src/models/Contact.ts:10](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L10)
 
 #### Implementation of
 
@@ -162,7 +162,7 @@ Defined in: [src/models/Contact.ts:10](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **namePrefix?**: `string`
 
-Defined in: [src/models/Contact.ts:15](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L15)
+Defined in: [src/models/Contact.ts:15](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L15)
 
 #### Implementation of
 
@@ -174,7 +174,7 @@ Defined in: [src/models/Contact.ts:15](https://github.com/TheJulianJara/whatsapp
 
 > **phones**: [`Phone`](../interfaces/Phone.md)[]
 
-Defined in: [src/models/Contact.ts:14](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L14)
+Defined in: [src/models/Contact.ts:14](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L14)
 
 #### Implementation of
 
@@ -186,7 +186,7 @@ Defined in: [src/models/Contact.ts:14](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **urls?**: [`WebSite`](../interfaces/WebSite.md)[]
 
-Defined in: [src/models/Contact.ts:17](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L17)
+Defined in: [src/models/Contact.ts:17](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L17)
 
 #### Implementation of
 
@@ -198,7 +198,7 @@ Defined in: [src/models/Contact.ts:17](https://github.com/TheJulianJara/whatsapp
 
 > `optional` **userId?**: `string`
 
-Defined in: [src/models/Contact.ts:16](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L16)
+Defined in: [src/models/Contact.ts:16](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L16)
 
 #### Implementation of
 
@@ -210,7 +210,7 @@ Defined in: [src/models/Contact.ts:16](https://github.com/TheJulianJara/whatsapp
 
 > **setAddress**(`addresses`): `void`
 
-Defined in: [src/models/Contact.ts:27](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L27)
+Defined in: [src/models/Contact.ts:27](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L27)
 
 Sets the addresses for the contact.
 
@@ -232,7 +232,7 @@ Array of addresses to be set.
 
 > **setBirthday**(`birthday`): `void`
 
-Defined in: [src/models/Contact.ts:35](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L35)
+Defined in: [src/models/Contact.ts:35](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L35)
 
 Sets the birthday for the contact.
 
@@ -254,7 +254,7 @@ Date object representing the contact's birthday.
 
 > **setCompany**(`company`): `void`
 
-Defined in: [src/models/Contact.ts:51](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L51)
+Defined in: [src/models/Contact.ts:51](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L51)
 
 Sets the company information for the contact.
 
@@ -276,7 +276,7 @@ Company object containing the company details.
 
 > **setCountry**(`country`): `void`
 
-Defined in: [src/models/Contact.ts:43](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L43)
+Defined in: [src/models/Contact.ts:43](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L43)
 
 Sets the country information for the contact.
 
@@ -298,7 +298,7 @@ Country object representing the contact's country.
 
 > **setEmail**(`emails`): `void`
 
-Defined in: [src/models/Contact.ts:59](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L59)
+Defined in: [src/models/Contact.ts:59](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L59)
 
 Sets the email addresses for the contact.
 
@@ -320,7 +320,7 @@ Array of email objects to be set.
 
 > **setJob**(`job`): `void`
 
-Defined in: [src/models/Contact.ts:67](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L67)
+Defined in: [src/models/Contact.ts:67](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L67)
 
 Sets the job information for the contact.
 
@@ -342,7 +342,7 @@ Job object containing the job title and department.
 
 > **setNamePrefix**(`prefix`): `void`
 
-Defined in: [src/models/Contact.ts:83](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L83)
+Defined in: [src/models/Contact.ts:83](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L83)
 
 Sets the name prefix for the contact.
 
@@ -364,7 +364,7 @@ String representing the name prefix.
 
 > **setPhone**(`phones`): `void`
 
-Defined in: [src/models/Contact.ts:75](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L75)
+Defined in: [src/models/Contact.ts:75](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L75)
 
 Sets the phone numbers for the contact.
 
@@ -386,7 +386,7 @@ Array of phone objects to be set.
 
 > **setUrl**(`urls`): `void`
 
-Defined in: [src/models/Contact.ts:99](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L99)
+Defined in: [src/models/Contact.ts:99](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L99)
 
 Sets the URLs associated with the contact.
 
@@ -408,7 +408,7 @@ Array of website objects to be set.
 
 > **setUserId**(`userId`): `void`
 
-Defined in: [src/models/Contact.ts:91](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/models/Contact.ts#L91)
+Defined in: [src/models/Contact.ts:91](https://github.com/somosobra/whatsapp.js/blob/prod/src/models/Contact.ts#L91)
 
 Sets the user ID for the contact.
 

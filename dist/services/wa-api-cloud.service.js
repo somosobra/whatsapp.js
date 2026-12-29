@@ -10,7 +10,7 @@ class WhatsAppApiService {
     /**
      * Creates a new WhatsApp API service
      * @param accessToken Access token for the WhatsApp API
-     * @param version API version (e.g., "v22.0")
+     * @param version API version (e.g., "v27.0")
      */
     constructor(accessToken, version, phoneId) {
         this.accessToken = accessToken;
@@ -33,7 +33,7 @@ class WhatsAppApiService {
     }
     /**
      * Gets the configured Graph API version
-     * @returns The API version (e.g. "v25.0")
+     * @returns The API version (e.g. "v27.0")
      */
     getVersion() {
         return this.version;

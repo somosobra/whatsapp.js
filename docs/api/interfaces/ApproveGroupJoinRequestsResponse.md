@@ -4,15 +4,15 @@ title: "Interface: ApproveGroupJoinRequestsResponse"
 parent: Interfaces
 grand_parent: API Reference
 ---
-[**@thejulianjara/whatsapp.js v1.3.8**](../README.md)
+[**@somosobra/whatsapp.js v3.0.0**](../README.md)
 
 ***
 
-[@thejulianjara/whatsapp.js](../globals.md) / ApproveGroupJoinRequestsResponse
+[@somosobra/whatsapp.js](../globals.md) / ApproveGroupJoinRequestsResponse
 
 # Interface: ApproveGroupJoinRequestsResponse
 
-Defined in: [src/types/groups.ts:87](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L87)
+Defined in: [src/types/groups.ts:95](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L95)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/types/groups.ts:87](https://github.com/TheJulianJara/whatsapp.j
 
 > **approved\_join\_requests**: `string`[]
 
-Defined in: [src/types/groups.ts:88](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L88)
+Defined in: [src/types/groups.ts:96](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L96)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [src/types/groups.ts:88](https://github.com/TheJulianJara/whatsapp.j
 
 > `optional` **failed\_join\_requests?**: [`GroupJoinRequestActionError`](GroupJoinRequestActionError.md)[]
 
-Defined in: [src/types/groups.ts:89](https://github.com/TheJulianJara/whatsapp.js/blob/67a623d96a97e10069d62ac1c26e36b59cf0d1fe/src/types/groups.ts#L89)
+Defined in: [src/types/groups.ts:97](https://github.com/somosobra/whatsapp.js/blob/prod/src/types/groups.ts#L97)
