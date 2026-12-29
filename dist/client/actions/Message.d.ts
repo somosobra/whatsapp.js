@@ -19,8 +19,10 @@ export declare class Message {
     private resolveRecipient;
     /**
      * Cleans up the phone number to make it compatible with WhatsApp API.
-     * Removes the extra 9 for Argentine numbers.
-     * @param phoneNumber The phone number in international format.
+     * Removes formatting characters and the 9 that Argentine mobile numbers have after the country code.
+     * Meta doesn't document which form the Cloud API expects. Both are reported to reach the same user, but test
+     * phone numbers reject the one with the 9 (error 131030).
+     * @param phoneNumber The phone number in international format, with or without formatting.
      * @returns Cleaned phone number for WhatsApp API.
      */
     private cleanPhoneNumber;

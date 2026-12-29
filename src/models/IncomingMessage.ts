@@ -2,6 +2,9 @@ import type { Client } from "../client/Client"
 import type { MessageApiResponse, MessagePayload } from "../types"
 import { WhatsAppApiException } from "../errors/Messages"
 
+/** Splits text into the characters a person sees: "👨‍👩‍👧" is one, even though it takes 8 UTF-16 code units */
+const graphemeSegmenter = new Intl.Segmenter("en", { granularity: "grapheme" })
+
 /**
  * Represents a message received from WhatsApp
  */
@@ -96,7 +99,7 @@ export class IncomingMessage {
       throw new WhatsAppApiException("Cannot react to a message without an ID", 0)
     }
 
-    if (emoji.length > 2) {
+    if ([...graphemeSegmenter.segment(emoji)].length > 1) {
       throw new WhatsAppApiException("Cannot react with more than one emoji", 0);
     }
 

@@ -38,6 +38,29 @@ describe('Message.send', () => {
       });
     });
 
+    it.each([
+      '5491155551234',
+      '+5491155551234',
+      '+54 9 11 5555-1234',
+      '+54 (9) 11 5555 1234',
+      '54-9-11-5555-1234',
+      '541155551234',
+      '+54 11 5555-1234',
+    ])('sends the Argentine mobile number %s without the 9', async (to) => {
+      const body = await send({ to, content: 'hi' });
+
+      expect(body.to).toBe('541155551234');
+    });
+
+    it.each([
+      ['+1 549 555 1234', '15495551234'],
+      ['+55 (49) 91234-5678', '5549912345678'],
+    ])('only removes the 9 after the Argentine country code: %s', async (to, expected) => {
+      const body = await send({ to, content: 'hi' });
+
+      expect(body.to).toBe(expected);
+    });
+
     it('sends group IDs untouched', async () => {
       const body = await send({ to: GROUP_ID, recipient_type: 'group', content: 'hi' });
 
