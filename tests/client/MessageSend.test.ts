@@ -26,13 +26,13 @@ describe('Message.send', () => {
   });
 
   describe('recipient', () => {
-    it('sends phone numbers in "to", without formatting characters', async () => {
+    it('sends phone numbers in "to", with a plus sign and no other formatting', async () => {
       const body = await send({ to: '+1 (555) 123-4567', content: 'hi' });
 
       expect(body).toEqual({
         messaging_product: 'whatsapp',
         recipient_type: 'individual',
-        to: PHONE,
+        to: `+${PHONE}`,
         type: 'text',
         text: { body: 'hi' },
       });
@@ -49,12 +49,12 @@ describe('Message.send', () => {
     ])('sends the Argentine mobile number %s without the 9', async (to) => {
       const body = await send({ to, content: 'hi' });
 
-      expect(body.to).toBe('541155551234');
+      expect(body.to).toBe('+541155551234');
     });
 
     it.each([
-      ['+1 549 555 1234', '15495551234'],
-      ['+55 (49) 91234-5678', '5549912345678'],
+      ['+1 549 555 1234', '+15495551234'],
+      ['+55 (49) 91234-5678', '+5549912345678'],
     ])('only removes the 9 after the Argentine country code: %s', async (to, expected) => {
       const body = await send({ to, content: 'hi' });
 
@@ -85,7 +85,7 @@ describe('Message.send', () => {
     it('prefers the phone number when both are given', async () => {
       const body = await send({ to: PHONE, recipient: BSUID, content: 'hi' });
 
-      expect(body.to).toBe(PHONE);
+      expect(body.to).toBe(`+${PHONE}`);
       expect(body).not.toHaveProperty('recipient');
     });
 
@@ -94,6 +94,11 @@ describe('Message.send', () => {
       await send(payload);
 
       expect(payload).toEqual({ to: '+1 555 123 4567', content: 'hi' });
+    });
+
+    it('rejects a phone number without digits', async () => {
+      await expect(message.send({ to: 'abc', content: 'hi' })).rejects.toThrow('Invalid phone number: "abc"');
+      expect(makeApiRequest).not.toHaveBeenCalled();
     });
 
     it('rejects a message without recipient', async () => {

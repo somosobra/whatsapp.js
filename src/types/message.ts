@@ -243,7 +243,7 @@ export interface ReactionData {
 
 // Unified message payload that allows combining different content types
 export interface MessagePayload {
-  /** Recipient's phone number, or a group ID when `recipient_type` is "group". Takes precedence over `recipient`. */
+  /** Recipient's phone number with country code, or a group ID when `recipient_type` is "group". Takes precedence over `recipient`. */
   to?: string
   /**
    * Recipient's business-scoped user ID (BSUID, e.g. "US.13491208655302741918"). Use it to message users
@@ -391,7 +391,7 @@ export interface MessageApiResponse {
 
 // Contact structure for API response
 export interface ContactResponse {
-  /** The recipient exactly as it was sent: phone number, BSUID or group ID */
+  /** The recipient as it was sent to Meta: phone number ("+15551234567"), BSUID or group ID */
   input: string
   /** Only present when the message was sent to a phone number */
   wa_id?: string

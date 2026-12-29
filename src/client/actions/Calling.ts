@@ -7,7 +7,7 @@ import type {
   InitiateCallResponse,
 } from "../../types"
 import { WhatsAppApiException } from "../../errors/Messages"
-import { isBusinessScopedUserId } from "../../utils/recipient"
+import { isBusinessScopedUserId, normalizePhoneNumber } from "../../utils/recipient"
 import type { Client } from "../Client"
 
 /**
@@ -27,7 +27,7 @@ export class CallingManager {
 
   /**
    * Initiates a business-to-user call.
-   * @param to Recipient's WhatsApp ID (phone number, international format, no leading "+") or business-scoped user ID (BSUID)
+   * @param to Recipient's phone number with country code / WhatsApp ID, or business-scoped user ID (BSUID)
    * @param session Optional SDP offer to send with the call request
    * @returns The initiated call's ID
    */
@@ -36,9 +36,12 @@ export class CallingManager {
       throw new WhatsAppApiException("Recipient phone number is required", 0)
     }
 
+    // Meta documents this `to` as an integer and never shows it with a plus sign, unlike the other endpoints
+    const recipient = isBusinessScopedUserId(to) ? { recipient: to } : { to: normalizePhoneNumber(to).slice(1) }
+
     return this.client.makeApiRequest<InitiateCallResponse>("calls", "POST", {
       messaging_product: "whatsapp",
-      ...(isBusinessScopedUserId(to) ? { recipient: to } : { to }),
+      ...recipient,
       action: "connect",
       ...(session ? { session } : {}),
     })

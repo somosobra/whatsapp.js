@@ -28,7 +28,7 @@ describe('BlockedUsersManager', () => {
 
       expect(client.makeApiRequest).toHaveBeenCalledWith('block_users', 'POST', {
         messaging_product: 'whatsapp',
-        block_users: [{ user: '5491100000000' }, { user: '5491111111111' }],
+        block_users: [{ user: '+541100000000' }, { user: '+541111111111' }],
       });
     });
 
@@ -37,7 +37,7 @@ describe('BlockedUsersManager', () => {
 
       expect(client.makeApiRequest).toHaveBeenCalledWith('block_users', 'POST', {
         messaging_product: 'whatsapp',
-        block_users: [{ user: '5491100000000' }, { user_id: 'US.13491208655302741918' }],
+        block_users: [{ user: '+541100000000' }, { user_id: 'US.13491208655302741918' }],
       });
     });
 
@@ -53,12 +53,31 @@ describe('BlockedUsersManager', () => {
 
       expect(client.makeApiRequest).toHaveBeenCalledWith('block_users', 'DELETE', {
         messaging_product: 'whatsapp',
-        block_users: [{ user: '5491100000000' }],
+        block_users: [{ user: '+541100000000' }],
       });
     });
 
     it('throws when the list is empty', async () => {
       await expect(manager.unblock([])).rejects.toThrow(/At least one WhatsApp ID/);
+    });
+  });
+
+  describe('phone number format', () => {
+    const numbers = ['15551234567', '+1 (555) 123-4567', '5491155551234', '+54 9 11 5555-1234', '541155551234'];
+    const expected = ['+15551234567', '+15551234567', '+541155551234', '+541155551234', '+541155551234'];
+
+    it.each(['block', 'unblock'] as const)('%s sends the same format however the number is written', async (method) => {
+      await manager[method](numbers);
+
+      expect(client.makeApiRequest.mock.calls[0][2]).toEqual({
+        messaging_product: 'whatsapp',
+        block_users: expected.map((user) => ({ user })),
+      });
+    });
+
+    it.each(['block', 'unblock'] as const)('%s rejects a phone number without digits', async (method) => {
+      await expect(manager[method](['15551234567', 'abc'])).rejects.toThrow('Invalid phone number: "abc"');
+      expect(client.makeApiRequest).not.toHaveBeenCalled();
     });
   });
 

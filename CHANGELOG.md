@@ -4,6 +4,21 @@ All notable changes to this package are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and version numbers follow the rules in
 [VERSIONING.md](./VERSIONING.md).
 
+## [3.0.3] - 2026-12-29
+
+### Fixed
+
+- Phone numbers are sent in one format wherever they are used. Messages, `blockedUsers.block()`,
+  `blockedUsers.unblock()` and `groups.removeParticipants()` send a plus sign, the country code and the number:
+  `+15551234567`. Messages used to go out without the plus sign, and Meta may then prepend the country code of your
+  business number. The other methods sent the number as you wrote it.
+- `calling.connect()` sends the same number without the plus sign, as Meta documents for that endpoint.
+- Argentine mobile numbers go out without the 9 after the country code in all of these methods, as messages already did.
+- A phone number without any digits throws `Invalid phone number`.
+
+As before, numbers need their country code. The `input` field of the responses is the number as it was sent, so it now
+has the new format too.
+
 ## [3.0.2] - 2026-12-29
 
 ### Fixed

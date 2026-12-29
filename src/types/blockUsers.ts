@@ -2,7 +2,7 @@
 // https://developers.facebook.com/docs/whatsapp/cloud-api/guides/block-users
 
 export interface BlockUserEntry {
-  /** The user exactly as it was sent in the request (not returned when listing) */
+  /** The user as it was sent to Meta: phone number ("+15551234567") or BSUID (not returned when listing) */
   input?: string
   /** Present when the user was blocked by phone number */
   wa_id?: string

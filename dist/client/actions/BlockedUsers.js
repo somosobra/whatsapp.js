@@ -19,7 +19,7 @@ class BlockedUsersManager {
     }
     /**
      * Blocks one or more users, by WhatsApp ID / phone number.
-     * @param waIds WhatsApp IDs (phone numbers, international format, no leading "+")
+     * @param waIds Phone numbers with country code / WhatsApp IDs, or business-scoped user IDs (BSUIDs)
      * @returns Which users were blocked and which failed, if any
      */
     async block(waIds) {
@@ -31,7 +31,7 @@ class BlockedUsersManager {
     }
     /**
      * Unblocks one or more previously blocked users.
-     * @param waIds WhatsApp IDs (phone numbers, international format, no leading "+")
+     * @param waIds Phone numbers with country code / WhatsApp IDs, or business-scoped user IDs (BSUIDs)
      * @returns Which users were unblocked
      */
     async unblock(waIds) {
